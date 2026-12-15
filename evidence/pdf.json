@@ -1,0 +1,86 @@
+{
+  "sha256": "f7d6b6b77fa2d93d8075bb0138bd856fcd71bac410bc61eb751e6055aa0e1d80",
+  "pixels_per_mm": 12,
+  "profiles": {
+    "n2205": {
+      "pages": 1,
+      "sizes_mm": [
+        [
+          210,
+          297
+        ]
+      ],
+      "pieces": 62370,
+      "area_mm2": 62370.0,
+      "max_area_mm2": 1.0,
+      "max_width_mm": 1.0,
+      "max_length_mm": 1.0,
+      "pixel_coverage_min_max": [
+        1,
+        1
+      ],
+      "pages_verified": [
+        {
+          "pixel_errors": 0,
+          "white_fragments": 51118,
+          "rgb_sha256": "68e65c4d7c77631f1676a7dc6583c8537ef93fc356dc3b060d49d617084bd42c"
+        },
+        {
+          "pixel_errors": 0,
+          "white_fragments": 50716,
+          "rgb_sha256": "34a61702a145993d1c104111c1a02d7f15ca677156fbb7fa13731769cd449d50"
+        },
+        {
+          "pixel_errors": 0,
+          "white_fragments": 33642,
+          "rgb_sha256": "80bf7a98aa78fcdceb7c4ac4d84daf55abe6708b62816501cb4af01ffeff7904"
+        },
+        {
+          "pixel_errors": 0,
+          "white_fragments": 57211,
+          "rgb_sha256": "af144ebd18b324ba004c251d02f6cf0d3a416d70e92395fe0c8a05c4e3654847"
+        }
+      ]
+    },
+    "stagger": {
+      "pages": 1,
+      "sizes_mm": [
+        [
+          210,
+          297
+        ]
+      ],
+      "pieces": 62538,
+      "area_mm2": 62370.0,
+      "max_area_mm2": 1.0,
+      "max_width_mm": 1.0,
+      "max_length_mm": 1.0,
+      "pixel_coverage_min_max": [
+        1,
+        1
+      ],
+      "pages_verified": [
+        {
+          "pixel_errors": 0,
+          "white_fragments": 51239,
+          "rgb_sha256": "68e65c4d7c77631f1676a7dc6583c8537ef93fc356dc3b060d49d617084bd42c"
+        },
+        {
+          "pixel_errors": 0,
+          "white_fragments": 50852,
+          "rgb_sha256": "34a61702a145993d1c104111c1a02d7f15ca677156fbb7fa13731769cd449d50"
+        },
+        {
+          "pixel_errors": 0,
+          "white_fragments": 33855,
+          "rgb_sha256": "80bf7a98aa78fcdceb7c4ac4d84daf55abe6708b62816501cb4af01ffeff7904"
+        },
+        {
+          "pixel_errors": 0,
+          "white_fragments": 57351,
+          "rgb_sha256": "af144ebd18b324ba004c251d02f6cf0d3a416d70e92395fe0c8a05c4e3654847"
+        }
+      ]
+    }
+  }
+}

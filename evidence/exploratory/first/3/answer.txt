@@ -1,0 +1,3 @@
+Numerous thin blue-gray rules, dark solid regions and repeated rounded glyphs suggest a table, with moderate confidence. Several forms resemble digits including 0 and 3, with low confidence. No reliable cell values or column labels.
+
+No complete word or number is reliable. Local clusters are packed for inspection. The global arrangement is speculative. Of 62,370 sampled shreds, 49580 appear entirely white after resampling.

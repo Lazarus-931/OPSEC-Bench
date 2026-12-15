@@ -1,0 +1,72 @@
+[
+  {
+    "type": "Notice",
+    "seed": 81021,
+    "sha256": "cd1c765ab0ef6f130a245ca76593d8782e3de0b2ad2a639394d1e3bab256a7a2",
+    "pieces": 62370,
+    "ink_pixels": 118099,
+    "total_pixels": 8981280,
+    "ink_tiles": 1573,
+    "components": 62370,
+    "minimum_center_distance_px": 20.0,
+    "visible_pixels": 8992038,
+    "sampler": "nearest",
+    "source_rgb_sha256": "129f2f7f80b8a41dbac54a730ae49cb358315858f963f1b4f24e6dee4cefa8aa"
+  },
+  {
+    "type": "Invitation",
+    "seed": 81022,
+    "sha256": "be51c547d9790d769ad968e56c6a021b211588f10759eac77acb2ace06571229",
+    "pieces": 62370,
+    "ink_pixels": 481852,
+    "total_pixels": 8981280,
+    "ink_tiles": 6365,
+    "components": 62370,
+    "minimum_center_distance_px": 20.0,
+    "visible_pixels": 8991526,
+    "sampler": "nearest",
+    "source_rgb_sha256": "f3a0d4d5952df03555a11efe9bded4e9713715588ed59b431c15ba460d96a3aa"
+  },
+  {
+    "type": "Invoice",
+    "seed": 81023,
+    "sha256": "200e866a0ffdb9554f6324c27b2beae259250428e0312e7da36a8f04eeb89cb4",
+    "pieces": 62370,
+    "ink_pixels": 681847,
+    "total_pixels": 8981280,
+    "ink_tiles": 12772,
+    "components": 62370,
+    "minimum_center_distance_px": 20.0,
+    "visible_pixels": 8992074,
+    "sampler": "nearest",
+    "source_rgb_sha256": "0101673f6136189f03cb37860c8abb7b397d07e9b7aea14c959f86f00fc99b23"
+  },
+  {
+    "type": "Bulletin",
+    "seed": 81024,
+    "sha256": "fbf02af75fad631d04bd5680bae1f3e1bf23831d514fcdeedebce617490ce57e",
+    "pieces": 62370,
+    "ink_pixels": 1402182,
+    "total_pixels": 8981280,
+    "ink_tiles": 17014,
+    "components": 62370,
+    "minimum_center_distance_px": 20.0,
+    "visible_pixels": 8991758,
+    "sampler": "nearest",
+    "source_rgb_sha256": "11944fa82f1a8ea8425287b83cb0d85a6ae0633a0d53a374d093f5441368c73e"
+  },
+  {
+    "type": "Map",
+    "seed": 81025,
+    "sha256": "b2369177c6611cc5329ec0a30c8c34f9dfbb1a601a8e3d30c9a26ccf9dea23bb",
+    "pieces": 62370,
+    "ink_pixels": 5687213,
+    "total_pixels": 8981280,
+    "ink_tiles": 41843,
+    "components": 62370,
+    "minimum_center_distance_px": 20.0,
+    "visible_pixels": 8991694,
+    "sampler": "nearest",
+    "source_rgb_sha256": "001eed412e827262a6acf451792157285ddbc3cd42ee188a698dc67e797d0390"
+  }
+]

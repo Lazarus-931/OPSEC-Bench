@@ -1,0 +1,38 @@
+{
+  "requested": "nvidia/nemotron-3.5-lightning:free",
+  "seed": 8000,
+  "request": {
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Reassemble eight upright 1 mm square fragments left to right. A is leftmost. Each row gives the cost of attaching each column fragment to the RIGHT of the row fragment. Find a path starting with A using each letter once, minimizing the sum of seven directed costs. Do not return to A. Reply only with the eight letters in order, no explanation.\n    A B C D E F G H\nA - 43.19 42.42 37.39 66.97 61.75 50.64 20.36\nB 18.19 - 29.06 17.36 43.72 33.67 37.22 30.67\nC 61.92 47.78 - 49.31 28.94 43.17 82.28 74.00\nD 43.56 29.75 59.64 - 24.92 35.36 63.92 56.69\nE 41.97 27.33 57.22 28.14 - 47.72 64.61 52.67\nF 82.25 67.78 98.33 68.97 41.83 - 102.61 93.33\nG 93.56 79.53 109.64 80.28 53.14 65.64 - 104.64\nH 28.75 24.11 32.28 18.08 48.28 43.00 42.89 -"
+      }
+    ],
+    "provider": {
+      "allow_fallbacks": false,
+      "max_price": {
+        "prompt": 0,
+        "completion": 0,
+        "request": 0
+      }
+    },
+    "max_tokens": 4096,
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "prompt_sha256": "2b53c56b68df910c3ac41284e11209debcd9fb887acc6ae461aca3b65d96ea98",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "provider": "Nvidia",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 462,
+    "completion_tokens": 9,
+    "cost": 0
+  },
+  "status": "valid",
+  "order": "ABCDEFGH",
+  "correct_joins": 1,
+  "seconds": 0.465
+}

@@ -1,0 +1,7 @@
+Moderate confidence: a graphic poster depicting an orange sun at a horizon of layered teal waves, with cream linework and a dark navy lower section. Sunrise and sunset cannot be distinguished.
+
+High confidence: cream, orange and navy areas, a progression of teal shades, repeated curved cream strokes, and large type. A thin cream rule on navy can be assembled from 182 identical strips up to rotation. Several straight type strokes have 21 matching full tiles plus two partial endpoints, suggesting a headline approximately 22 mm tall.
+
+No complete words, dates, names or numbers could be recovered reliably. The vertical strokes are fragments, not a transcription.
+
+The exact location and size of the sun, wave phases, text blocks, rule position and the overall arrangement are estimates. The wave template and type placement are hypotheses used to position actual tiles. Of 62,370 tiles, 49,128 are a single solid color, so many individual IDs and rotations cannot be distinguished from the pixels.

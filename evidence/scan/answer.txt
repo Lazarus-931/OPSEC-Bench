@@ -1,0 +1,5 @@
+High confidence in the palette and line work. Cream and dark navy dominate. There are 34 distinct shades forming a progression through teal, with narrow cream lines separating adjacent shades. Several pieces contain both orange and teal. Four right-angle corners and matching repeated edges support a navy rectangle approximately 185 by 24 mm. Another set of repeated pieces makes a narrow cream rule approximately 183 mm long.
+
+Moderate confidence in the interpretation as an illustrated poster depicting an orange sun near waves or ridges. The orange area is consistent with a disk roughly 48 mm in diameter. I inferred an upright page with cream above and navy below.
+
+Low confidence in the absolute locations, wave trajectories, placement of the disk, and arrangement of the type. The line shapes and band positions are estimated using a smooth wave model. The rectangle and rule positions are guesses. The reconstruction uses only actual fragments, including 49,128 solid-color pieces with indistinguishable rotations. The apparent text rows show assembled fragments of strokes. I cannot reliably transcribe any word, number, or name.

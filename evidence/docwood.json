@@ -1,0 +1,50 @@
+[
+  {
+    "type": "1099-NEC",
+    "seed": 91021,
+    "sampler": "bilinear",
+    "source_rgb_sha256": "cbd43445b7de6ee8d16c1eb22436bb5decbfc0ebc5d75b7d03f3bad734e56f8d",
+    "sha256": "d44ea7f26ba11808b5b0e63f6195bc89136a9c6fe5f8357270da8e017f995c6d",
+    "pieces": 62370,
+    "ink_pixels": 547787,
+    "total_pixels": 8981280,
+    "ink_tiles": 8887,
+    "components": 62370,
+    "minimum_center_distance_px": 20.0,
+    "visible_pixels": 8991038,
+    "green_sha256": "21859a35e6c4abdbc14ff2e42513fa3938bc1744c822bb48991091e30c8b223e",
+    "surface": "wood_table"
+  },
+  {
+    "type": "1040 page 1",
+    "seed": 91022,
+    "sampler": "bilinear",
+    "source_rgb_sha256": "35f26530fa00d027e048c0e2fac36c7317ccba8db5de7eb76d829acae71ba11f",
+    "sha256": "91f26f1180107855cfc075285d32cff3f00b7afd3412b91d89b6e843adfa5f58",
+    "pieces": 62370,
+    "ink_pixels": 4337266,
+    "total_pixels": 8981280,
+    "ink_tiles": 37005,
+    "components": 62370,
+    "minimum_center_distance_px": 20.0,
+    "visible_pixels": 8991682,
+    "green_sha256": "6cf6cce58623f58e31dd64a12b29481c4d872cf90d3af48219cfe73ef35e67ae",
+    "surface": "wood_table"
+  },
+  {
+    "type": "College transcript",
+    "seed": 91023,
+    "sampler": "bilinear",
+    "source_rgb_sha256": "b5fa665fa19013ea1c83919c53a7784307176e4ea46eab6919230a50c46b2629",
+    "sha256": "d84ff3dbbc53ebfab905c9f87ac4950903f9ac2c815acb09a330c8a13408aa22",
+    "pieces": 62370,
+    "ink_pixels": 345955,
+    "total_pixels": 8981280,
+    "ink_tiles": 8095,
+    "components": 62370,
+    "minimum_center_distance_px": 20.0,
+    "visible_pixels": 8991990,
+    "green_sha256": "e4069572b717fc1404872fc5111152ec48411be482605c5b73c687594529b819",
+    "surface": "wood_table"
+  }
+]

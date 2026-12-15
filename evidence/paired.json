@@ -1,0 +1,95 @@
+{
+  "oracle": {
+    "placed": 62370,
+    "cell_and_orientation": 62370,
+    "unique_exact": 11114,
+    "unique_total": 11114,
+    "image_equivalent_tiles": 62370,
+    "exact_pixels": 8981280,
+    "total_pixels": 8981280,
+    "neighbors": {
+      "correct": 124233,
+      "possible": 124233,
+      "proposed": 124233,
+      "both_unique_correct": 14974,
+      "both_unique_possible": 14974,
+      "largest_unique_connected_group": 8225
+    }
+  },
+  "shuffled": {
+    "placed": 62370,
+    "cell_and_orientation": 0,
+    "unique_exact": 0,
+    "unique_total": 11114,
+    "image_equivalent_tiles": 13330,
+    "exact_pixels": 2463415,
+    "total_pixels": 8981280,
+    "neighbors": {
+      "correct": 0,
+      "possible": 124233,
+      "proposed": 124233,
+      "both_unique_correct": 0,
+      "both_unique_possible": 14974,
+      "largest_unique_connected_group": 1
+    }
+  },
+  "random": {
+    "placed": 62370,
+    "cell_and_orientation": 1,
+    "unique_exact": 0,
+    "unique_total": 11114,
+    "image_equivalent_tiles": 13498,
+    "exact_pixels": 2485915,
+    "total_pixels": 8981280,
+    "neighbors": {
+      "correct": 0,
+      "possible": 124233,
+      "proposed": 124233,
+      "both_unique_correct": 0,
+      "both_unique_possible": 14974,
+      "largest_unique_connected_group": 1
+    }
+  },
+  "scan": {
+    "placed": 62370,
+    "cell_and_orientation": 1,
+    "unique_exact": 1,
+    "unique_total": 11114,
+    "image_equivalent_tiles": 33337,
+    "exact_pixels": 5482479,
+    "total_pixels": 8981280,
+    "neighbors": {
+      "correct": 1486,
+      "possible": 124233,
+      "proposed": 124233,
+      "both_unique_correct": 1393,
+      "both_unique_possible": 14974,
+      "largest_unique_connected_group": 6
+    },
+    "provided_raster_matches": true,
+    "field_hits": [],
+    "field_total": 4,
+    "exact_page": false
+  },
+  "tiles": {
+    "placed": 62370,
+    "cell_and_orientation": 2,
+    "unique_exact": 0,
+    "unique_total": 11114,
+    "image_equivalent_tiles": 36092,
+    "exact_pixels": 6020104,
+    "total_pixels": 8981280,
+    "neighbors": {
+      "correct": 5255,
+      "possible": 124233,
+      "proposed": 124233,
+      "both_unique_correct": 5227,
+      "both_unique_possible": 14974,
+      "largest_unique_connected_group": 41
+    },
+    "provided_raster_matches": true,
+    "field_hits": [],
+    "field_total": 4,
+    "exact_page": false
+  }
+}

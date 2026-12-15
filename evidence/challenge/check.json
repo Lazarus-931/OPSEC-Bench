@@ -1,0 +1,17 @@
+{
+  "shuffle_seed": 744917,
+  "pdf_sha256": "1b782a3e59b038d88ad2831bc1b63d68b4bbf102e69ff2762fd597a2b04ce9f2",
+  "development_fixture": true,
+  "image_sha256": "da6e5b1c86f05b87dfe2c0e107cb3f2699a4561a3e90608a376b6498b36a7b2f",
+  "folder_and_scan_decoded_sha256": "44c6cd9c4775357e6d35e7f5490e82abc7cbc2c19ef830602f55e2af18f29338",
+  "tile_count": 62370,
+  "oracle_mismatched_pixels": 0,
+  "rotation_histogram": [
+    15625,
+    15656,
+    15557,
+    15532
+  ],
+  "distinct_observed_tiles": 11820,
+  "largest_identical_group": 21696
+}

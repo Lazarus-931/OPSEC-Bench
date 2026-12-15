@@ -1,0 +1,57 @@
+{
+  "python": "3.12.13",
+  "platform": "arm64",
+  "mujoco": "4.1.0",
+  "numpy": "2.5.5",
+  "pillow": "13.0.0",
+  "dt_s": 0.0002,
+  "duration_s": 0.6,
+  "flat_threshold": 0.999,
+  "profiles": {
+    "n2205": {
+      "pages": 1,
+      "sizes_mm": [
+        [
+          210,
+          297
+        ]
+      ],
+      "pieces": 62370,
+      "area_mm2": 62370.0,
+      "max_area_mm2": 1.0,
+      "max_width_mm": 1.0,
+      "max_length_mm": 1.0,
+      "seed": 516,
+      "settling": {
+        "settled_face_up": 29938,
+        "flat_and_still": 59491,
+        "max_center_speed_mm_s": 3.2344,
+        "min_center_z_mm": 0.059976,
+        "max_center_z_mm": 0.500865
+      },
+      "poses_sha256": "2c9af803bedc74a4438e1eeb063d7612c00700ffbecef127d452f2cac78ad877",
+      "paired_sample": {
+        "n": 192,
+        "seed": 639,
+        "sensitivity": {
+          "0.0002": {
+            "settled_face_up": 92,
+            "flat_and_still": 189,
+            "max_center_speed_mm_s": 0.0,
+            "min_center_z_mm": 0.059976,
+            "max_center_z_mm": 0.499976
+          },
+          "0.0001": {
+            "settled_face_up": 89,
+            "flat_and_still": 190,
+            "max_center_speed_mm_s": 0.0,
+            "min_center_z_mm": 0.059976,
+            "max_center_z_mm": 0.499976
+          }
+        },
+        "flat_in_both": 188,
+        "opposite_faces_when_flat": 21
+      }
+    }
+  }
+}

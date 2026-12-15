@@ -1,0 +1,3 @@
+Dark serif text and large pale-blue areas. A possible lowercase "he" appears near pixel (220,110) in this assembly, with low confidence. Orange strips have two repeated edge widths of 2 and 3 pixels, each found 186 times, plus 186 wider or solid pieces. Together these support an orange rule about 186 mm long and 17 pixels thick. Its placement and which side faces up are guesses.
+
+No complete word or number is reliable. Local clusters are packed for inspection. The global arrangement is speculative. Of 62,370 sampled shreds, 45345 appear entirely white after resampling.

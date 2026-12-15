@@ -1,0 +1,1271 @@
+{
+  "train_n": 128,
+  "epochs": 12,
+  "test_n": 32,
+  "joins": 224,
+  "weights": {
+    "reinforce_71": [
+      -0.5330193101673247,
+      -2.235961717167555,
+      -4.236606465633564
+    ],
+    "reinforce_72": [
+      3.1345823781436093,
+      2.4706468651913225,
+      -3.2367042560900883
+    ],
+    "reinforce_73": [
+      2.9322629500667095,
+      0.2744383653555777,
+      -4.2760122123699285
+    ]
+  },
+  "totals": {
+    "random": {
+      "correct_joins": 40,
+      "exact": 0
+    },
+    "greedy": {
+      "correct_joins": 66,
+      "exact": 1
+    },
+    "global_min_cost": {
+      "correct_joins": 63,
+      "exact": 1
+    },
+    "reinforce_71": {
+      "correct_joins": 18,
+      "exact": 0
+    },
+    "reinforce_72": {
+      "correct_joins": 66,
+      "exact": 1
+    },
+    "reinforce_73": {
+      "correct_joins": 41,
+      "exact": 0
+    },
+    "oracle": {
+      "correct_joins": 224,
+      "exact": 32
+    }
+  },
+  "episodes": [
+    {
+      "seed": 8000,
+      "page_x_y": [
+        3,
+        142,
+        159
+      ],
+      "scores": {
+        "random": {
+          "order": "AFBDHCGE",
+          "correct": 0
+        },
+        "greedy": {
+          "order": "AHDEBCFG",
+          "correct": 2
+        },
+        "global_min_cost": {
+          "order": "AHCFEDBG",
+          "correct": 2
+        },
+        "reinforce_71": {
+          "order": "AFHEGCDB",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "AHBDEFCG",
+          "correct": 2
+        },
+        "reinforce_73": {
+          "order": "AFHEBGDC",
+          "correct": 0
+        },
+        "oracle": {
+          "order": "AHBCEDGF",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8001,
+      "page_x_y": [
+        4,
+        154,
+        122
+      ],
+      "scores": {
+        "random": {
+          "order": "ACFBHGDE",
+          "correct": 0
+        },
+        "greedy": {
+          "order": "AEDBGHFC",
+          "correct": 1
+        },
+        "global_min_cost": {
+          "order": "AHFCBGED",
+          "correct": 3
+        },
+        "reinforce_71": {
+          "order": "AFEBHDCG",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "AEGBCFHD",
+          "correct": 0
+        },
+        "reinforce_73": {
+          "order": "AFDHECBG",
+          "correct": 2
+        },
+        "oracle": {
+          "order": "AHFDGCBE",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8002,
+      "page_x_y": [
+        3,
+        65,
+        49
+      ],
+      "scores": {
+        "random": {
+          "order": "ADBGCEFH",
+          "correct": 1
+        },
+        "greedy": {
+          "order": "AEBGCHDF",
+          "correct": 3
+        },
+        "global_min_cost": {
+          "order": "AGBFDECH",
+          "correct": 0
+        },
+        "reinforce_71": {
+          "order": "ACDHFGEB",
+          "correct": 1
+        },
+        "reinforce_72": {
+          "order": "AECHBGDF",
+          "correct": 3
+        },
+        "reinforce_73": {
+          "order": "AHDCFBGE",
+          "correct": 0
+        },
+        "oracle": {
+          "order": "AEHBDFGC",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8003,
+      "page_x_y": [
+        4,
+        61,
+        15
+      ],
+      "scores": {
+        "random": {
+          "order": "ADFHEGCB",
+          "correct": 0
+        },
+        "greedy": {
+          "order": "AEDGFCHB",
+          "correct": 1
+        },
+        "global_min_cost": {
+          "order": "ADHFCEBG",
+          "correct": 1
+        },
+        "reinforce_71": {
+          "order": "AFBCDHGE",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "AEFCGBHD",
+          "correct": 3
+        },
+        "reinforce_73": {
+          "order": "AECFBGHD",
+          "correct": 2
+        },
+        "oracle": {
+          "order": "AGHDBEFC",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8004,
+      "page_x_y": [
+        3,
+        14,
+        40
+      ],
+      "scores": {
+        "random": {
+          "order": "AHCGEDFB",
+          "correct": 1
+        },
+        "greedy": {
+          "order": "ADEHFBGC",
+          "correct": 0
+        },
+        "global_min_cost": {
+          "order": "ACGDEHFB",
+          "correct": 0
+        },
+        "reinforce_71": {
+          "order": "AFCHGBDE",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "ADHFEGBC",
+          "correct": 2
+        },
+        "reinforce_73": {
+          "order": "ADFCHGEB",
+          "correct": 2
+        },
+        "oracle": {
+          "order": "AGHDFEBC",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8005,
+      "page_x_y": [
+        4,
+        73,
+        16
+      ],
+      "scores": {
+        "random": {
+          "order": "AFEDGHCB",
+          "correct": 2
+        },
+        "greedy": {
+          "order": "AEDBCFGH",
+          "correct": 3
+        },
+        "global_min_cost": {
+          "order": "AGHCFBED",
+          "correct": 2
+        },
+        "reinforce_71": {
+          "order": "AFDECBHG",
+          "correct": 1
+        },
+        "reinforce_72": {
+          "order": "AGHEDBCF",
+          "correct": 3
+        },
+        "reinforce_73": {
+          "order": "AHGDBECF",
+          "correct": 4
+        },
+        "oracle": {
+          "order": "AHGCFEDB",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8006,
+      "page_x_y": [
+        3,
+        131,
+        186
+      ],
+      "scores": {
+        "random": {
+          "order": "ACDFHGEB",
+          "correct": 0
+        },
+        "greedy": {
+          "order": "AHEBDFCG",
+          "correct": 0
+        },
+        "global_min_cost": {
+          "order": "AHCGEBDF",
+          "correct": 0
+        },
+        "reinforce_71": {
+          "order": "ADECHFGB",
+          "correct": 4
+        },
+        "reinforce_72": {
+          "order": "AHEBDFCG",
+          "correct": 0
+        },
+        "reinforce_73": {
+          "order": "AHDFECGB",
+          "correct": 0
+        },
+        "oracle": {
+          "order": "ABCHFGDE",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8007,
+      "page_x_y": [
+        4,
+        159,
+        271
+      ],
+      "scores": {
+        "random": {
+          "order": "ADBGEFCH",
+          "correct": 0
+        },
+        "greedy": {
+          "order": "ABFGCDHE",
+          "correct": 1
+        },
+        "global_min_cost": {
+          "order": "AFGBECDH",
+          "correct": 0
+        },
+        "reinforce_71": {
+          "order": "AHGDFCBE",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "ABFGCEHD",
+          "correct": 3
+        },
+        "reinforce_73": {
+          "order": "ACGHBFDE",
+          "correct": 0
+        },
+        "oracle": {
+          "order": "AEHDGCFB",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8008,
+      "page_x_y": [
+        3,
+        116,
+        186
+      ],
+      "scores": {
+        "random": {
+          "order": "ABCHGEDF",
+          "correct": 1
+        },
+        "greedy": {
+          "order": "AHFDCGEB",
+          "correct": 3
+        },
+        "global_min_cost": {
+          "order": "ABHFGEDC",
+          "correct": 0
+        },
+        "reinforce_71": {
+          "order": "AEBFCHGD",
+          "correct": 2
+        },
+        "reinforce_72": {
+          "order": "AHFDEGCB",
+          "correct": 1
+        },
+        "reinforce_73": {
+          "order": "AGEHFDCB",
+          "correct": 1
+        },
+        "oracle": {
+          "order": "AEBCGFDH",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8009,
+      "page_x_y": [
+        4,
+        14,
+        14
+      ],
+      "scores": {
+        "random": {
+          "order": "AHCBGEFD",
+          "correct": 4
+        },
+        "greedy": {
+          "order": "ADCBGEFH",
+          "correct": 4
+        },
+        "global_min_cost": {
+          "order": "ADCBEFHG",
+          "correct": 3
+        },
+        "reinforce_71": {
+          "order": "AEBFGCDH",
+          "correct": 1
+        },
+        "reinforce_72": {
+          "order": "AEFDCBGH",
+          "correct": 7
+        },
+        "reinforce_73": {
+          "order": "AEBGHFDC",
+          "correct": 5
+        },
+        "oracle": {
+          "order": "AEFDCBGH",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8010,
+      "page_x_y": [
+        3,
+        117,
+        233
+      ],
+      "scores": {
+        "random": {
+          "order": "ADEGBCHF",
+          "correct": 1
+        },
+        "greedy": {
+          "order": "ABCEFHDG",
+          "correct": 7
+        },
+        "global_min_cost": {
+          "order": "ABCEFHDG",
+          "correct": 7
+        },
+        "reinforce_71": {
+          "order": "ADEGHCBF",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "ABCFHDGE",
+          "correct": 5
+        },
+        "reinforce_73": {
+          "order": "ADGFEHBC",
+          "correct": 2
+        },
+        "oracle": {
+          "order": "ABCEFHDG",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8011,
+      "page_x_y": [
+        4,
+        136,
+        95
+      ],
+      "scores": {
+        "random": {
+          "order": "ACFGEDHB",
+          "correct": 1
+        },
+        "greedy": {
+          "order": "AHEBCFGD",
+          "correct": 0
+        },
+        "global_min_cost": {
+          "order": "ABHDFGEC",
+          "correct": 2
+        },
+        "reinforce_71": {
+          "order": "AGBFHDCE",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "ABHFDECG",
+          "correct": 2
+        },
+        "reinforce_73": {
+          "order": "AFBGEHDC",
+          "correct": 1
+        },
+        "oracle": {
+          "order": "AEDFBHCG",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8012,
+      "page_x_y": [
+        3,
+        46,
+        259
+      ],
+      "scores": {
+        "random": {
+          "order": "ABHCGDFE",
+          "correct": 1
+        },
+        "greedy": {
+          "order": "AHFCGDEB",
+          "correct": 1
+        },
+        "global_min_cost": {
+          "order": "AHFCEDBG",
+          "correct": 0
+        },
+        "reinforce_71": {
+          "order": "AGFBDCHE",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "ADCEFGHB",
+          "correct": 4
+        },
+        "reinforce_73": {
+          "order": "ADCHEGFB",
+          "correct": 1
+        },
+        "oracle": {
+          "order": "ADEFGHCB",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8013,
+      "page_x_y": [
+        4,
+        24,
+        148
+      ],
+      "scores": {
+        "random": {
+          "order": "ABFEDCGH",
+          "correct": 1
+        },
+        "greedy": {
+          "order": "ADBHCFEG",
+          "correct": 1
+        },
+        "global_min_cost": {
+          "order": "ABHDCFGE",
+          "correct": 3
+        },
+        "reinforce_71": {
+          "order": "AEBFDGHC",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "ADCFEGHB",
+          "correct": 1
+        },
+        "reinforce_73": {
+          "order": "AFDEHCBG",
+          "correct": 0
+        },
+        "oracle": {
+          "order": "ABDHECFG",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8014,
+      "page_x_y": [
+        3,
+        132,
+        41
+      ],
+      "scores": {
+        "random": {
+          "order": "AEHGDFBC",
+          "correct": 0
+        },
+        "greedy": {
+          "order": "ADFCEHBG",
+          "correct": 1
+        },
+        "global_min_cost": {
+          "order": "ADGFCEHB",
+          "correct": 1
+        },
+        "reinforce_71": {
+          "order": "ABDHGCFE",
+          "correct": 1
+        },
+        "reinforce_72": {
+          "order": "ADFCEHBG",
+          "correct": 1
+        },
+        "reinforce_73": {
+          "order": "ABDCFGEH",
+          "correct": 1
+        },
+        "oracle": {
+          "order": "ADEFGCBH",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8015,
+      "page_x_y": [
+        4,
+        171,
+        31
+      ],
+      "scores": {
+        "random": {
+          "order": "AEGBHFCD",
+          "correct": 1
+        },
+        "greedy": {
+          "order": "ABFCGHED",
+          "correct": 5
+        },
+        "global_min_cost": {
+          "order": "ADGHECFB",
+          "correct": 0
+        },
+        "reinforce_71": {
+          "order": "ADBCFEHG",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "ADGHBFCE",
+          "correct": 2
+        },
+        "reinforce_73": {
+          "order": "ADBFCGHE",
+          "correct": 3
+        },
+        "oracle": {
+          "order": "ABFCGEDH",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8016,
+      "page_x_y": [
+        3,
+        167,
+        49
+      ],
+      "scores": {
+        "random": {
+          "order": "ADGFCEBH",
+          "correct": 0
+        },
+        "greedy": {
+          "order": "AEBGCFDH",
+          "correct": 0
+        },
+        "global_min_cost": {
+          "order": "AECHDFBG",
+          "correct": 1
+        },
+        "reinforce_71": {
+          "order": "AGFHEDCB",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "ABFCHDEG",
+          "correct": 1
+        },
+        "reinforce_73": {
+          "order": "ABFGECHD",
+          "correct": 3
+        },
+        "oracle": {
+          "order": "ABCDFGEH",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8017,
+      "page_x_y": [
+        4,
+        38,
+        33
+      ],
+      "scores": {
+        "random": {
+          "order": "ADEHFGCB",
+          "correct": 0
+        },
+        "greedy": {
+          "order": "ABGDFHCE",
+          "correct": 2
+        },
+        "global_min_cost": {
+          "order": "ABGDFHCE",
+          "correct": 2
+        },
+        "reinforce_71": {
+          "order": "AFGHDBCE",
+          "correct": 1
+        },
+        "reinforce_72": {
+          "order": "AEDFHCBG",
+          "correct": 1
+        },
+        "reinforce_73": {
+          "order": "AFGHDCEB",
+          "correct": 1
+        },
+        "oracle": {
+          "order": "AHCEGFBD",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8018,
+      "page_x_y": [
+        3,
+        97,
+        228
+      ],
+      "scores": {
+        "random": {
+          "order": "ABHGFECD",
+          "correct": 1
+        },
+        "greedy": {
+          "order": "ABCEGDHF",
+          "correct": 2
+        },
+        "global_min_cost": {
+          "order": "AGDBCFHE",
+          "correct": 4
+        },
+        "reinforce_71": {
+          "order": "AEDHBFCG",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "AGHFDBCE",
+          "correct": 4
+        },
+        "reinforce_73": {
+          "order": "AEDHFBGC",
+          "correct": 0
+        },
+        "oracle": {
+          "order": "AGFHDBCE",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8019,
+      "page_x_y": [
+        4,
+        46,
+        41
+      ],
+      "scores": {
+        "random": {
+          "order": "AFBGECDH",
+          "correct": 4
+        },
+        "greedy": {
+          "order": "ADEBFGHC",
+          "correct": 0
+        },
+        "global_min_cost": {
+          "order": "ADEBHGFC",
+          "correct": 1
+        },
+        "reinforce_71": {
+          "order": "ACBGEHDF",
+          "correct": 2
+        },
+        "reinforce_72": {
+          "order": "ADEBHGFC",
+          "correct": 1
+        },
+        "reinforce_73": {
+          "order": "ABHDGECF",
+          "correct": 2
+        },
+        "oracle": {
+          "order": "AHGECDFB",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8020,
+      "page_x_y": [
+        3,
+        145,
+        126
+      ],
+      "scores": {
+        "random": {
+          "order": "ABGHCEDF",
+          "correct": 2
+        },
+        "greedy": {
+          "order": "AEGDCHFB",
+          "correct": 2
+        },
+        "global_min_cost": {
+          "order": "AEGBFHDC",
+          "correct": 1
+        },
+        "reinforce_71": {
+          "order": "ABDFEHCG",
+          "correct": 1
+        },
+        "reinforce_72": {
+          "order": "AEFGHDCB",
+          "correct": 1
+        },
+        "reinforce_73": {
+          "order": "AFEBDCHG",
+          "correct": 0
+        },
+        "oracle": {
+          "order": "ADEGHCFB",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8021,
+      "page_x_y": [
+        4,
+        118,
+        228
+      ],
+      "scores": {
+        "random": {
+          "order": "ABCHDFGE",
+          "correct": 1
+        },
+        "greedy": {
+          "order": "ADGFHCBE",
+          "correct": 3
+        },
+        "global_min_cost": {
+          "order": "ADGFCBEH",
+          "correct": 5
+        },
+        "reinforce_71": {
+          "order": "AHGEDCFB",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "ADGHCFEB",
+          "correct": 1
+        },
+        "reinforce_73": {
+          "order": "AHDEGCFB",
+          "correct": 1
+        },
+        "oracle": {
+          "order": "AEHDGFCB",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8022,
+      "page_x_y": [
+        3,
+        55,
+        235
+      ],
+      "scores": {
+        "random": {
+          "order": "AHBEFDCG",
+          "correct": 4
+        },
+        "greedy": {
+          "order": "ADFBEHCG",
+          "correct": 3
+        },
+        "global_min_cost": {
+          "order": "ACGHFBED",
+          "correct": 5
+        },
+        "reinforce_71": {
+          "order": "AFBGECDH",
+          "correct": 1
+        },
+        "reinforce_72": {
+          "order": "ADFBEHCG",
+          "correct": 3
+        },
+        "reinforce_73": {
+          "order": "ABHFCDEG",
+          "correct": 1
+        },
+        "oracle": {
+          "order": "AHFBEDCG",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8023,
+      "page_x_y": [
+        4,
+        53,
+        223
+      ],
+      "scores": {
+        "random": {
+          "order": "ADHGCFBE",
+          "correct": 2
+        },
+        "greedy": {
+          "order": "ACGEBFDH",
+          "correct": 2
+        },
+        "global_min_cost": {
+          "order": "ACGBFEDH",
+          "correct": 1
+        },
+        "reinforce_71": {
+          "order": "AHCDEFGB",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "ABECGDHF",
+          "correct": 0
+        },
+        "reinforce_73": {
+          "order": "AFEHCDGB",
+          "correct": 1
+        },
+        "oracle": {
+          "order": "ADGCHEBF",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8024,
+      "page_x_y": [
+        3,
+        70,
+        27
+      ],
+      "scores": {
+        "random": {
+          "order": "ABGEHCFD",
+          "correct": 1
+        },
+        "greedy": {
+          "order": "ABFHECDG",
+          "correct": 3
+        },
+        "global_min_cost": {
+          "order": "ABFHDGEC",
+          "correct": 5
+        },
+        "reinforce_71": {
+          "order": "ACGFBEHD",
+          "correct": 1
+        },
+        "reinforce_72": {
+          "order": "ABDGECHF",
+          "correct": 3
+        },
+        "reinforce_73": {
+          "order": "ACGFBDEH",
+          "correct": 0
+        },
+        "oracle": {
+          "order": "AHDGECBF",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8025,
+      "page_x_y": [
+        4,
+        64,
+        280
+      ],
+      "scores": {
+        "random": {
+          "order": "ACHDBGEF",
+          "correct": 2
+        },
+        "greedy": {
+          "order": "AHEGCDBF",
+          "correct": 1
+        },
+        "global_min_cost": {
+          "order": "AHGCFDEB",
+          "correct": 2
+        },
+        "reinforce_71": {
+          "order": "ABHCGEDF",
+          "correct": 1
+        },
+        "reinforce_72": {
+          "order": "AHBCDGFE",
+          "correct": 1
+        },
+        "reinforce_73": {
+          "order": "ADHCFBGE",
+          "correct": 3
+        },
+        "oracle": {
+          "order": "ADBCFHGE",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8026,
+      "page_x_y": [
+        3,
+        35,
+        196
+      ],
+      "scores": {
+        "random": {
+          "order": "ACEDFHGB",
+          "correct": 3
+        },
+        "greedy": {
+          "order": "AHCDBGFE",
+          "correct": 1
+        },
+        "global_min_cost": {
+          "order": "AHEFCDBG",
+          "correct": 1
+        },
+        "reinforce_71": {
+          "order": "ADHECGFB",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "AEFGCDBH",
+          "correct": 1
+        },
+        "reinforce_73": {
+          "order": "AGHCEFBD",
+          "correct": 0
+        },
+        "oracle": {
+          "order": "AHGCBEDF",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8027,
+      "page_x_y": [
+        4,
+        15,
+        106
+      ],
+      "scores": {
+        "random": {
+          "order": "AEFCHBGD",
+          "correct": 1
+        },
+        "greedy": {
+          "order": "AEDFHCBG",
+          "correct": 5
+        },
+        "global_min_cost": {
+          "order": "AEFHCBGD",
+          "correct": 4
+        },
+        "reinforce_71": {
+          "order": "ABGHDCEF",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "AGFHCBDE",
+          "correct": 4
+        },
+        "reinforce_73": {
+          "order": "AGBFEHCD",
+          "correct": 1
+        },
+        "oracle": {
+          "order": "AEDGFHCB",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8028,
+      "page_x_y": [
+        3,
+        23,
+        271
+      ],
+      "scores": {
+        "random": {
+          "order": "AEBFDGCH",
+          "correct": 2
+        },
+        "greedy": {
+          "order": "ABFDGHEC",
+          "correct": 2
+        },
+        "global_min_cost": {
+          "order": "AFBDGHEC",
+          "correct": 1
+        },
+        "reinforce_71": {
+          "order": "ACBEFHDG",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "AFBDGHEC",
+          "correct": 1
+        },
+        "reinforce_73": {
+          "order": "AEBCGFHD",
+          "correct": 0
+        },
+        "oracle": {
+          "order": "AHEGCDBF",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8029,
+      "page_x_y": [
+        4,
+        31,
+        15
+      ],
+      "scores": {
+        "random": {
+          "order": "AHBFCEGD",
+          "correct": 0
+        },
+        "greedy": {
+          "order": "AHCGBEDF",
+          "correct": 5
+        },
+        "global_min_cost": {
+          "order": "AFEDHCGB",
+          "correct": 3
+        },
+        "reinforce_71": {
+          "order": "ABFCDGEH",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "AHDFCGBE",
+          "correct": 4
+        },
+        "reinforce_73": {
+          "order": "AHDBECGF",
+          "correct": 2
+        },
+        "oracle": {
+          "order": "ADFHCGBE",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8030,
+      "page_x_y": [
+        3,
+        48,
+        33
+      ],
+      "scores": {
+        "random": {
+          "order": "AHDEFGBC",
+          "correct": 1
+        },
+        "greedy": {
+          "order": "ABHDEFCG",
+          "correct": 1
+        },
+        "global_min_cost": {
+          "order": "AGCBHEFD",
+          "correct": 3
+        },
+        "reinforce_71": {
+          "order": "ADBEGFHC",
+          "correct": 0
+        },
+        "reinforce_72": {
+          "order": "AHEFDCBG",
+          "correct": 1
+        },
+        "reinforce_73": {
+          "order": "ADEHBCGF",
+          "correct": 1
+        },
+        "oracle": {
+          "order": "AGCBFEHD",
+          "correct": 7
+        }
+      }
+    },
+    {
+      "seed": 8031,
+      "page_x_y": [
+        4,
+        152,
+        69
+      ],
+      "scores": {
+        "random": {
+          "order": "AGBCFDHE",
+          "correct": 2
+        },
+        "greedy": {
+          "order": "AEFCGDHB",
+          "correct": 1
+        },
+        "global_min_cost": {
+          "order": "AEBCFGDH",
+          "correct": 0
+        },
+        "reinforce_71": {
+          "order": "ABDCEGHF",
+          "correct": 1
+        },
+        "reinforce_72": {
+          "order": "AFGDEBCH",
+          "correct": 0
+        },
+        "reinforce_73": {
+          "order": "ABDFECGH",
+          "correct": 1
+        },
+        "oracle": {
+          "order": "ACBGHEFD",
+          "correct": 7
+        }
+      }
+    }
+  ]
+}
