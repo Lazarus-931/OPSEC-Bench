@@ -3,11 +3,11 @@
 import hashlib
 import subprocess
 import tempfile
-import urllib.request
 from pathlib import Path
 
 from reportlab.lib.colors import HexColor
 from reportlab.lib.pagesizes import A4
+from reportlab.lib.utils import ImageReader
 from reportlab.pdfgen.canvas import Canvas
 
 PDF = Path("output/pdf/records.pdf")
@@ -77,8 +77,18 @@ def generate():
         path = Path("references") / f"{stem}.pdf"
         path.parent.mkdir(exist_ok=True)
         if not path.exists():
-            with urllib.request.urlopen(url, timeout=40) as response:
-                data = response.read()
+            data = subprocess.check_output(
+                [
+                    "curl",
+                    "--fail",
+                    "--silent",
+                    "--show-error",
+                    "--location",
+                    "--max-time",
+                    "60",
+                    url,
+                ]
+            )
             if hashlib.sha256(data).hexdigest() != digest:
                 raise ValueError(f"Review updated form at {url}")
             path.write_bytes(data)
@@ -106,7 +116,9 @@ def generate():
                 ],
                 check=True,
             )
-            c.drawImage(str(out.with_suffix(".png")), 0, 0, 1000 * 612 / 792, 1000)
+            c.drawImage(
+                ImageReader(str(out.with_suffix(".png"))), 0, 0, 1000 * 612 / 792, 1000
+            )
 
     def fill(values):
         c.setFillColor(HexColor("#08366b"))

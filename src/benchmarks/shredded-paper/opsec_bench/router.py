@@ -143,13 +143,37 @@ def run(model, seed, path, max_tokens=4096, direct=False):
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser()
-    cli.add_argument("--model")
+    mode = cli.add_mutually_exclusive_group()
+    mode.add_argument("--model")
+    mode.add_argument(
+        "--export",
+        type=Path,
+        help="Write the model-neutral text prompt without an API call",
+    )
+    mode.add_argument(
+        "--answer", type=Path, help="Score a saved text reply for this seed"
+    )
     cli.add_argument("--seed", type=int, default=8000)
     cli.add_argument("--output", type=Path, default=Path("evidence/router.json"))
     cli.add_argument("--max-tokens", type=int, default=4096)
     cli.add_argument("--direct", action="store_true")
     args = cli.parse_args()
-    if args.model:
+    if args.export:
+        args.export.parent.mkdir(parents=True, exist_ok=True)
+        args.export.write_text(prompt(generate(args.seed).costs))
+    elif args.answer:
+        episode = generate(args.seed)
+        order = parse(args.answer.read_text())
+        print(
+            json.dumps(
+                {
+                    "seed": args.seed,
+                    "order": letters(order),
+                    "correct_joins": int(episode.rewards(order).sum()),
+                }
+            )
+        )
+    elif args.model:
         run(args.model, args.seed, args.output, args.max_tokens, args.direct)
     else:
         print(*[m for m, e in catalog().items() if zero_price(e)], sep="\n")

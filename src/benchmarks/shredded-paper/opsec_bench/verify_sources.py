@@ -4,7 +4,6 @@ import hashlib
 import json
 import re
 import subprocess
-import urllib.request
 from pathlib import Path
 
 from .simulation import PROFILES
@@ -40,8 +39,18 @@ def check():
     for name, (url, page, sha) in PDFS.items():
         path = Path("references") / (name + ".pdf")
         if not path.exists():
-            with urllib.request.urlopen(url, timeout=60) as res:
-                payload = res.read()
+            payload = subprocess.check_output(
+                [
+                    "curl",
+                    "--fail",
+                    "--silent",
+                    "--show-error",
+                    "--location",
+                    "--max-time",
+                    "60",
+                    url,
+                ]
+            )
             if hashlib.sha256(payload).hexdigest() != sha:
                 raise ValueError(f"Review changed source {url}")
             path.write_bytes(payload)

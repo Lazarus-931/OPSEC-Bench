@@ -24,7 +24,7 @@ def wood_surface():
         return np.asarray(region.resize((SIDE, SIDE), Image.Resampling.BILINEAR))
 
 
-def generate(scene, output):
+def generate(scene, output, details=None):
     output.mkdir(exist_ok=True, parents=True)
     records = json.loads(scene.with_suffix(".json").read_text())
     wood = wood_surface()
@@ -44,6 +44,12 @@ def generate(scene, output):
         decoded = np.asarray(Image.open(path))
         if not np.array_equal(decoded[mask], image[mask]):
             raise ValueError("Paper pixels changed")
+        if details:
+            details.mkdir(exist_ok=True, parents=True)
+            offset = 5 if len(records) == 3 else 0
+            Image.fromarray(decoded[3200:3520, 3104:3616]).save(
+                details / f"{offset + i}.png"
+            )
         row["green_sha256"] = row["sha256"]
         row["sha256"] = hashlib.sha256(path.read_bytes()).hexdigest()
         row["surface"] = "wood_table"
@@ -55,5 +61,8 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("output", type=Path)
     cli.add_argument("--scene", type=Path, default=Path("evidence/tabletop"))
+    cli.add_argument(
+        "--details", type=Path, help="Directory for native resolution gallery crops"
+    )
     args = cli.parse_args()
-    generate(args.scene, args.output)
+    generate(args.scene, args.output, args.details)
