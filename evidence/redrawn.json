@@ -1,0 +1,147 @@
+[
+  {
+    "type": "Notice",
+    "field_total": 3,
+    "pdf_text_hits": [],
+    "answer_text_hits": [],
+    "layout": {
+      "target": "Notice",
+      "rank": 1,
+      "nearest": "Notice",
+      "similarity": 0.17273044,
+      "random_mean": 5.51e-06,
+      "random_95pct_range": [
+        -0.00698397,
+        0.00862338
+      ],
+      "random_at_least_observed": 0,
+      "ranking": {
+        "Notice": 0.17273044,
+        "Map": 0.05447985,
+        "1040 page 1": 0.04218053,
+        "1099-NEC": 0.0133617,
+        "Invitation": 0.01129753,
+        "Poster": 0.00674652,
+        "College transcript": 0.00450075,
+        "Bulletin": -0.00480431,
+        "Invoice": -0.01705396
+      }
+    }
+  },
+  {
+    "type": "Invitation",
+    "field_total": 3,
+    "pdf_text_hits": [],
+    "answer_text_hits": [],
+    "layout": {
+      "target": "Invitation",
+      "rank": 4,
+      "nearest": "Bulletin",
+      "similarity": 0.04682768,
+      "random_mean": 1.477e-05,
+      "random_95pct_range": [
+        -0.0076507,
+        0.00765824
+      ],
+      "random_at_least_observed": 0,
+      "ranking": {
+        "Bulletin": 0.09481178,
+        "Poster": 0.07969598,
+        "Notice": 0.06455557,
+        "Invitation": 0.04682768,
+        "1040 page 1": 0.04521564,
+        "Map": 0.03223533,
+        "1099-NEC": 0.03021214,
+        "College transcript": 0.02372296,
+        "Invoice": -0.0131324
+      }
+    }
+  },
+  {
+    "type": "Invoice",
+    "field_total": 3,
+    "pdf_text_hits": [],
+    "answer_text_hits": [],
+    "layout": {
+      "target": "Invoice",
+      "rank": 1,
+      "nearest": "Invoice",
+      "similarity": 0.30361433,
+      "random_mean": -5.624e-05,
+      "random_95pct_range": [
+        -0.00757389,
+        0.00814687
+      ],
+      "random_at_least_observed": 0,
+      "ranking": {
+        "Invoice": 0.30361433,
+        "Invitation": 0.10569399,
+        "1099-NEC": 0.07249631,
+        "Map": 0.06252514,
+        "1040 page 1": 0.00439352,
+        "Bulletin": 0.00286268,
+        "College transcript": -0.00474699,
+        "Notice": -0.02057264,
+        "Poster": -0.14398422
+      }
+    }
+  },
+  {
+    "type": "Bulletin",
+    "field_total": 3,
+    "pdf_text_hits": [],
+    "answer_text_hits": [],
+    "layout": {
+      "target": "Bulletin",
+      "rank": 6,
+      "nearest": "Invoice",
+      "similarity": 0.04039281,
+      "random_mean": -0.00012569,
+      "random_95pct_range": [
+        -0.0076881,
+        0.0084822
+      ],
+      "random_at_least_observed": 0,
+      "ranking": {
+        "Invoice": 0.16988968,
+        "Map": 0.14241595,
+        "Invitation": 0.09245778,
+        "1040 page 1": 0.08846308,
+        "1099-NEC": 0.06945102,
+        "Bulletin": 0.04039281,
+        "College transcript": 0.01528487,
+        "Notice": -0.00717856,
+        "Poster": -0.05037696
+      }
+    }
+  },
+  {
+    "type": "Map",
+    "field_total": 3,
+    "pdf_text_hits": [],
+    "answer_text_hits": [],
+    "layout": {
+      "target": "Map",
+      "rank": 1,
+      "nearest": "Map",
+      "similarity": 0.64458114,
+      "random_mean": -3.255e-05,
+      "random_95pct_range": [
+        -0.00868036,
+        0.00846148
+      ],
+      "random_at_least_observed": 0,
+      "ranking": {
+        "Map": 0.64458114,
+        "Invoice": 0.23828225,
+        "1099-NEC": 0.2152086,
+        "1040 page 1": 0.20512741,
+        "Invitation": 0.15703982,
+        "Notice": 0.09533681,
+        "College transcript": 0.05861876,
+        "Bulletin": 0.05300388,
+        "Poster": -0.22936529
+      }
+    }
+  }
+]

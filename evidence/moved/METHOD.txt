@@ -1,0 +1,10 @@
+Pine blind trial. Only the five supplied tabletop images provided evidence.
+Each answer.csv is a complete placement hypothesis. Each assembled.png is a diagnostic view. The page layouts cannot be inferred reliably from the local groups. I did not recover any whole words confidently.
+
+I separated paper from wood by color, took connected components and compared the rasterized silhouettes with rotated 12-pixel squares. One false merger on each of pages 2, 4 and 5 needed a local square-mask search. For those three centers I used the center color for display. I estimated rotation modulo a quarter turn and inverted an approximate bilinear sampler using regularized least squares. Color and slope continuity selected candidate matches. I trained small classifiers on artificial seams across interiors of pieces in each image, including a version with synthetic resampling of the same pixels. A greedy assembler used reciprocal ranks, cycle support and collision checks. No external fonts, learned weights or reference pages were used.
+
+Most exact matches remain ambiguous. Group positions, absolute rotations and the layout of solid areas are heuristic. For page 5 I used the observed distribution of blue shades to order groups vertically. This ordering and the gradient direction are a guess. For pages 1 to 4 I used color and density to distribute disconnected groups. Detailed observations are in the per-page text files.
+
+check.py tests the CSV header, dimensions, coordinate ranges and uniqueness. These checks cannot measure correctness against the original pages.
+
+Elapsed to final CSV and text checks was approximately 7 minutes 16 seconds from 18:06:37 to 18:13:53 local time. All five checks passed, with 62,370 unique centers and destination cells per page and a minimum center separation of 20 pixels.

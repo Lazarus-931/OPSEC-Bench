@@ -1,0 +1,6 @@
+Small navy serif letter fragments, thicker dark strokes, orange rules, and a broad area of pale blue. I see fragments resembling lowercase e and n, with no reliable word order.
+I could not read a complete word with confidence.
+Estimated entirely white squares after resampling: 45327 of 62,370.
+Local joins are hypotheses from pixel continuity. The overall layout, disconnected fragments, solid-color placements and absolute orientations are guesses.
+Uniform RGB squares after resampling, including white: 50958 of 62,370. These cannot be individually distinguished by their interior pixels.
+I counted 5,197 solid pale blue squares and 184 solid orange ones. A long narrow orange rule seems likely.

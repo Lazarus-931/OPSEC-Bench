@@ -1,0 +1,12 @@
+White paper with black ruling, gray cells totaling roughly 1845 square mm, blue and red lettering.
+Readable text: no confirmed full words, names or numbers. The pieces contain partial letter strokes and curves, with too many plausible joins to verify their order.
+Guesses: every printed word including the red notice, all labels, the type of document and the arrangement of the fields. [unknown] marks missing content.
+
+Evidence and method
+Segmented the table image by color and found 62,370 separate shreds. Fit the silhouette of each to a rotated square. This leaves four possible orientations per shred. Measured repeated straight strokes, paper colors and partial letters. There was no reliable way to order complete lines. The page is a speculative facsimile.
+
+Exact pixel counts for selected ink and fill colors in the input image, excluding intermediate shades
+#a63122  11154 pixels
+#08366b  9353 pixels
+#c0c0c0  265668 pixels
+#000000  85468 pixels

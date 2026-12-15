@@ -1,0 +1,9 @@
+Read directly: no complete words, names or numbers could be verified. [unknown] marks unreadable text.
+Inferred layout: I found 32 blue shades separated by white lines, almost exclusively adjacent shades within each piece. Contour bands use measured colors and approximate frequencies. The outlines, orientation and swatch order are guesses. Eight distinct additional colors each occupy roughly 67 square mm. All positions, groupings, counts and graphic values are estimates. No data values recovered.
+
+Measured evidence from the inner 10 x 10 pixels of 62,370 approximately aligned fragments. Exact palette hits among the common ink colors include 803 navy (RGB (21, 45, 72)), 92 blue (RGB (49, 102, 146)). Counts are numbers of fragments, not areas.
+The PDF illustrates a possible layout only. No ordering of letters or words was established.
+
+Refinement. Among 2,896 fragments containing two common chart shades with at least two pixels each, 2,895 had a red channel step of 3 or 4, consistent with neighbors in the palette. I approximated the shade frequencies with angular bands, choosing their vertical positions to fit the measured amounts of solid fill. The overall arrangement and direction remain unverified.
+
+Method and time. I separated the pieces by color and connected components, estimated rotations by fitting square silhouettes, then compared color coverage and edge geometry. I tested edge matching on text samples across the set. Approximately seven minutes for the first pass and three and a half minutes for refinement, shared across all five pages.

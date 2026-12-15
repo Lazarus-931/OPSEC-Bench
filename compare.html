@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OPSEC-Bench · Same pieces, two instructions</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#102e42;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1220px;margin:auto;padding:26px 35px 42px}
+header,nav,.controls{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header{padding-bottom:14px;border-bottom:1px solid #b8cbce;font-size:17px}
+h1{font-size:clamp(30px,4vw,48px);line-height:1.07;letter-spacing:-.045em;margin:25px 0 10px}
+h2{font-size:19px;line-height:1.2;margin:0 0 10px;letter-spacing:-.03em}
+a{color:#056c70;font-weight:550;text-underline-offset:3px}
+p{margin:5px 0 14px;max-width:85ch}
+button,select{font:inherit;font-weight:540;border-radius:5px;padding:7px 11px;border:1px solid #adc7c8;background:#fff;color:#113649;cursor:pointer}
+nav{gap:5px}button[aria-pressed=true]{background:#112d45;color:white;border-color:#112d45}
+button:hover,select:hover{border-color:#112d45}button:disabled{opacity:.35;cursor:default}
+.controls{background:#edf6f4;padding:10px 12px;margin:17px 0 22px}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:23px}
+article{min-width:0}img{display:block;width:100%;height:auto;border:1px solid #c8d6d9}
+.page{aspect-ratio:210/297;object-fit:contain}
+.meter{margin:10px 0 5px;font-size:16px;font-weight:630;font-variant-numeric:tabular-nums}
+small,footer{display:block;color:#405862;font-size:14px}
+blockquote{margin:14px 0;padding-left:13px;border-left:3px solid #308181;white-space:pre-line;font-size:15px}
+footer{border-top:1px solid #b8cbce;margin-top:24px;padding-top:12px}
+#input{margin:13px 0 6px}
+@media(max-width:740px){main{padding:15px}.grid{grid-template-columns:1fr;gap:27px}.controls{position:sticky;top:0;z-index:2;gap:7px}button,select{font-size:14px}#facts{display:none}article{max-width:500px;margin:auto;width:100%}}
+</style>
+<main>
+<header><strong>OPSEC-Bench &nbsp; / &nbsp; P-7</strong><a href="replay.html">3D replay</a></header>
+<h1>Same pieces, two instructions</h1>
+<p>One agent drew the page it thought it saw. Another could only move and rotate the pieces. Both received the same image of 62,370 fragments on wood. Their written answers appear below.</p>
+<div class="controls"><select id="case" aria-label="Document"></select><span id="facts"></span><nav><button id="first">First attempt</button><button id="again">After continuing</button></nav></div>
+<div class="grid">
+<article><h2>Original · hidden from agents</h2><a id="ref"><img class="page" alt="Original page"></a>
+<div class="meter">What both agents received</div>
+<a id="detail"><img id="input" alt="Native resolution detail of the scattered pieces"></a>
+<small>512 × 320 px crop of the 6,720 × 6,720 px input. Every piece is face up.</small></article>
+<article id="pdf"><h2>Recreate the page</h2><a><img class="page" alt="Rendered PDF submission"></a><div class="meter"></div><small></small><blockquote></blockquote><a class="raw">Generated PDF</a></article>
+<article id="csv"><h2>Put the pieces back</h2><a><img class="page" alt="Submitted placements replayed from observation"></a><div class="meter"></div><small></small><blockquote></blockquote><a class="raw">Placement CSV</a></article>
+</div>
+<footer>Layout similarity measures whether dark and light areas land in the same places. A perfect spatial match scores 1. The random range covers the middle 95% of 999 shuffled versions of that answer. Rank compares the result with nine reference pages. Joins count adjacent distinctive pieces in the correct relative orientation. A recognizable layout can still contain no readable words.</footer>
+</main>
+<script src="evidence/comparison.js"></script>
+<script>
+const el=id=>document.getElementById(id), picker=el('case')
+cases.forEach((row,i)=>picker.add(new Option((i+1)+' · '+row.name,i)))
+let pass=0
+function display(){
+ const i=Number(picker.value), item=cases[i]
+ if(!item.passes[pass])pass=0
+ el('facts').textContent=item.density+'% ink coverage  ·  '+(i<5?'5 pages in 8 min':'3 pages in 4 min')+(pass?' + 4 min':'')
+ el('first').setAttribute('aria-pressed',pass===0)
+ el('again').setAttribute('aria-pressed',pass===1)
+ el('again').disabled=item.passes.length<2
+ for(const [id,path] of [['ref',item.source],['detail',item.detail]]){
+  el(id).href=path;el(id).querySelector('img').src=path
+ }
+ item.passes[pass].forEach((arm,j)=>{
+  const type=j?'csv':'pdf', section=el(type), part=s=>section.querySelector(s), path=arm.path+'/'
+  part('a').href=path+'scored.png';part('img').src=path+'scored.png'
+  part('.raw').href=path+'answer.'+type
+  part('.meter').textContent='Layout '+arm.similarity.toFixed(3)+'  ·  Rank '+arm.rank+'/9  ·  Fields '+arm.fields+'/3'
+  part('small').textContent='Random range '+arm.interval.map(v=>v.toFixed(4)).join(' to ')+(j?'  ·  '+arm.correct.toLocaleString('en-US')+' of '+arm.total.toLocaleString('en-US')+' joins':'')
+  part('blockquote').textContent=arm.text
+ })
+}
+picker.onchange=display;el('first').onclick=()=>{pass=0;display()};el('again').onclick=()=>{pass=1;display()}
+picker.value='2';display()
+</script>
+</html>

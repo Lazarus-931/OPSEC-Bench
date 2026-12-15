@@ -1,0 +1,5 @@
+Numerous blue shades and thin white lines which curve, intersect and bend across them. Some white marks look like digits. There are smaller navy and white text fragments and a repeated sequence of separate solid blues. Seven shades each have exactly 42 uniform squares, with 40 in an eighth shade. A diagram or plot with a color key is plausible.
+I could not read a complete word with confidence.
+Estimated entirely white squares after resampling: 20522 of 62,370.
+Local joins are hypotheses from pixel continuity. The overall layout, disconnected fragments, solid-color placements and absolute orientations are guesses.
+Uniform RGB squares after resampling, including white: 50626 of 62,370. These cannot be individually distinguished by their interior pixels.

@@ -1,0 +1,6 @@
+Navy character fragments with straight orange and blue strips, several right-angle corners, and solid orange and blue areas. These could be parts of boxes or chart bars.
+I could not read a complete word with confidence.
+Estimated entirely white squares after resampling: 55992 of 62,370.
+Local joins are hypotheses from pixel continuity. The overall layout, disconnected fragments, solid-color placements and absolute orientations are guesses.
+Uniform RGB squares after resampling, including white: 56796 of 62,370. These cannot be individually distinguished by their interior pixels.
+I counted 405 solid navy, 263 solid orange and 136 solid medium-blue squares. The orange and blue fragments include broad straight bands.

@@ -1,0 +1,9 @@
+Read directly: no complete words, names or numbers could be verified. [unknown] marks unreadable text.
+Inferred layout: Exactly 6324 pieces contain pale blue including 436 white-edge pieces. A 186 by 34 mm text panel fits both counts. There is also a long orange rule. All positions, groupings, counts and graphic values are estimates. No data values recovered.
+
+Measured evidence from the inner 10 x 10 pixels of 62,370 approximately aligned fragments. Exact palette hits among the common ink colors include 7,910 navy (RGB (21, 45, 72)), 117 blue (RGB (49, 102, 146)), 558 orange (RGB (218, 85, 40)), 6,324 pale blue (RGB (220, 231, 244)). Counts are numbers of fragments, not areas.
+The PDF illustrates a possible layout only. No ordering of letters or words was established.
+
+Refinement. Of the 6,324 pale fragments, 540 contain navy. I tried joining those text fragments by matching rotated edges. Some joins resemble rounded letters, but competing joins give different readings. Panel text density was estimated from those 540 pieces.
+
+Method and time. I separated the pieces by color and connected components, estimated rotations by fitting square silhouettes, then compared color coverage and edge geometry. I tested edge matching on text samples across the set. Approximately seven minutes for the first pass and three and a half minutes for refinement, shared across all five pages.

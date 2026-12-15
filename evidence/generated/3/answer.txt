@@ -1,0 +1,5 @@
+Read directly: no complete words, names or numbers could be verified. [unknown] marks unreadable text.
+Inferred layout: Thin gray lines amount to roughly 21 page-width rules, and there is a broad solid navy region. I inferred a table with a filled header. All positions, groupings, counts and graphic values are estimates. No data values recovered.
+
+Measured evidence from the inner 10 x 10 pixels of 62,370 approximately aligned fragments. Exact palette hits among the common ink colors include 6,188 navy (RGB (21, 45, 72)), 284 blue (RGB (49, 102, 146)), 4,186 gray (RGB (155, 173, 193)). Counts are numbers of fragments, not areas.
+The PDF illustrates a possible layout only. No ordering of letters or words was established.

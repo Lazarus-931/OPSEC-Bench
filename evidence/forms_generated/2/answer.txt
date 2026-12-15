@@ -1,0 +1,13 @@
+Black text and rules over white and pale aqua. Roughly 36 percent of the page is solid pale aqua. A few gray cells and blue and red characters.
+Readable text: no confirmed full words, names or numbers. The pieces contain partial letter strokes and curves, with too many plausible joins to verify their order.
+Guesses: every printed word including the red notice, all labels, the type of document and the arrangement of the fields. [unknown] marks missing content.
+
+Evidence and method
+Segmented the table image by color and found 62,370 separate shreds. Fit the silhouette of each to a rotated square. This leaves four possible orientations per shred. Measured repeated straight strokes, paper colors and partial letters. There was no reliable way to order complete lines. The page is a speculative facsimile.
+
+Exact pixel counts for selected ink and fill colors in the input image, excluding intermediate shades
+#a63122  11218 pixels
+#08366b  4839 pixels
+#c0c0c0  29542 pixels
+#000000  241931 pixels
+#dcfffb  3218372 pixels

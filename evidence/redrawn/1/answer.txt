@@ -1,0 +1,9 @@
+Read directly: no complete words, names or numbers could be verified. [unknown] marks unreadable text.
+Inferred layout: A sparse title page with large navy lettering and a smaller blue line. The exact number of lines is unknown. All positions, groupings, counts and graphic values are estimates. No data values recovered.
+
+Measured evidence from the inner 10 x 10 pixels of 62,370 approximately aligned fragments. Exact palette hits among the common ink colors include 1,213 navy (RGB (21, 45, 72)), 191 blue (RGB (49, 102, 146)). Counts are numbers of fragments, not areas.
+The PDF illustrates a possible layout only. No ordering of letters or words was established.
+
+Refinement. Rough thresholded areas of navy and blue were 725 and 66 square mm. I estimated relative type sizes from ink area and edge length. A candidate with looped strokes could be a numeral or a letter fragment. Even its orientation is uncertain.
+
+Method and time. I separated the pieces by color and connected components, estimated rotations by fitting square silhouettes, then compared color coverage and edge geometry. I tested edge matching on text samples across the set. Approximately seven minutes for the first pass and three and a half minutes for refinement, shared across all five pages.

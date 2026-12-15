@@ -1,0 +1,89 @@
+[
+  {
+    "type": "1099-NEC",
+    "field_total": 3,
+    "pdf_text_hits": [],
+    "answer_text_hits": [],
+    "layout": {
+      "target": "1099-NEC",
+      "rank": 2,
+      "nearest": "Invoice",
+      "similarity": 0.12035878,
+      "random_mean": 9.81e-05,
+      "random_95pct_range": [
+        -0.00752778,
+        0.00772335
+      ],
+      "random_at_least_observed": 0,
+      "ranking": {
+        "Invoice": 0.16048413,
+        "1099-NEC": 0.12035878,
+        "Map": 0.09641095,
+        "Invitation": 0.09263175,
+        "Notice": 0.03973322,
+        "College transcript": 0.03033699,
+        "Bulletin": 0.01272984,
+        "1040 page 1": 0.01229029,
+        "Poster": -0.10284225
+      }
+    }
+  },
+  {
+    "type": "1040 page 1",
+    "field_total": 3,
+    "pdf_text_hits": [],
+    "answer_text_hits": [],
+    "layout": {
+      "target": "1040 page 1",
+      "rank": 3,
+      "nearest": "Map",
+      "similarity": 0.119094,
+      "random_mean": -0.00018581,
+      "random_95pct_range": [
+        -0.00790501,
+        0.00741022
+      ],
+      "random_at_least_observed": 0,
+      "ranking": {
+        "Map": 0.27075228,
+        "Invoice": 0.12195861,
+        "1040 page 1": 0.119094,
+        "Invitation": 0.066425,
+        "College transcript": 0.06412822,
+        "1099-NEC": 0.04845508,
+        "Notice": 0.0403205,
+        "Bulletin": 0.03786068,
+        "Poster": 0.01280657
+      }
+    }
+  },
+  {
+    "type": "College transcript",
+    "field_total": 3,
+    "pdf_text_hits": [],
+    "answer_text_hits": [],
+    "layout": {
+      "target": "College transcript",
+      "rank": 8,
+      "nearest": "1099-NEC",
+      "similarity": -0.02786804,
+      "random_mean": 7.995e-05,
+      "random_95pct_range": [
+        -0.00745253,
+        0.00877046
+      ],
+      "random_at_least_observed": 999,
+      "ranking": {
+        "1099-NEC": 0.08550785,
+        "Notice": 0.01291642,
+        "1040 page 1": 0.01221945,
+        "Invitation": 0.01090648,
+        "Bulletin": -0.00765747,
+        "Invoice": -0.01309468,
+        "Map": -0.02766923,
+        "College transcript": -0.02786804,
+        "Poster": -0.0357575
+      }
+    }
+  }
+]

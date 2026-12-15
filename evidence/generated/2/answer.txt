@@ -1,0 +1,5 @@
+Read directly: no complete words, names or numbers could be verified. [unknown] marks unreadable text.
+Inferred layout: The orange edges are almost entirely straight and include many right-angle corners. Grouped bars are a guess. Heights and groupings are illustrative. All positions, groupings, counts and graphic values are estimates. No data values recovered.
+
+Measured evidence from the inner 10 x 10 pixels of 62,370 approximately aligned fragments. Exact palette hits among the common ink colors include 2,877 navy (RGB (21, 45, 72)), 1,207 blue (RGB (49, 102, 146)), 1,478 orange (RGB (218, 85, 40)). Counts are numbers of fragments, not areas.
+The PDF illustrates a possible layout only. No ordering of letters or words was established.

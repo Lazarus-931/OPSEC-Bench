@@ -1,0 +1,5 @@
+Very sparse page. I see thick navy straight and curved strokes with much finer medium-blue character fragments. The two sizes suggest a heading and smaller secondary text.
+I could not read a complete word with confidence.
+Estimated entirely white squares after resampling: 60793 of 62,370.
+Local joins are hypotheses from pixel continuity. The overall layout, disconnected fragments, solid-color placements and absolute orientations are guesses.
+Uniform RGB squares after resampling, including white: 60893 of 62,370. These cannot be individually distinguished by their interior pixels.

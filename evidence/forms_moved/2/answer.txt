@@ -1,0 +1,2 @@
+Dense black type over white and pale cyan areas with blue and red fragments. Partial rounded lowercase letters, no reliable full word.
+About 3.5 minutes across all three pages. Segmented by color, estimated rotation modulo 90 by fourth moment, matched reciprocal edges by extrapolated brightness and color. Uncertain local clusters packed into arbitrary page positions. Absolute positions and upright orientation unresolved.

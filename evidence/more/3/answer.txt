@@ -1,0 +1,6 @@
+Many thin pale blue-gray rules, including T junctions and right angles, alongside dark navy lettering, a few medium-blue characters and a large amount of solid navy. The rules also include a few diagonals. A table or diagram is plausible.
+I could not read a complete word with confidence.
+Estimated entirely white squares after resampling: 49569 of 62,370.
+Local joins are hypotheses from pixel continuity. The overall layout, disconnected fragments, solid-color placements and absolute orientations are guesses.
+Uniform RGB squares after resampling, including white: 51346 of 62,370. These cannot be individually distinguished by their interior pixels.
+I counted 1,777 solid navy squares, in addition to the pale grid fragments. Some pale lines meet at acute angles.
