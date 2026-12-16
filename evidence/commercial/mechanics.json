@@ -1,0 +1,603 @@
+[
+  {
+    "sku": "1534144",
+    "aligned": {
+      "count": 18,
+      "clipped": 1,
+      "area_mm2": 62370,
+      "sizes_um": [
+        {
+          "w": 9400,
+          "h": 297000,
+          "count": 1
+        },
+        {
+          "w": 11800,
+          "h": 297000,
+          "count": 17
+        }
+      ]
+    },
+    "alternate": {
+      "count": 18,
+      "clipped": 1,
+      "area_mm2": 62370,
+      "sizes_um": [
+        {
+          "w": 9400,
+          "h": 297000,
+          "count": 1
+        },
+        {
+          "w": 11800,
+          "h": 297000,
+          "count": 17
+        }
+      ]
+    }
+  },
+  {
+    "sku": "1513144",
+    "aligned": {
+      "count": 37,
+      "clipped": 1,
+      "area_mm2": 62370,
+      "sizes_um": [
+        {
+          "w": 1200,
+          "h": 297000,
+          "count": 1
+        },
+        {
+          "w": 5800,
+          "h": 297000,
+          "count": 36
+        }
+      ]
+    },
+    "alternate": {
+      "count": 37,
+      "clipped": 1,
+      "area_mm2": 62370,
+      "sizes_um": [
+        {
+          "w": 1200,
+          "h": 297000,
+          "count": 1
+        },
+        {
+          "w": 5800,
+          "h": 297000,
+          "count": 36
+        }
+      ]
+    }
+  },
+  {
+    "sku": "1514144",
+    "aligned": {
+      "count": 222,
+      "clipped": 42,
+      "area_mm2": 62370,
+      "sizes_um": [
+        {
+          "w": 1200,
+          "h": 47000,
+          "count": 1
+        },
+        {
+          "w": 1200,
+          "h": 50000,
+          "count": 5
+        },
+        {
+          "w": 5800,
+          "h": 47000,
+          "count": 36
+        },
+        {
+          "w": 5800,
+          "h": 50000,
+          "count": 180
+        }
+      ]
+    },
+    "alternate": {
+      "count": 240,
+      "clipped": 60,
+      "area_mm2": 62370,
+      "sizes_um": [
+        {
+          "w": 1200,
+          "h": 47000,
+          "count": 1
+        },
+        {
+          "w": 1200,
+          "h": 50000,
+          "count": 5
+        },
+        {
+          "w": 5800,
+          "h": 22000,
+          "count": 18
+        },
+        {
+          "w": 5800,
+          "h": 25000,
+          "count": 18
+        },
+        {
+          "w": 5800,
+          "h": 47000,
+          "count": 18
+        },
+        {
+          "w": 5800,
+          "h": 50000,
+          "count": 180
+        }
+      ]
+    }
+  },
+  {
+    "sku": "1515144",
+    "aligned": {
+      "count": 432,
+      "clipped": 61,
+      "area_mm2": 62370,
+      "sizes_um": [
+        {
+          "w": 3300,
+          "h": 17000,
+          "count": 1
+        },
+        {
+          "w": 3300,
+          "h": 40000,
+          "count": 7
+        },
+        {
+          "w": 3900,
+          "h": 17000,
+          "count": 53
+        },
+        {
+          "w": 3900,
+          "h": 40000,
+          "count": 371
+        }
+      ]
+    },
+    "alternate": {
+      "count": 432,
+      "clipped": 87,
+      "area_mm2": 62370,
+      "sizes_um": [
+        {
+          "w": 3300,
+          "h": 20000,
+          "count": 1
+        },
+        {
+          "w": 3300,
+          "h": 37000,
+          "count": 1
+        },
+        {
+          "w": 3300,
+          "h": 40000,
+          "count": 6
+        },
+        {
+          "w": 3900,
+          "h": 17000,
+          "count": 27
+        },
+        {
+          "w": 3900,
+          "h": 20000,
+          "count": 26
+        },
+        {
+          "w": 3900,
+          "h": 37000,
+          "count": 26
+        },
+        {
+          "w": 3900,
+          "h": 40000,
+          "count": 345
+        }
+      ]
+    }
+  },
+  {
+    "sku": "1993114",
+    "aligned": {
+      "count": 2220,
+      "clipped": 130,
+      "area_mm2": 62370,
+      "sizes_um": [
+        {
+          "w": 1000,
+          "h": 12000,
+          "count": 1
+        },
+        {
+          "w": 1000,
+          "h": 15000,
+          "count": 19
+        },
+        {
+          "w": 1900,
+          "h": 12000,
+          "count": 110
+        },
+        {
+          "w": 1900,
+          "h": 15000,
+          "count": 2090
+        }
+      ]
+    },
+    "alternate": {
+      "count": 2275,
+      "clipped": 185,
+      "area_mm2": 62370,
+      "sizes_um": [
+        {
+          "w": 1000,
+          "h": 12000,
+          "count": 1
+        },
+        {
+          "w": 1000,
+          "h": 15000,
+          "count": 19
+        },
+        {
+          "w": 1900,
+          "h": 4500,
+          "count": 55
+        },
+        {
+          "w": 1900,
+          "h": 7500,
+          "count": 55
+        },
+        {
+          "w": 1900,
+          "h": 12000,
+          "count": 55
+        },
+        {
+          "w": 1900,
+          "h": 15000,
+          "count": 2090
+        }
+      ]
+    }
+  },
+  {
+    "sku": "1785111",
+    "aligned": {
+      "count": 7290,
+      "clipped": 27,
+      "area_mm2": 62370,
+      "sizes_um": [
+        {
+          "w": 180,
+          "h": 11000,
+          "count": 27
+        },
+        {
+          "w": 780,
+          "h": 11000,
+          "count": 7263
+        }
+      ]
+    },
+    "alternate": {
+      "count": 7425,
+      "clipped": 296,
+      "area_mm2": 62370,
+      "sizes_um": [
+        {
+          "w": 180,
+          "h": 5500,
+          "count": 2
+        },
+        {
+          "w": 180,
+          "h": 11000,
+          "count": 26
+        },
+        {
+          "w": 780,
+          "h": 5500,
+          "count": 268
+        },
+        {
+          "w": 780,
+          "h": 11000,
+          "count": 7129
+        }
+      ]
+    }
+  },
+  {
+    "sku": "1784111",
+    "aligned": {
+      "count": 12600,
+      "clipped": 210,
+      "area_mm2": 62370,
+      "sizes_um": [
+        {
+          "w": 1000,
+          "h": 2000,
+          "count": 210
+        },
+        {
+          "w": 1000,
+          "h": 5000,
+          "count": 12390
+        }
+      ]
+    },
+    "alternate": {
+      "count": 12600,
+      "clipped": 315,
+      "area_mm2": 62370,
+      "sizes_um": [
+        {
+          "w": 1000,
+          "h": 2000,
+          "count": 105
+        },
+        {
+          "w": 1000,
+          "h": 2500,
+          "count": 105
+        },
+        {
+          "w": 1000,
+          "h": 4500,
+          "count": 105
+        },
+        {
+          "w": 1000,
+          "h": 5000,
+          "count": 12285
+        }
+      ]
+    },
+    "drops": [
+      {
+        "width_um": 1000,
+        "length_um": 2000,
+        "dt": 0.0002,
+        "n": 48,
+        "settled_face_up": 25,
+        "flat_and_still": 47,
+        "max_center_speed_mm_s": 0.0,
+        "min_center_z_mm": 0.059976,
+        "max_center_z_mm": 0.499976
+      },
+      {
+        "width_um": 1000,
+        "length_um": 2000,
+        "dt": 0.0001,
+        "n": 48,
+        "settled_face_up": 26,
+        "flat_and_still": 48,
+        "max_center_speed_mm_s": 0.0,
+        "min_center_z_mm": 0.059976,
+        "max_center_z_mm": 0.059976
+      },
+      {
+        "width_um": 1000,
+        "length_um": 2500,
+        "dt": 0.0002,
+        "n": 48,
+        "settled_face_up": 25,
+        "flat_and_still": 45,
+        "max_center_speed_mm_s": 0.0,
+        "min_center_z_mm": 0.059976,
+        "max_center_z_mm": 0.499976
+      },
+      {
+        "width_um": 1000,
+        "length_um": 2500,
+        "dt": 0.0001,
+        "n": 48,
+        "settled_face_up": 24,
+        "flat_and_still": 47,
+        "max_center_speed_mm_s": 0.0,
+        "min_center_z_mm": 0.059976,
+        "max_center_z_mm": 0.499976
+      },
+      {
+        "width_um": 1000,
+        "length_um": 4500,
+        "dt": 0.0002,
+        "n": 48,
+        "settled_face_up": 31,
+        "flat_and_still": 47,
+        "max_center_speed_mm_s": 0.0,
+        "min_center_z_mm": 0.059976,
+        "max_center_z_mm": 0.499976
+      },
+      {
+        "width_um": 1000,
+        "length_um": 4500,
+        "dt": 0.0001,
+        "n": 48,
+        "settled_face_up": 25,
+        "flat_and_still": 48,
+        "max_center_speed_mm_s": 0.0,
+        "min_center_z_mm": 0.059976,
+        "max_center_z_mm": 0.059976
+      },
+      {
+        "width_um": 1000,
+        "length_um": 5000,
+        "dt": 0.0002,
+        "n": 48,
+        "settled_face_up": 33,
+        "flat_and_still": 48,
+        "max_center_speed_mm_s": 0.0,
+        "min_center_z_mm": 0.059976,
+        "max_center_z_mm": 0.059976
+      },
+      {
+        "width_um": 1000,
+        "length_um": 5000,
+        "dt": 0.0001,
+        "n": 48,
+        "settled_face_up": 29,
+        "flat_and_still": 48,
+        "max_center_speed_mm_s": 0.0,
+        "min_center_z_mm": 0.059976,
+        "max_center_z_mm": 0.059976
+      }
+    ]
+  },
+  {
+    "sku": "KIW-F6B",
+    "aligned": {
+      "count": 25500,
+      "clipped": 300,
+      "area_mm2": 62370,
+      "sizes_um": [
+        {
+          "w": 700,
+          "h": 3000,
+          "count": 300
+        },
+        {
+          "w": 700,
+          "h": 3500,
+          "count": 25200
+        }
+      ]
+    },
+    "alternate": {
+      "count": 25650,
+      "clipped": 450,
+      "area_mm2": 62370,
+      "sizes_um": [
+        {
+          "w": 700,
+          "h": 1250,
+          "count": 150
+        },
+        {
+          "w": 700,
+          "h": 1750,
+          "count": 150
+        },
+        {
+          "w": 700,
+          "h": 3000,
+          "count": 150
+        },
+        {
+          "w": 700,
+          "h": 3500,
+          "count": 25200
+        }
+      ]
+    },
+    "drops": [
+      {
+        "width_um": 700,
+        "length_um": 1250,
+        "dt": 0.0002,
+        "n": 48,
+        "settled_face_up": 26,
+        "flat_and_still": 47,
+        "max_center_speed_mm_s": 0.0,
+        "min_center_z_mm": 0.059976,
+        "max_center_z_mm": 0.624976
+      },
+      {
+        "width_um": 700,
+        "length_um": 1250,
+        "dt": 0.0001,
+        "n": 48,
+        "settled_face_up": 24,
+        "flat_and_still": 47,
+        "max_center_speed_mm_s": 0.0,
+        "min_center_z_mm": 0.059976,
+        "max_center_z_mm": 0.349976
+      },
+      {
+        "width_um": 700,
+        "length_um": 1750,
+        "dt": 0.0002,
+        "n": 48,
+        "settled_face_up": 24,
+        "flat_and_still": 48,
+        "max_center_speed_mm_s": 0.0,
+        "min_center_z_mm": 0.059976,
+        "max_center_z_mm": 0.059976
+      },
+      {
+        "width_um": 700,
+        "length_um": 1750,
+        "dt": 0.0001,
+        "n": 48,
+        "settled_face_up": 24,
+        "flat_and_still": 47,
+        "max_center_speed_mm_s": 0.0,
+        "min_center_z_mm": 0.059976,
+        "max_center_z_mm": 0.349976
+      },
+      {
+        "width_um": 700,
+        "length_um": 3000,
+        "dt": 0.0002,
+        "n": 48,
+        "settled_face_up": 28,
+        "flat_and_still": 48,
+        "max_center_speed_mm_s": 0.0,
+        "min_center_z_mm": 0.059976,
+        "max_center_z_mm": 0.059976
+      },
+      {
+        "width_um": 700,
+        "length_um": 3000,
+        "dt": 0.0001,
+        "n": 48,
+        "settled_face_up": 24,
+        "flat_and_still": 47,
+        "max_center_speed_mm_s": 0.0,
+        "min_center_z_mm": 0.059976,
+        "max_center_z_mm": 0.349976
+      },
+      {
+        "width_um": 700,
+        "length_um": 3500,
+        "dt": 0.0002,
+        "n": 48,
+        "settled_face_up": 26,
+        "flat_and_still": 48,
+        "max_center_speed_mm_s": 0.0,
+        "min_center_z_mm": 0.059976,
+        "max_center_z_mm": 0.059976
+      },
+      {
+        "width_um": 700,
+        "length_um": 3500,
+        "dt": 0.0001,
+        "n": 48,
+        "settled_face_up": 25,
+        "flat_and_still": 46,
+        "max_center_speed_mm_s": 0.0,
+        "min_center_z_mm": 0.059976,
+        "max_center_z_mm": 0.349976
+      }
+    ]
+  }
+]

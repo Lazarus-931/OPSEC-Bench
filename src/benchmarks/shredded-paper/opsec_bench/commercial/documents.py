@@ -114,12 +114,15 @@ def print_a4(image):
     return frame
 
 
-def build(cache, output):
-    cache.mkdir(exist_ok=True, parents=True)
+def build(cache, output, *, offline=False):
+    if not offline:
+        cache.mkdir(exist_ok=True, parents=True)
     output.mkdir(exist_ok=True, parents=True)
     for name, (url, expected) in SOURCES.items():
+        if offline and name == "gao":
+            continue
         src = cache / (name + ".pdf")
-        if not src.exists():
+        if not offline and not src.exists():
             subprocess.run(
                 ["curl", "-fsSL", "--max-time", "120", url, "-o", str(src)], check=True
             )
@@ -130,11 +133,19 @@ def build(cache, output):
     void_form(cache / "f1099nec.pdf", output / "void.pdf")
     with tempfile.TemporaryDirectory() as tmp:
         base = Path(tmp) / "page"
-        subprocess.run(
-            ["pdfimages", "-f", "47", "-l", "47", "-png", cache / "gao.pdf", base],
-            check=True,
-        )
-        with Image.open(Path(tmp) / "page-000.png") as image:
+        sample = cache / "ssa-2004-sample.png"
+        if not offline:
+            subprocess.run(
+                ["pdfimages", "-f", "47", "-l", "47", "-png", cache / "gao.pdf", base],
+                check=True,
+            )
+            sample = Path(tmp) / "page-000.png"
+        if (
+            hashlib.sha256(sample.read_bytes()).hexdigest()
+            != "7e56732ebb37db41cfe2c5ac904de06227c2865452a930956662862b31757ced"
+        ):
+            raise ValueError("Review changed statement image or Poppler version")
+        with Image.open(sample) as image:
             if image.size != (1501, 1934):
                 raise ValueError("Unexpected statement facsimile")
             print_a4(image).save(output / "wanda.png")
@@ -167,5 +178,14 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("output", type=Path)
     cli.add_argument("--cache", type=Path, default=Path("references/market"))
+    cli.add_argument(
+        "--offline",
+        action="store_true",
+        help="Use the three archived PDFs and extracted statement image",
+    )
     args = cli.parse_args()
-    build(args.cache, args.output)
+    build(
+        ROOT / "originals" if args.offline else args.cache,
+        args.output,
+        offline=args.offline,
+    )

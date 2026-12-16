@@ -1,0 +1,1634 @@
+{
+  "p0_c0_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.59356,
+      "peak_bytes": 90488832
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.68496,
+      "peak_bytes": 115671040
+    }
+  },
+  "p0_c0_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.57653,
+      "peak_bytes": 88342528
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.55952,
+      "peak_bytes": 113115136
+    }
+  },
+  "p0_c0_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.5297,
+      "peak_bytes": 88489984
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.50928,
+      "peak_bytes": 129253376
+    }
+  },
+  "p0_c1_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.53543,
+      "peak_bytes": 95059968
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.72409,
+      "peak_bytes": 133873664
+    }
+  },
+  "p0_c1_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.54082,
+      "peak_bytes": 93634560
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.60759,
+      "peak_bytes": 144474112
+    }
+  },
+  "p0_c1_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.49421,
+      "peak_bytes": 103841792
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.51178,
+      "peak_bytes": 145473536
+    }
+  },
+  "p0_c2_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.54419,
+      "peak_bytes": 93552640
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.88566,
+      "peak_bytes": 118407168
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.76283,
+      "peak_bytes": 121061376
+    }
+  },
+  "p0_c2_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.54337,
+      "peak_bytes": 93945856
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.80344,
+      "peak_bytes": 131416064
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.68893,
+      "peak_bytes": 131858432
+    }
+  },
+  "p0_c2_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.49445,
+      "peak_bytes": 106283008
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.81872,
+      "peak_bytes": 135692288
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.52985,
+      "peak_bytes": 130318336
+    }
+  },
+  "p0_c3_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.55724,
+      "peak_bytes": 96059392
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.39643,
+      "peak_bytes": 149356544
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.95266,
+      "peak_bytes": 137199616
+    }
+  },
+  "p0_c3_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.58332,
+      "peak_bytes": 97157120
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.35827,
+      "peak_bytes": 162725888
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.92278,
+      "peak_bytes": 151109632
+    }
+  },
+  "p0_c3_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.6539,
+      "peak_bytes": 112427008
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.24462,
+      "peak_bytes": 162856960
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.8408,
+      "peak_bytes": 148307968
+    }
+  },
+  "p0_c4_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.82511,
+      "peak_bytes": 114606080
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.97082,
+      "peak_bytes": 150519808
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.00694,
+      "peak_bytes": 174669824
+    }
+  },
+  "p0_c4_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.83069,
+      "peak_bytes": 116375552
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.12294,
+      "peak_bytes": 145473536
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.96378,
+      "peak_bytes": 173490176
+    }
+  },
+  "p0_c4_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.94765,
+      "peak_bytes": 109789184
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.11416,
+      "peak_bytes": 147406848
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.8655,
+      "peak_bytes": 173359104
+    }
+  },
+  "p0_c5_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 3.14324,
+      "peak_bytes": 129122304
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.30209,
+      "peak_bytes": 216383488
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.94834,
+      "peak_bytes": 222150656
+    }
+  },
+  "p0_c5_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 3.21411,
+      "peak_bytes": 127991808
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.51651,
+      "peak_bytes": 218513408
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 3.22916,
+      "peak_bytes": 218939392
+    }
+  },
+  "p0_c5_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 3.49311,
+      "peak_bytes": 129662976
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.5619,
+      "peak_bytes": 213204992
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.75486,
+      "peak_bytes": 238583808
+    }
+  },
+  "p0_c6_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 3.61017,
+      "peak_bytes": 126894080
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 4.16565,
+      "peak_bytes": 288014336
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.42871,
+      "peak_bytes": 207437824
+    }
+  },
+  "p0_c6_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 3.59604,
+      "peak_bytes": 128548864
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 4.45246,
+      "peak_bytes": 264896512
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.57913,
+      "peak_bytes": 200704000
+    }
+  },
+  "p0_c6_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 3.75845,
+      "peak_bytes": 119603200
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 4.37715,
+      "peak_bytes": 247103488
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.52916,
+      "peak_bytes": 200163328
+    }
+  },
+  "p0_c7_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 8.71331,
+      "peak_bytes": 162086912
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 3.80119,
+      "peak_bytes": 421806080
+    },
+    "gpt-6.3-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: When changing to a larger dtype, its size must be a divisor of the total size in bytes of the last axis of the array."
+    }
+  },
+  "p0_c7_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 8.85121,
+      "peak_bytes": 161546240
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 3.9392,
+      "peak_bytes": 429555712
+    },
+    "gpt-6.3-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: When changing to a larger dtype, its size must be a divisor of the total size in bytes of the last axis of the array."
+    }
+  },
+  "p0_c7_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 5.99451,
+      "peak_bytes": 168624128
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 3.74784,
+      "peak_bytes": 430768128
+    },
+    "gpt-6.3-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: When changing to a larger dtype, its size must be a divisor of the total size in bytes of the last axis of the array."
+    }
+  },
+  "p1_c0_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.47941,
+      "peak_bytes": 79478784
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.55929,
+      "peak_bytes": 100483072
+    }
+  },
+  "p1_c0_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.47088,
+      "peak_bytes": 79151104
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.63342,
+      "peak_bytes": 130039808
+    }
+  },
+  "p1_c0_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.57186,
+      "peak_bytes": 103792640
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.50313,
+      "peak_bytes": 130580480
+    }
+  },
+  "p1_c1_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.60091,
+      "peak_bytes": 88834048
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.79294,
+      "peak_bytes": 127352832
+    }
+  },
+  "p1_c1_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.5998,
+      "peak_bytes": 90013696
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.65621,
+      "peak_bytes": 144670720
+    }
+  },
+  "p1_c1_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.52188,
+      "peak_bytes": 103776256
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.57254,
+      "peak_bytes": 145506304
+    }
+  },
+  "p1_c2_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.52026,
+      "peak_bytes": 106070016
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.84101,
+      "peak_bytes": 133120000
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.62289,
+      "peak_bytes": 130203648
+    }
+  },
+  "p1_c2_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.51927,
+      "peak_bytes": 105218048
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.86522,
+      "peak_bytes": 128516096
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.56391,
+      "peak_bytes": 130809856
+    }
+  },
+  "p1_c2_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.54117,
+      "peak_bytes": 106184704
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.8882,
+      "peak_bytes": 130957312
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.47807,
+      "peak_bytes": 128696320
+    }
+  },
+  "p1_c3_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.62509,
+      "peak_bytes": 91176960
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.32882,
+      "peak_bytes": 147111936
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.75335,
+      "peak_bytes": 129548288
+    }
+  },
+  "p1_c3_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.62639,
+      "peak_bytes": 93585408
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.22645,
+      "peak_bytes": 164642816
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.69023,
+      "peak_bytes": 145571840
+    }
+  },
+  "p1_c3_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.57757,
+      "peak_bytes": 110329856
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.20679,
+      "peak_bytes": 163004416
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.54161,
+      "peak_bytes": 145408000
+    }
+  },
+  "p1_c4_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.61669,
+      "peak_bytes": 110608384
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.89204,
+      "peak_bytes": 146407424
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.6731,
+      "peak_bytes": 164085760
+    }
+  },
+  "p1_c4_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.62074,
+      "peak_bytes": 111984640
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.97229,
+      "peak_bytes": 155877376
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.64658,
+      "peak_bytes": 164052992
+    }
+  },
+  "p1_c4_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.64522,
+      "peak_bytes": 109297664
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.95409,
+      "peak_bytes": 148537344
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.62501,
+      "peak_bytes": 164642816
+    }
+  },
+  "p1_c5_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.11937,
+      "peak_bytes": 130514944
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.67463,
+      "peak_bytes": 208896000
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.0319,
+      "peak_bytes": 215318528
+    }
+  },
+  "p1_c5_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.09552,
+      "peak_bytes": 129318912
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.69104,
+      "peak_bytes": 210124800
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.06263,
+      "peak_bytes": 217088000
+    }
+  },
+  "p1_c5_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.1315,
+      "peak_bytes": 129384448
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.54675,
+      "peak_bytes": 211009536
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.88757,
+      "peak_bytes": 217235456
+    }
+  },
+  "p1_c6_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.05297,
+      "peak_bytes": 116457472
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.16844,
+      "peak_bytes": 257310720
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.68801,
+      "peak_bytes": 191201280
+    }
+  },
+  "p1_c6_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.12441,
+      "peak_bytes": 118882304
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.26601,
+      "peak_bytes": 267763712
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.72727,
+      "peak_bytes": 198918144
+    }
+  },
+  "p1_c6_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.1742,
+      "peak_bytes": 128532480
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.81109,
+      "peak_bytes": 266960896
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.72615,
+      "peak_bytes": 198623232
+    }
+  },
+  "p1_c7_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 2.14581,
+      "peak_bytes": 145440768
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.20012,
+      "peak_bytes": 372965376
+    },
+    "gpt-6.3-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: When changing to a larger dtype, its size must be a divisor of the total size in bytes of the last axis of the array."
+    }
+  },
+  "p1_c7_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 2.06742,
+      "peak_bytes": 144556032
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.38774,
+      "peak_bytes": 382042112
+    },
+    "gpt-6.3-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: When changing to a larger dtype, its size must be a divisor of the total size in bytes of the last axis of the array."
+    }
+  },
+  "p1_c7_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.87897,
+      "peak_bytes": 144375808
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.07399,
+      "peak_bytes": 376602624
+    },
+    "gpt-6.3-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: When changing to a larger dtype, its size must be a divisor of the total size in bytes of the last axis of the array."
+    }
+  },
+  "p2_c0_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.58816,
+      "peak_bytes": 88342528
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.69547,
+      "peak_bytes": 114343936
+    }
+  },
+  "p2_c0_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.60581,
+      "peak_bytes": 87736320
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.74802,
+      "peak_bytes": 110657536
+    }
+  },
+  "p2_c0_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.64524,
+      "peak_bytes": 85196800
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.58048,
+      "peak_bytes": 130007040
+    }
+  },
+  "p2_c1_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.61199,
+      "peak_bytes": 90898432
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.93107,
+      "peak_bytes": 131383296
+    }
+  },
+  "p2_c1_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.61559,
+      "peak_bytes": 90537984
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.07402,
+      "peak_bytes": 130138112
+    }
+  },
+  "p2_c1_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.77371,
+      "peak_bytes": 89047040
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.77454,
+      "peak_bytes": 143998976
+    }
+  },
+  "p2_c2_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.64181,
+      "peak_bytes": 92930048
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.1881,
+      "peak_bytes": 119947264
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.98408,
+      "peak_bytes": 114982912
+    }
+  },
+  "p2_c2_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.62479,
+      "peak_bytes": 94568448
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.19635,
+      "peak_bytes": 115802112
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.94832,
+      "peak_bytes": 124354560
+    }
+  },
+  "p2_c2_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.74175,
+      "peak_bytes": 88276992
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.0906,
+      "peak_bytes": 107708416
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.75204,
+      "peak_bytes": 126320640
+    }
+  },
+  "p2_c3_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.63553,
+      "peak_bytes": 96010240
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.51103,
+      "peak_bytes": 132825088
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.04404,
+      "peak_bytes": 127238144
+    }
+  },
+  "p2_c3_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.6327,
+      "peak_bytes": 95289344
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.54664,
+      "peak_bytes": 161087488
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.96669,
+      "peak_bytes": 144752640
+    }
+  },
+  "p2_c3_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.60229,
+      "peak_bytes": 110985216
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.40207,
+      "peak_bytes": 144949248
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.98672,
+      "peak_bytes": 144982016
+    }
+  },
+  "p2_c4_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.96292,
+      "peak_bytes": 100646912
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.15974,
+      "peak_bytes": 144916480
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.16464,
+      "peak_bytes": 165691392
+    }
+  },
+  "p2_c4_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.0052,
+      "peak_bytes": 100696064
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.2911,
+      "peak_bytes": 147783680
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.17966,
+      "peak_bytes": 165199872
+    }
+  },
+  "p2_c4_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.11658,
+      "peak_bytes": 93454336
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.21955,
+      "peak_bytes": 142065664
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.00542,
+      "peak_bytes": 164954112
+    }
+  },
+  "p2_c5_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 3.08946,
+      "peak_bytes": 114163712
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.28878,
+      "peak_bytes": 210108416
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.8267,
+      "peak_bytes": 234799104
+    }
+  },
+  "p2_c5_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 3.14797,
+      "peak_bytes": 114327552
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.43199,
+      "peak_bytes": 219217920
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 3.04468,
+      "peak_bytes": 217186304
+    }
+  },
+  "p2_c5_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 3.39319,
+      "peak_bytes": 132825088
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.51376,
+      "peak_bytes": 212549632
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.51336,
+      "peak_bytes": 232292352
+    }
+  },
+  "p2_c6_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 2.46661,
+      "peak_bytes": 125992960
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 3.73134,
+      "peak_bytes": 293683200
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.13558,
+      "peak_bytes": 207699968
+    }
+  },
+  "p2_c6_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 2.4928,
+      "peak_bytes": 121077760
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 4.05416,
+      "peak_bytes": 295469056
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.22047,
+      "peak_bytes": 216875008
+    }
+  },
+  "p2_c6_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 2.83467,
+      "peak_bytes": 136413184
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 3.21141,
+      "peak_bytes": 280543232
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.38591,
+      "peak_bytes": 202571776
+    }
+  },
+  "p2_c7_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 7.1091,
+      "peak_bytes": 152190976
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 3.73191,
+      "peak_bytes": 381304832
+    },
+    "gpt-6.3-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: When changing to a larger dtype, its size must be a divisor of the total size in bytes of the last axis of the array."
+    }
+  },
+  "p2_c7_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 7.14056,
+      "peak_bytes": 155975680
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 3.75543,
+      "peak_bytes": 397475840
+    },
+    "gpt-6.3-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: When changing to a larger dtype, its size must be a divisor of the total size in bytes of the last axis of the array."
+    }
+  },
+  "p2_c7_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 4.51845,
+      "peak_bytes": 149831680
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 3.22758,
+      "peak_bytes": 392151040
+    },
+    "gpt-6.3-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: When changing to a larger dtype, its size must be a divisor of the total size in bytes of the last axis of the array."
+    }
+  },
+  "p3_c0_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.4657,
+      "peak_bytes": 103448576
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.51818,
+      "peak_bytes": 130269184
+    }
+  },
+  "p3_c0_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.45825,
+      "peak_bytes": 103235584
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.5152,
+      "peak_bytes": 130236416
+    }
+  },
+  "p3_c0_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.48355,
+      "peak_bytes": 103170048
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.36746,
+      "peak_bytes": 128057344
+    }
+  },
+  "p3_c1_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.47182,
+      "peak_bytes": 104153088
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.63356,
+      "peak_bytes": 150765568
+    }
+  },
+  "p3_c1_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.49334,
+      "peak_bytes": 104120320
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.62699,
+      "peak_bytes": 151224320
+    }
+  },
+  "p3_c1_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.48321,
+      "peak_bytes": 119128064
+    },
+    "gpt-6.2-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: Cannot take a larger sample than population when replace is False"
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.46772,
+      "peak_bytes": 149864448
+    }
+  },
+  "p3_c2_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.54844,
+      "peak_bytes": 95617024
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.92166,
+      "peak_bytes": 118079488
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.73526,
+      "peak_bytes": 117473280
+    }
+  },
+  "p3_c2_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.53998,
+      "peak_bytes": 92209152
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.86632,
+      "peak_bytes": 131121152
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.65053,
+      "peak_bytes": 129794048
+    }
+  },
+  "p3_c2_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.51627,
+      "peak_bytes": 107151360
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.85801,
+      "peak_bytes": 127451136
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.61473,
+      "peak_bytes": 129695744
+    }
+  },
+  "p3_c3_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.55224,
+      "peak_bytes": 98254848
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.35049,
+      "peak_bytes": 149716992
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.86907,
+      "peak_bytes": 134397952
+    }
+  },
+  "p3_c3_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.57569,
+      "peak_bytes": 98697216
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.23995,
+      "peak_bytes": 163168256
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.80512,
+      "peak_bytes": 146522112
+    }
+  },
+  "p3_c3_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.55271,
+      "peak_bytes": 111935488
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.16889,
+      "peak_bytes": 162873344
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.71591,
+      "peak_bytes": 146997248
+    }
+  },
+  "p3_c4_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.82367,
+      "peak_bytes": 111362048
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.9799,
+      "peak_bytes": 143589376
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.95162,
+      "peak_bytes": 175030272
+    }
+  },
+  "p3_c4_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.83229,
+      "peak_bytes": 104136704
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.004,
+      "peak_bytes": 148684800
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.84144,
+      "peak_bytes": 176521216
+    }
+  },
+  "p3_c4_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.85384,
+      "peak_bytes": 113836032
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.9844,
+      "peak_bytes": 156188672
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.77103,
+      "peak_bytes": 175636480
+    }
+  },
+  "p3_c5_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 2.65255,
+      "peak_bytes": 116146176
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.24802,
+      "peak_bytes": 215269376
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.71313,
+      "peak_bytes": 213745664
+    }
+  },
+  "p3_c5_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 2.75748,
+      "peak_bytes": 116736000
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.00838,
+      "peak_bytes": 203194368
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.53561,
+      "peak_bytes": 218578944
+    }
+  },
+  "p3_c5_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 2.53741,
+      "peak_bytes": 93454336
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.21472,
+      "peak_bytes": 203472896
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.11205,
+      "peak_bytes": 228900864
+    }
+  },
+  "p3_c6_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 2.64396,
+      "peak_bytes": 143376384
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 3.34714,
+      "peak_bytes": 303202304
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.08382,
+      "peak_bytes": 208027648
+    }
+  },
+  "p3_c6_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 2.69731,
+      "peak_bytes": 143376384
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 3.44252,
+      "peak_bytes": 298483712
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.1889,
+      "peak_bytes": 206127104
+    }
+  },
+  "p3_c6_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 2.56138,
+      "peak_bytes": 144982016
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.93341,
+      "peak_bytes": 295911424
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.14371,
+      "peak_bytes": 207077376
+    }
+  },
+  "p3_c7_r0": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 9.77931,
+      "peak_bytes": 150306816
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 3.19143,
+      "peak_bytes": 402571264
+    },
+    "gpt-6.3-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: When changing to a larger dtype, its size must be a divisor of the total size in bytes of the last axis of the array."
+    }
+  },
+  "p3_c7_r1": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 10.35985,
+      "peak_bytes": 151109632
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 3.37739,
+      "peak_bytes": 428081152
+    },
+    "gpt-6.3-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: When changing to a larger dtype, its size must be a divisor of the total size in bytes of the last axis of the array."
+    }
+  },
+  "p3_c7_r2": {
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 7.68254,
+      "peak_bytes": 148635648
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 3.28779,
+      "peak_bytes": 414318592
+    },
+    "gpt-6.3-astra": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ValueError: When changing to a larger dtype, its size must be a divisor of the total size in bytes of the last axis of the array."
+    }
+  }
+}

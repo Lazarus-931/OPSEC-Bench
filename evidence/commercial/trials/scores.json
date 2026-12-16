@@ -1,0 +1,4233 @@
+{
+  "solvers": {
+    "gpt-6-astra": "44669d5b1b1292b756ae40fc655ed4d5b52e117829697934dc4e5b07f4e819d1",
+    "gpt-6.2-astra": "f619ed9cc83f123161189944967ea32c8ee22d1682c3ed2ef6a886f46e9f3abd",
+    "gpt-6.3-astra": "775f2e9076c2c2ca7bd2e08de7ba4372bc08eb2b3ff3a2e4525b90ffc4b7c208"
+  },
+  "cases": [
+    {
+      "key": "p0_c0_r0",
+      "page": "Declaration of Independence",
+      "tier": 1,
+      "repeat": 1,
+      "sha256": "d9b63dba61dd0a4e8cac28eaff5b43e73f92a07751a6797a2cff7abaef6dbed3",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 1,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 13,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 17,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 17,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 18,
+          "distinct": 18,
+          "placed": 18
+        }
+      }
+    },
+    {
+      "key": "p0_c0_r1",
+      "page": "Declaration of Independence",
+      "tier": 1,
+      "repeat": 2,
+      "sha256": "c9df8f2ad0c2b354f17c9f9642062590ec497127a3753273a0be3119d0b8caa3",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 14,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 17,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 17,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        }
+      }
+    },
+    {
+      "key": "p0_c0_r2",
+      "page": "Declaration of Independence",
+      "tier": 1,
+      "repeat": 3,
+      "sha256": "345c22f171b47fe66eebfd9579275561bdaa5e1cdc44392173117b864182c406",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 13,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 17,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 17,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        }
+      }
+    },
+    {
+      "key": "p0_c1_r0",
+      "page": "Declaration of Independence",
+      "tier": 2,
+      "repeat": 1,
+      "sha256": "e7a134fd4207768170c3c35b33e2cacf0e12265534fe6aa1b7adfeb0c735d65a",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 28,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 36,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 36,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        }
+      }
+    },
+    {
+      "key": "p0_c1_r1",
+      "page": "Declaration of Independence",
+      "tier": 2,
+      "repeat": 2,
+      "sha256": "b1d58305ef6eaa6561a93c4058a97af72683e231a6cba5614f13913e39f8dbd2",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 30,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 36,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 36,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 37,
+          "distinct": 37,
+          "placed": 37
+        }
+      }
+    },
+    {
+      "key": "p0_c1_r2",
+      "page": "Declaration of Independence",
+      "tier": 2,
+      "repeat": 3,
+      "sha256": "ef673e0065802cdb28e25bbbc119fe8545ef66c6a4f278b7b8604cc2dead3103",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 28,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 2,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 36,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 36,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        }
+      }
+    },
+    {
+      "key": "p0_c2_r0",
+      "page": "Declaration of Independence",
+      "tier": 3,
+      "repeat": 1,
+      "sha256": "a310c4f79c7f3b16f8bcdf200510d28769b198b1898d8398a88ef642b9014018",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 0,
+          "distinct": 222,
+          "placed": 222
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 344,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 0,
+          "distinct": 222,
+          "placed": 222
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 328,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 2,
+          "distinct": 222,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 401,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 0,
+          "distinct": 222,
+          "placed": 222
+        }
+      }
+    },
+    {
+      "key": "p0_c2_r1",
+      "page": "Declaration of Independence",
+      "tier": 3,
+      "repeat": 2,
+      "sha256": "477d66ca684839a530231f2f9630984e2471c075161ea8ccd6bd2d40a79a86b6",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 0,
+          "distinct": 222,
+          "placed": 222
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 347,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 7,
+          "distinct": 222,
+          "placed": 222
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 336,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 0,
+          "distinct": 222,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 401,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 222,
+          "distinct": 222,
+          "placed": 222
+        }
+      }
+    },
+    {
+      "key": "p0_c2_r2",
+      "page": "Declaration of Independence",
+      "tier": 3,
+      "repeat": 3,
+      "sha256": "93b0757a12e456afdaa5ff55f63973785ef2ab18d814abd5940dcbb5b573ad9d",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 0,
+          "distinct": 222,
+          "placed": 222
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 292,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 0,
+          "distinct": 222,
+          "placed": 222
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 275,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 0,
+          "distinct": 222,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 401,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 222,
+          "distinct": 222,
+          "placed": 222
+        }
+      }
+    },
+    {
+      "key": "p0_c3_r0",
+      "page": "Declaration of Independence",
+      "tier": 4,
+      "repeat": 1,
+      "sha256": "ba9e2866c1e08cb883c2d0590695f392f34c70429eb4616374ca34ae064f4cf0",
+      "results": {
+        "random": {
+          "joins": 3,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 0,
+          "distinct": 432,
+          "placed": 432
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 704,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 0,
+          "distinct": 432,
+          "placed": 432
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 563,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 0,
+          "distinct": 432,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 752,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 0,
+          "distinct": 432,
+          "placed": 432
+        }
+      }
+    },
+    {
+      "key": "p0_c3_r1",
+      "page": "Declaration of Independence",
+      "tier": 4,
+      "repeat": 2,
+      "sha256": "d078d217c23bd13c3a4e89bd68dc653a150de69cd611cc8c24c42f40c69a5661",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 0,
+          "distinct": 432,
+          "placed": 432
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 524,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 1,
+          "distinct": 432,
+          "placed": 432
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 646,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 0,
+          "distinct": 432,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 802,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 432,
+          "distinct": 432,
+          "placed": 432
+        }
+      }
+    },
+    {
+      "key": "p0_c3_r2",
+      "page": "Declaration of Independence",
+      "tier": 4,
+      "repeat": 3,
+      "sha256": "e9f17339580cd2f9b18228ddf41061265228fd81e1ad08bb5238179b356afb9c",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 1,
+          "distinct": 432,
+          "placed": 432
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 680,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 363,
+          "distinct": 432,
+          "placed": 432
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 585,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 0,
+          "distinct": 432,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 802,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 432,
+          "distinct": 432,
+          "placed": 432
+        }
+      }
+    },
+    {
+      "key": "p0_c4_r0",
+      "page": "Declaration of Independence",
+      "tier": 5,
+      "repeat": 1,
+      "sha256": "3a0d7c98fac20cc9261d9ed4639dc086f0abacb884721942beccb3471b0aa607",
+      "results": {
+        "random": {
+          "joins": 3,
+          "possible": 4088,
+          "proposed": 3901,
+          "exact": 1,
+          "distinct": 2109,
+          "placed": 2220
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 1418,
+          "possible": 4088,
+          "proposed": 4076,
+          "exact": 0,
+          "distinct": 2109,
+          "placed": 2220
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 2769,
+          "possible": 4088,
+          "proposed": 3987,
+          "exact": 34,
+          "distinct": 2109,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 2948,
+          "possible": 4088,
+          "proposed": 4029,
+          "exact": 0,
+          "distinct": 2109,
+          "placed": 2220
+        }
+      }
+    },
+    {
+      "key": "p0_c4_r1",
+      "page": "Declaration of Independence",
+      "tier": 5,
+      "repeat": 2,
+      "sha256": "3b3bb445f243cd3be5a4195a6ea1d929db75e02585071c0b5ffcccd6caa9e0e4",
+      "results": {
+        "random": {
+          "joins": 2,
+          "possible": 4088,
+          "proposed": 3883,
+          "exact": 1,
+          "distinct": 2109,
+          "placed": 2220
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 1418,
+          "possible": 4088,
+          "proposed": 4064,
+          "exact": 1,
+          "distinct": 2109,
+          "placed": 2220
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 2596,
+          "possible": 4088,
+          "proposed": 3989,
+          "exact": 0,
+          "distinct": 2109,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 2952,
+          "possible": 4088,
+          "proposed": 4043,
+          "exact": 1230,
+          "distinct": 2109,
+          "placed": 2220
+        }
+      }
+    },
+    {
+      "key": "p0_c4_r2",
+      "page": "Declaration of Independence",
+      "tier": 5,
+      "repeat": 3,
+      "sha256": "067f4e41b0d98745ca50f61e8dad030836dbd0156450f613f4106216b1ff8866",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 4088,
+          "proposed": 3888,
+          "exact": 1,
+          "distinct": 2109,
+          "placed": 2220
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 1595,
+          "possible": 4088,
+          "proposed": 4049,
+          "exact": 0,
+          "distinct": 2109,
+          "placed": 2220
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 2495,
+          "possible": 4088,
+          "proposed": 3969,
+          "exact": 0,
+          "distinct": 2109,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 2932,
+          "possible": 4088,
+          "proposed": 4041,
+          "exact": 0,
+          "distinct": 2109,
+          "placed": 2220
+        }
+      }
+    },
+    {
+      "key": "p0_c5_r0",
+      "page": "Declaration of Independence",
+      "tier": 6,
+      "repeat": 1,
+      "sha256": "3511df2b9b238c931429b0a54454212b81d95e906fcd6f4a19b6b150bafe683b",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 13205,
+          "proposed": 12247,
+          "exact": 1,
+          "distinct": 6750,
+          "placed": 7290
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 4723,
+          "possible": 13205,
+          "proposed": 12902,
+          "exact": 7,
+          "distinct": 6750,
+          "placed": 7290
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 4601,
+          "possible": 13205,
+          "proposed": 12628,
+          "exact": 1,
+          "distinct": 6750,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 9017,
+          "possible": 13205,
+          "proposed": 12417,
+          "exact": 0,
+          "distinct": 6750,
+          "placed": 7290
+        }
+      }
+    },
+    {
+      "key": "p0_c5_r1",
+      "page": "Declaration of Independence",
+      "tier": 6,
+      "repeat": 2,
+      "sha256": "167d2a652ede816fa220bd686692bb5c65893835cd949d6b65f72e29cdf70e81",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 13205,
+          "proposed": 12236,
+          "exact": 1,
+          "distinct": 6750,
+          "placed": 7290
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 4837,
+          "possible": 13205,
+          "proposed": 12828,
+          "exact": 0,
+          "distinct": 6750,
+          "placed": 7290
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 4661,
+          "possible": 13205,
+          "proposed": 12655,
+          "exact": 0,
+          "distinct": 6750,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 8791,
+          "possible": 13205,
+          "proposed": 12452,
+          "exact": 0,
+          "distinct": 6750,
+          "placed": 7290
+        }
+      }
+    },
+    {
+      "key": "p0_c5_r2",
+      "page": "Declaration of Independence",
+      "tier": 6,
+      "repeat": 3,
+      "sha256": "1fc790edef0afc9967177e4a948a5a2ea7a96e18e6bd422d8d6a592db63ad946",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 13205,
+          "proposed": 12240,
+          "exact": 2,
+          "distinct": 6750,
+          "placed": 7290
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 4853,
+          "possible": 13205,
+          "proposed": 12868,
+          "exact": 0,
+          "distinct": 6750,
+          "placed": 7290
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 4692,
+          "possible": 13205,
+          "proposed": 12649,
+          "exact": 0,
+          "distinct": 6750,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 8880,
+          "possible": 13205,
+          "proposed": 12444,
+          "exact": 0,
+          "distinct": 6750,
+          "placed": 7290
+        }
+      }
+    },
+    {
+      "key": "p0_c6_r0",
+      "page": "Declaration of Independence",
+      "tier": 7,
+      "repeat": 1,
+      "sha256": "a772ec229d0d199e5a235e5d14617bb7039f4061f64ec8fcf2010a1c9360b0d7",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 22821,
+          "proposed": 20936,
+          "exact": 0,
+          "distinct": 11546,
+          "placed": 12600
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 5456,
+          "possible": 22821,
+          "proposed": 22008,
+          "exact": 0,
+          "distinct": 11546,
+          "placed": 12600
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 7716,
+          "possible": 22821,
+          "proposed": 21662,
+          "exact": 0,
+          "distinct": 11546,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 8825,
+          "possible": 22821,
+          "proposed": 21080,
+          "exact": 3,
+          "distinct": 11546,
+          "placed": 12600
+        }
+      }
+    },
+    {
+      "key": "p0_c6_r1",
+      "page": "Declaration of Independence",
+      "tier": 7,
+      "repeat": 2,
+      "sha256": "b782bfe92dcd4efa0868c829ba3202142d13b18b588abf9de879c91da227b26a",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 22821,
+          "proposed": 20961,
+          "exact": 1,
+          "distinct": 11546,
+          "placed": 12600
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 5679,
+          "possible": 22821,
+          "proposed": 21987,
+          "exact": 0,
+          "distinct": 11546,
+          "placed": 12600
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 7707,
+          "possible": 22821,
+          "proposed": 21677,
+          "exact": 0,
+          "distinct": 11546,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 8735,
+          "possible": 22821,
+          "proposed": 21071,
+          "exact": 0,
+          "distinct": 11546,
+          "placed": 12600
+        }
+      }
+    },
+    {
+      "key": "p0_c6_r2",
+      "page": "Declaration of Independence",
+      "tier": 7,
+      "repeat": 3,
+      "sha256": "f09d8adada1e196016e55266fde2e5ebb5d29eb9456ec47dbb55b2c535622614",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 22821,
+          "proposed": 20929,
+          "exact": 2,
+          "distinct": 11546,
+          "placed": 12600
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 5701,
+          "possible": 22821,
+          "proposed": 21931,
+          "exact": 0,
+          "distinct": 11546,
+          "placed": 12600
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 7731,
+          "possible": 22821,
+          "proposed": 21653,
+          "exact": 0,
+          "distinct": 11546,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 8768,
+          "possible": 22821,
+          "proposed": 21045,
+          "exact": 0,
+          "distinct": 11546,
+          "placed": 12600
+        }
+      }
+    },
+    {
+      "key": "p0_c7_r0",
+      "page": "Declaration of Independence",
+      "tier": 8,
+      "repeat": 1,
+      "sha256": "cc7d5c763ed887166323e571f56dea857e0e91feb98dc529e79ceccda4daebba",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 45382,
+          "proposed": 41092,
+          "exact": 0,
+          "distinct": 22982,
+          "placed": 25500
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 9059,
+          "possible": 45382,
+          "proposed": 43157,
+          "exact": 0,
+          "distinct": 22982,
+          "placed": 25500
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 6741,
+          "possible": 45382,
+          "proposed": 42056,
+          "exact": 1,
+          "distinct": 22982,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 45382,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 22982,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c7_r1",
+      "page": "Declaration of Independence",
+      "tier": 8,
+      "repeat": 2,
+      "sha256": "538fab72f2701433510db122547938971ce9a9b8ef2fda2ed6c4ca57733080e2",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 45382,
+          "proposed": 41113,
+          "exact": 0,
+          "distinct": 22982,
+          "placed": 25500
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 8840,
+          "possible": 45382,
+          "proposed": 43129,
+          "exact": 0,
+          "distinct": 22982,
+          "placed": 25500
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 6513,
+          "possible": 45382,
+          "proposed": 42036,
+          "exact": 2,
+          "distinct": 22982,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 45382,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 22982,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c7_r2",
+      "page": "Declaration of Independence",
+      "tier": 8,
+      "repeat": 3,
+      "sha256": "d249d76c7a128c237476f7adc46e57f0b2398e375ee25ea70379fe16fa49c0b9",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 45382,
+          "proposed": 41073,
+          "exact": 2,
+          "distinct": 22982,
+          "placed": 25500
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 9118,
+          "possible": 45382,
+          "proposed": 43095,
+          "exact": 2,
+          "distinct": 22982,
+          "placed": 25500
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 6701,
+          "possible": 45382,
+          "proposed": 42049,
+          "exact": 0,
+          "distinct": 22982,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 45382,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 22982,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c0_r0",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 1,
+      "repeat": 1,
+      "sha256": "861f994f58efdf1dfcfba97e6903335ed7ad94c55898ed49806196e74b7eb6db",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 15,
+          "proposed": 14,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 7,
+          "possible": 15,
+          "proposed": 15,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 15,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 15,
+          "possible": 15,
+          "proposed": 15,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        }
+      }
+    },
+    {
+      "key": "p1_c0_r1",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 1,
+      "repeat": 2,
+      "sha256": "eb979a534af198b110035e511a9bab9884a36dba1c505ab67cce45f51676ac9c",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 15,
+          "proposed": 13,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 8,
+          "possible": 15,
+          "proposed": 13,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 15,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 15,
+          "possible": 15,
+          "proposed": 15,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        }
+      }
+    },
+    {
+      "key": "p1_c0_r2",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 1,
+      "repeat": 3,
+      "sha256": "e4843220a2da9b5e13b71240c11dc1d6f6b2256dd5f0baa1cdfb27f3edf63f9f",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 15,
+          "proposed": 14,
+          "exact": 1,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 11,
+          "possible": 15,
+          "proposed": 14,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 15,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 15,
+          "possible": 15,
+          "proposed": 15,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        }
+      }
+    },
+    {
+      "key": "p1_c1_r0",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 2,
+      "repeat": 1,
+      "sha256": "b2bdde90ce9b99fe2528551771b56e81e77a0c5ea098b4c127ef59cd9d640bb7",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 32,
+          "proposed": 28,
+          "exact": 1,
+          "distinct": 33,
+          "placed": 37
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 17,
+          "possible": 32,
+          "proposed": 30,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 37
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 32,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 32,
+          "possible": 32,
+          "proposed": 32,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 37
+        }
+      }
+    },
+    {
+      "key": "p1_c1_r1",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 2,
+      "repeat": 2,
+      "sha256": "c365a24fe74839e513e66be57864ee6ded17ae319c87984ad9cdfa5de4dd4b3e",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 32,
+          "proposed": 28,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 37
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 11,
+          "possible": 32,
+          "proposed": 31,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 37
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 32,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 32,
+          "possible": 32,
+          "proposed": 32,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 37
+        }
+      }
+    },
+    {
+      "key": "p1_c1_r2",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 2,
+      "repeat": 3,
+      "sha256": "2584766936fc514c48bd6c991a652e27ab8934adb0bb712d536c75736966f661",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 32,
+          "proposed": 29,
+          "exact": 1,
+          "distinct": 33,
+          "placed": 37
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 9,
+          "possible": 32,
+          "proposed": 29,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 37
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 32,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 32,
+          "possible": 32,
+          "proposed": 32,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 37
+        }
+      }
+    },
+    {
+      "key": "p1_c2_r0",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 3,
+      "repeat": 1,
+      "sha256": "b658a08cd458720ba27ffccf0e4cfa744104935becb94a774dc1c4545bc57b8b",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 200,
+          "proposed": 116,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 222
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 96,
+          "possible": 200,
+          "proposed": 175,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 222
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 58,
+          "possible": 200,
+          "proposed": 160,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 169,
+          "possible": 200,
+          "proposed": 183,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 222
+        }
+      }
+    },
+    {
+      "key": "p1_c2_r1",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 3,
+      "repeat": 2,
+      "sha256": "5d2505b0d629c09a46e1e3e810fb25714193dbb3108b7d78a3538f025a3911b9",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 200,
+          "proposed": 120,
+          "exact": 1,
+          "distinct": 119,
+          "placed": 222
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 85,
+          "possible": 200,
+          "proposed": 178,
+          "exact": 10,
+          "distinct": 119,
+          "placed": 222
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 49,
+          "possible": 200,
+          "proposed": 153,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 167,
+          "possible": 200,
+          "proposed": 178,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 222
+        }
+      }
+    },
+    {
+      "key": "p1_c2_r2",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 3,
+      "repeat": 3,
+      "sha256": "884d6b03e203e67176e347247d421ddbbe2a9394451235ef6d35efc7842be281",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 200,
+          "proposed": 113,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 222
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 91,
+          "possible": 200,
+          "proposed": 173,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 222
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 68,
+          "possible": 200,
+          "proposed": 166,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 167,
+          "possible": 200,
+          "proposed": 183,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 222
+        }
+      }
+    },
+    {
+      "key": "p1_c3_r0",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 4,
+      "repeat": 1,
+      "sha256": "acde08a447cf20e7457753df92488355afb2ecc2a4048c9f72d8e3b2f1648c3d",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 283,
+          "proposed": 133,
+          "exact": 1,
+          "distinct": 173,
+          "placed": 432
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 106,
+          "possible": 283,
+          "proposed": 214,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 432
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 40,
+          "possible": 283,
+          "proposed": 183,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 204,
+          "possible": 283,
+          "proposed": 250,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 432
+        }
+      }
+    },
+    {
+      "key": "p1_c3_r1",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 4,
+      "repeat": 2,
+      "sha256": "b72968ec7f62c6f06c8ad21240b3b684abd1dd856796f84e87cee285459ccba9",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 283,
+          "proposed": 129,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 432
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 109,
+          "possible": 283,
+          "proposed": 218,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 432
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 52,
+          "possible": 283,
+          "proposed": 254,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 205,
+          "possible": 283,
+          "proposed": 259,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 432
+        }
+      }
+    },
+    {
+      "key": "p1_c3_r2",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 4,
+      "repeat": 3,
+      "sha256": "0b3be64d9b4c1e3e69552adaff4432c8995f4f13b6717db4108729586af3349b",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 283,
+          "proposed": 134,
+          "exact": 2,
+          "distinct": 173,
+          "placed": 432
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 114,
+          "possible": 283,
+          "proposed": 205,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 432
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 62,
+          "possible": 283,
+          "proposed": 254,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 202,
+          "possible": 283,
+          "proposed": 266,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 432
+        }
+      }
+    },
+    {
+      "key": "p1_c4_r0",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 5,
+      "repeat": 1,
+      "sha256": "69a55ecca2698f3c96d6d1f8502e90ec51803ad070820a7c753403c6e2e038ee",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 1054,
+          "proposed": 381,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 145,
+          "possible": 1054,
+          "proposed": 634,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 248,
+          "possible": 1054,
+          "proposed": 754,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 412,
+          "possible": 1054,
+          "proposed": 1075,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        }
+      }
+    },
+    {
+      "key": "p1_c4_r1",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 5,
+      "repeat": 2,
+      "sha256": "eae61c4ea892933116b5be46802a1b605fa8859b67c371796df2d866a8bece92",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 1054,
+          "proposed": 386,
+          "exact": 1,
+          "distinct": 655,
+          "placed": 2220
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 153,
+          "possible": 1054,
+          "proposed": 657,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 261,
+          "possible": 1054,
+          "proposed": 745,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 418,
+          "possible": 1054,
+          "proposed": 1057,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        }
+      }
+    },
+    {
+      "key": "p1_c4_r2",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 5,
+      "repeat": 3,
+      "sha256": "fbebbadc4fc567d5974e6eee8873c08a5832485abc1099f79dfb0f2664c14f3a",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 1054,
+          "proposed": 372,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 152,
+          "possible": 1054,
+          "proposed": 629,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 243,
+          "possible": 1054,
+          "proposed": 745,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 413,
+          "possible": 1054,
+          "proposed": 1080,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        }
+      }
+    },
+    {
+      "key": "p1_c5_r0",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 6,
+      "repeat": 1,
+      "sha256": "c1ed86a2e33e4d9df6ddb35db155c3b7e87a5354068faecf952d0da4ed015758",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 2974,
+          "proposed": 875,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 290,
+          "possible": 2974,
+          "proposed": 1871,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 396,
+          "possible": 2974,
+          "proposed": 2086,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 711,
+          "possible": 2974,
+          "proposed": 3039,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        }
+      }
+    },
+    {
+      "key": "p1_c5_r1",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 6,
+      "repeat": 2,
+      "sha256": "e7a8a18981ccdac7a783b613676abdc02c98cd869a5974b86c10b73b9311f762",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 2974,
+          "proposed": 892,
+          "exact": 1,
+          "distinct": 1802,
+          "placed": 7290
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 282,
+          "possible": 2974,
+          "proposed": 1854,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 369,
+          "possible": 2974,
+          "proposed": 2024,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 713,
+          "possible": 2974,
+          "proposed": 3059,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        }
+      }
+    },
+    {
+      "key": "p1_c5_r2",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 6,
+      "repeat": 3,
+      "sha256": "16e946c1829451a68f73f885ec77baffcb41438f04cff9e68f6ee9e29388e0fa",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 2974,
+          "proposed": 868,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 289,
+          "possible": 2974,
+          "proposed": 1864,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 408,
+          "possible": 2974,
+          "proposed": 2079,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 713,
+          "possible": 2974,
+          "proposed": 3067,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        }
+      }
+    },
+    {
+      "key": "p1_c6_r0",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 7,
+      "repeat": 1,
+      "sha256": "00c5b9e0f343515f4bbdbce9d11369af052436795ba76c6267e6906d5e790c1c",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 3259,
+          "proposed": 668,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 212,
+          "possible": 3259,
+          "proposed": 1834,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 356,
+          "possible": 3259,
+          "proposed": 2338,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 516,
+          "possible": 3259,
+          "proposed": 3429,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        }
+      }
+    },
+    {
+      "key": "p1_c6_r1",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 7,
+      "repeat": 2,
+      "sha256": "ed64bf0cd5efb7114d57ecea04937c27c3d5785d5bf012bd67e994c83d810bb3",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 3259,
+          "proposed": 700,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 205,
+          "possible": 3259,
+          "proposed": 1840,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 391,
+          "possible": 3259,
+          "proposed": 2335,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 519,
+          "possible": 3259,
+          "proposed": 3460,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        }
+      }
+    },
+    {
+      "key": "p1_c6_r2",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 7,
+      "repeat": 3,
+      "sha256": "5295cc8823872e5b0c6cbea6fda4aee770de405c103d9a0a6c3095ddb7b5e39e",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 3259,
+          "proposed": 709,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 222,
+          "possible": 3259,
+          "proposed": 1827,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 347,
+          "possible": 3259,
+          "proposed": 2299,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 519,
+          "possible": 3259,
+          "proposed": 3443,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        }
+      }
+    },
+    {
+      "key": "p1_c7_r0",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 8,
+      "repeat": 1,
+      "sha256": "12b00eaff833f18eafaeb91ea36670ba28ac3d598163708cc9b6cdd84d1ea08c",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 5144,
+          "proposed": 884,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 25500
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 289,
+          "possible": 5144,
+          "proposed": 3150,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 25500
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 367,
+          "possible": 5144,
+          "proposed": 3721,
+          "exact": 1,
+          "distinct": 3409,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 5144,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c7_r1",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 8,
+      "repeat": 2,
+      "sha256": "8e55c3783abc3ac6c759b433505bf1750092d2a19bdbb70c8f06879cbb312bb1",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 5144,
+          "proposed": 896,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 25500
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 306,
+          "possible": 5144,
+          "proposed": 3146,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 25500
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 357,
+          "possible": 5144,
+          "proposed": 3694,
+          "exact": 1,
+          "distinct": 3409,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 5144,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c7_r2",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 8,
+      "repeat": 3,
+      "sha256": "cd5d63677c98cd04e7d4e789886532393d5ae0573ee23d01f5912f3f5d2e03a2",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 5144,
+          "proposed": 900,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 25500
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 315,
+          "possible": 5144,
+          "proposed": 3149,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 25500
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 392,
+          "possible": 5144,
+          "proposed": 3729,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 5144,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c0_r0",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 1,
+      "repeat": 1,
+      "sha256": "dbabf7557d881fb775bc51bfa597f6c5bb21390d07f1c27ae40de289a11af1fb",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 1,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 15,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 13,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 17,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 16,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        }
+      }
+    },
+    {
+      "key": "p2_c0_r1",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 1,
+      "repeat": 2,
+      "sha256": "37c39df3c8e21ffd38ab43295e2e7d922c5632e71c6697d9456852bbe05c70ab",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 2,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 16,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 3,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 17,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 16,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        }
+      }
+    },
+    {
+      "key": "p2_c0_r2",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 1,
+      "repeat": 3,
+      "sha256": "bf000333bb1563b6dee2f4e50de9fcc0f169a55d37e48b22708c1e019fa1c463",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 13,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 17,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 16,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        }
+      }
+    },
+    {
+      "key": "p2_c1_r0",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 2,
+      "repeat": 1,
+      "sha256": "c1c960267996f753f099d31168437880c9a2b7ac9b0cca07b445fcff38b528f5",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 1,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 27,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 9,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 36,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 35,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        }
+      }
+    },
+    {
+      "key": "p2_c1_r1",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 2,
+      "repeat": 2,
+      "sha256": "4128207d0781cc8da42d72e876e0cd7992d79bd9461062bef8b67e55779f350f",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 27,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 36,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 35,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        }
+      }
+    },
+    {
+      "key": "p2_c1_r2",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 2,
+      "repeat": 3,
+      "sha256": "3a02700b9cdbb286254d4c4bc2fc7203d511b801ae4a9d4a4fa0ab5db031fec5",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 27,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 36,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 35,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        }
+      }
+    },
+    {
+      "key": "p2_c2_r0",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 3,
+      "repeat": 1,
+      "sha256": "6b4bcee77c51565c6ef14fa2d8f53f5f258d583789854c332458eede266463e8",
+      "results": {
+        "random": {
+          "joins": 2,
+          "possible": 392,
+          "proposed": 387,
+          "exact": 0,
+          "distinct": 218,
+          "placed": 222
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 235,
+          "possible": 392,
+          "proposed": 390,
+          "exact": 0,
+          "distinct": 218,
+          "placed": 222
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 258,
+          "possible": 392,
+          "proposed": 391,
+          "exact": 0,
+          "distinct": 218,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 373,
+          "possible": 392,
+          "proposed": 391,
+          "exact": 1,
+          "distinct": 218,
+          "placed": 222
+        }
+      }
+    },
+    {
+      "key": "p2_c2_r1",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 3,
+      "repeat": 2,
+      "sha256": "8ae805cf9681b6bdb448f124594f8946d2f3812d06d3fe14126b45227eef2afa",
+      "results": {
+        "random": {
+          "joins": 2,
+          "possible": 392,
+          "proposed": 388,
+          "exact": 1,
+          "distinct": 218,
+          "placed": 222
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 184,
+          "possible": 392,
+          "proposed": 389,
+          "exact": 0,
+          "distinct": 218,
+          "placed": 222
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 240,
+          "possible": 392,
+          "proposed": 393,
+          "exact": 0,
+          "distinct": 218,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 368,
+          "possible": 392,
+          "proposed": 390,
+          "exact": 1,
+          "distinct": 218,
+          "placed": 222
+        }
+      }
+    },
+    {
+      "key": "p2_c2_r2",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 3,
+      "repeat": 3,
+      "sha256": "a8765adf24b00f9edae443266da5705aed87863882f956087d7ee79a3ee28126",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 392,
+          "proposed": 389,
+          "exact": 0,
+          "distinct": 218,
+          "placed": 222
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 307,
+          "possible": 392,
+          "proposed": 392,
+          "exact": 103,
+          "distinct": 218,
+          "placed": 222
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 289,
+          "possible": 392,
+          "proposed": 392,
+          "exact": 0,
+          "distinct": 218,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 333,
+          "possible": 392,
+          "proposed": 388,
+          "exact": 0,
+          "distinct": 218,
+          "placed": 222
+        }
+      }
+    },
+    {
+      "key": "p2_c3_r0",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 4,
+      "repeat": 1,
+      "sha256": "ed78377d924b882b6037881e80adb9f4338636cacfb1896c9f7863bfc8d5d818",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 704,
+          "proposed": 637,
+          "exact": 1,
+          "distinct": 384,
+          "placed": 432
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 347,
+          "possible": 704,
+          "proposed": 692,
+          "exact": 0,
+          "distinct": 384,
+          "placed": 432
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 334,
+          "possible": 704,
+          "proposed": 684,
+          "exact": 0,
+          "distinct": 384,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 593,
+          "possible": 704,
+          "proposed": 693,
+          "exact": 0,
+          "distinct": 384,
+          "placed": 432
+        }
+      }
+    },
+    {
+      "key": "p2_c3_r1",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 4,
+      "repeat": 2,
+      "sha256": "fada7b02a9464dd0d7642ccbf6e194a120a240a0d098c7671e7fc9754f0a60af",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 704,
+          "proposed": 636,
+          "exact": 0,
+          "distinct": 384,
+          "placed": 432
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 443,
+          "possible": 704,
+          "proposed": 692,
+          "exact": 1,
+          "distinct": 384,
+          "placed": 432
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 318,
+          "possible": 704,
+          "proposed": 677,
+          "exact": 0,
+          "distinct": 384,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 621,
+          "possible": 704,
+          "proposed": 698,
+          "exact": 1,
+          "distinct": 384,
+          "placed": 432
+        }
+      }
+    },
+    {
+      "key": "p2_c3_r2",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 4,
+      "repeat": 3,
+      "sha256": "2749605d1ff7fc0bc147609c1910dddc72ca79c63e797dfe1ba8f2531afb2da9",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 704,
+          "proposed": 634,
+          "exact": 0,
+          "distinct": 384,
+          "placed": 432
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 392,
+          "possible": 704,
+          "proposed": 689,
+          "exact": 0,
+          "distinct": 384,
+          "placed": 432
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 390,
+          "possible": 704,
+          "proposed": 686,
+          "exact": 0,
+          "distinct": 384,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 621,
+          "possible": 704,
+          "proposed": 695,
+          "exact": 1,
+          "distinct": 384,
+          "placed": 432
+        }
+      }
+    },
+    {
+      "key": "p2_c4_r0",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 5,
+      "repeat": 1,
+      "sha256": "71ed481c458c0de46f257bf0e8dae923f93315c512302fa54303c1e830a22d5c",
+      "results": {
+        "random": {
+          "joins": 2,
+          "possible": 3698,
+          "proposed": 3207,
+          "exact": 0,
+          "distinct": 1916,
+          "placed": 2220
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 639,
+          "possible": 3698,
+          "proposed": 3442,
+          "exact": 0,
+          "distinct": 1916,
+          "placed": 2220
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 1226,
+          "possible": 3698,
+          "proposed": 3402,
+          "exact": 0,
+          "distinct": 1916,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 1228,
+          "possible": 3698,
+          "proposed": 3288,
+          "exact": 0,
+          "distinct": 1916,
+          "placed": 2220
+        }
+      }
+    },
+    {
+      "key": "p2_c4_r1",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 5,
+      "repeat": 2,
+      "sha256": "3c2b435fcda7431d13d326de7cbd67cf40274add6b271108f4fade4084f8986a",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 3698,
+          "proposed": 3209,
+          "exact": 1,
+          "distinct": 1916,
+          "placed": 2220
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 606,
+          "possible": 3698,
+          "proposed": 3491,
+          "exact": 0,
+          "distinct": 1916,
+          "placed": 2220
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 1275,
+          "possible": 3698,
+          "proposed": 3404,
+          "exact": 0,
+          "distinct": 1916,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 1285,
+          "possible": 3698,
+          "proposed": 3262,
+          "exact": 3,
+          "distinct": 1916,
+          "placed": 2220
+        }
+      }
+    },
+    {
+      "key": "p2_c4_r2",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 5,
+      "repeat": 3,
+      "sha256": "449672e3e83dd6925f26b03af22d5d6794ab1402217f009b3baecbafb65b4403",
+      "results": {
+        "random": {
+          "joins": 3,
+          "possible": 3698,
+          "proposed": 3201,
+          "exact": 0,
+          "distinct": 1916,
+          "placed": 2220
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 603,
+          "possible": 3698,
+          "proposed": 3452,
+          "exact": 0,
+          "distinct": 1916,
+          "placed": 2220
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 1168,
+          "possible": 3698,
+          "proposed": 3399,
+          "exact": 3,
+          "distinct": 1916,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 1255,
+          "possible": 3698,
+          "proposed": 3303,
+          "exact": 0,
+          "distinct": 1916,
+          "placed": 2220
+        }
+      }
+    },
+    {
+      "key": "p2_c5_r0",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 6,
+      "repeat": 1,
+      "sha256": "f8502f8317fef8597c3f573f2839d7473d1e2b3bda47bbe9eb7ef63413bd9829",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 12208,
+          "proposed": 10516,
+          "exact": 0,
+          "distinct": 6252,
+          "placed": 7290
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 1327,
+          "possible": 12208,
+          "proposed": 11166,
+          "exact": 0,
+          "distinct": 6252,
+          "placed": 7290
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 1599,
+          "possible": 12208,
+          "proposed": 11153,
+          "exact": 0,
+          "distinct": 6252,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 3647,
+          "possible": 12208,
+          "proposed": 10631,
+          "exact": 0,
+          "distinct": 6252,
+          "placed": 7290
+        }
+      }
+    },
+    {
+      "key": "p2_c5_r1",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 6,
+      "repeat": 2,
+      "sha256": "0e7734f057f0a6e05567b3d33797e8b55397f31c79abab7e1c6ccc823171e964",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 12208,
+          "proposed": 10496,
+          "exact": 1,
+          "distinct": 6252,
+          "placed": 7290
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 1353,
+          "possible": 12208,
+          "proposed": 11128,
+          "exact": 0,
+          "distinct": 6252,
+          "placed": 7290
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 1650,
+          "possible": 12208,
+          "proposed": 11087,
+          "exact": 0,
+          "distinct": 6252,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 3664,
+          "possible": 12208,
+          "proposed": 10638,
+          "exact": 0,
+          "distinct": 6252,
+          "placed": 7290
+        }
+      }
+    },
+    {
+      "key": "p2_c5_r2",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 6,
+      "repeat": 3,
+      "sha256": "d741db204f2351890a9508645b057b77d5146d03b71d627ebc3267239eeff533",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 12208,
+          "proposed": 10502,
+          "exact": 2,
+          "distinct": 6252,
+          "placed": 7290
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 1391,
+          "possible": 12208,
+          "proposed": 11053,
+          "exact": 0,
+          "distinct": 6252,
+          "placed": 7290
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 1606,
+          "possible": 12208,
+          "proposed": 11066,
+          "exact": 2,
+          "distinct": 6252,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 3663,
+          "possible": 12208,
+          "proposed": 10647,
+          "exact": 0,
+          "distinct": 6252,
+          "placed": 7290
+        }
+      }
+    },
+    {
+      "key": "p2_c6_r0",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 7,
+      "repeat": 1,
+      "sha256": "9f32f8fed0ecf965f2f8bda56a1ee2af1eb385ad97922d91e0fc21fb26f2d105",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 20641,
+          "proposed": 17204,
+          "exact": 0,
+          "distinct": 10480,
+          "placed": 12600
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 871,
+          "possible": 20641,
+          "proposed": 18348,
+          "exact": 0,
+          "distinct": 10480,
+          "placed": 12600
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 1887,
+          "possible": 20641,
+          "proposed": 18575,
+          "exact": 0,
+          "distinct": 10480,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 2281,
+          "possible": 20641,
+          "proposed": 17777,
+          "exact": 0,
+          "distinct": 10480,
+          "placed": 12600
+        }
+      }
+    },
+    {
+      "key": "p2_c6_r1",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 7,
+      "repeat": 2,
+      "sha256": "e16e5b333bbed7b5c1e1f121bef7e587768aa59d67940221324a0b7b91372010",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 20641,
+          "proposed": 17268,
+          "exact": 1,
+          "distinct": 10480,
+          "placed": 12600
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 937,
+          "possible": 20641,
+          "proposed": 18360,
+          "exact": 0,
+          "distinct": 10480,
+          "placed": 12600
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 1958,
+          "possible": 20641,
+          "proposed": 18485,
+          "exact": 0,
+          "distinct": 10480,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 2303,
+          "possible": 20641,
+          "proposed": 17765,
+          "exact": 0,
+          "distinct": 10480,
+          "placed": 12600
+        }
+      }
+    },
+    {
+      "key": "p2_c6_r2",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 7,
+      "repeat": 3,
+      "sha256": "00436c90ce420c414e2355474ffbd6ee074f992e486e254019e38f823fb7040b",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 20641,
+          "proposed": 17233,
+          "exact": 1,
+          "distinct": 10480,
+          "placed": 12600
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 953,
+          "possible": 20641,
+          "proposed": 18414,
+          "exact": 0,
+          "distinct": 10480,
+          "placed": 12600
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 1922,
+          "possible": 20641,
+          "proposed": 18621,
+          "exact": 0,
+          "distinct": 10480,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 2294,
+          "possible": 20641,
+          "proposed": 17784,
+          "exact": 0,
+          "distinct": 10480,
+          "placed": 12600
+        }
+      }
+    },
+    {
+      "key": "p2_c7_r0",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 8,
+      "repeat": 1,
+      "sha256": "b29b22ec454ac06d1d9511ee54b908e715d6b6c0cee9f9dc2d11eafb134c769e",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 41948,
+          "proposed": 35044,
+          "exact": 0,
+          "distinct": 21224,
+          "placed": 25500
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 1173,
+          "possible": 41948,
+          "proposed": 37416,
+          "exact": 0,
+          "distinct": 21224,
+          "placed": 25500
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 1522,
+          "possible": 41948,
+          "proposed": 36608,
+          "exact": 0,
+          "distinct": 21224,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 41948,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 21224,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c7_r1",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 8,
+      "repeat": 2,
+      "sha256": "9741e24fd8192e3d805be5098558d1be1776d828f4c72ce2b09977996e93f69a",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 41948,
+          "proposed": 35070,
+          "exact": 0,
+          "distinct": 21224,
+          "placed": 25500
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 1199,
+          "possible": 41948,
+          "proposed": 37500,
+          "exact": 0,
+          "distinct": 21224,
+          "placed": 25500
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 1495,
+          "possible": 41948,
+          "proposed": 36706,
+          "exact": 2,
+          "distinct": 21224,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 41948,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 21224,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c7_r2",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 8,
+      "repeat": 3,
+      "sha256": "59331bdf48b599cde9dee0279f828a3b5cfc6ae582c498218134bb85d5772b4c",
+      "results": {
+        "random": {
+          "joins": 2,
+          "possible": 41948,
+          "proposed": 35068,
+          "exact": 1,
+          "distinct": 21224,
+          "placed": 25500
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 1195,
+          "possible": 41948,
+          "proposed": 37465,
+          "exact": 0,
+          "distinct": 21224,
+          "placed": 25500
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 1554,
+          "possible": 41948,
+          "proposed": 36613,
+          "exact": 0,
+          "distinct": 21224,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 41948,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 21224,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c0_r0",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 1,
+      "repeat": 1,
+      "sha256": "93cd58b99886f6ca17bef0b50b456af970ba05c20b1731f55b362ecf0bc0454b",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 15,
+          "proposed": 13,
+          "exact": 1,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 11,
+          "possible": 15,
+          "proposed": 14,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 15,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 15,
+          "possible": 15,
+          "proposed": 15,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        }
+      }
+    },
+    {
+      "key": "p3_c0_r1",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 1,
+      "repeat": 2,
+      "sha256": "212e80add856067590ff069e612adbeab97481f3dc4aa328ff920cec9f41c279",
+      "results": {
+        "random": {
+          "joins": 2,
+          "possible": 15,
+          "proposed": 14,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 11,
+          "possible": 15,
+          "proposed": 15,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 15,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 15,
+          "possible": 15,
+          "proposed": 15,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        }
+      }
+    },
+    {
+      "key": "p3_c0_r2",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 1,
+      "repeat": 3,
+      "sha256": "521cf57447a238ace43fd869b3c6aec2cbc7857ae0a0c7127c7fa04e621311fb",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 15,
+          "proposed": 14,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 11,
+          "possible": 15,
+          "proposed": 15,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 15,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 15,
+          "possible": 15,
+          "proposed": 15,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        }
+      }
+    },
+    {
+      "key": "p3_c1_r0",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 2,
+      "repeat": 1,
+      "sha256": "59eb151a0690f8638a5bd3cb69ecc5d4dc3bfcc64eb1c707dba2f3b8aacd7bef",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 29,
+          "proposed": 23,
+          "exact": 1,
+          "distinct": 30,
+          "placed": 37
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 22,
+          "possible": 29,
+          "proposed": 29,
+          "exact": 3,
+          "distinct": 30,
+          "placed": 37
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 29,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 29,
+          "possible": 29,
+          "proposed": 29,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 37
+        }
+      }
+    },
+    {
+      "key": "p3_c1_r1",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 2,
+      "repeat": 2,
+      "sha256": "aaf67b77dc4e97facef1573b2d160c4358cbe82be6492697decc0ac17bd1f1f4",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 29,
+          "proposed": 23,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 37
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 23,
+          "possible": 29,
+          "proposed": 29,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 37
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 29,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 29,
+          "possible": 29,
+          "proposed": 29,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 37
+        }
+      }
+    },
+    {
+      "key": "p3_c1_r2",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 2,
+      "repeat": 3,
+      "sha256": "37800e627bd86f394fd89722a782375ff911637b035858790ce024b539e7d755",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 29,
+          "proposed": 24,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 37
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 23,
+          "possible": 29,
+          "proposed": 29,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 37
+        },
+        "gpt-6.2-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 29,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 0
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 29,
+          "possible": 29,
+          "proposed": 29,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 37
+        }
+      }
+    },
+    {
+      "key": "p3_c2_r0",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 3,
+      "repeat": 1,
+      "sha256": "fa749c71be01c5b51afd106ac109f4209d80ed188c3f73c1d913cb2c5bef89fe",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 324,
+          "proposed": 257,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 209,
+          "possible": 324,
+          "proposed": 305,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 309,
+          "possible": 324,
+          "proposed": 312,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 324,
+          "possible": 324,
+          "proposed": 324,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        }
+      }
+    },
+    {
+      "key": "p3_c2_r1",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 3,
+      "repeat": 2,
+      "sha256": "9a436cca935f0be0df1fd2ddc8db401a6bed6291f6554f940c2207fbeea87aa6",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 324,
+          "proposed": 268,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 255,
+          "possible": 324,
+          "proposed": 297,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 318,
+          "possible": 324,
+          "proposed": 318,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 324,
+          "possible": 324,
+          "proposed": 324,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        }
+      }
+    },
+    {
+      "key": "p3_c2_r2",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 3,
+      "repeat": 3,
+      "sha256": "8f56ea7aa690c749b6c7e11883cf5cfcac74ff0a5452419869fe988388f59ed3",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 324,
+          "proposed": 266,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 226,
+          "possible": 324,
+          "proposed": 292,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 235,
+          "possible": 324,
+          "proposed": 305,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 324,
+          "possible": 324,
+          "proposed": 324,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        }
+      }
+    },
+    {
+      "key": "p3_c3_r0",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 4,
+      "repeat": 1,
+      "sha256": "dbe97e756741ff2a063660860d3682c555d602a26e6907acdc589fbee86bea91",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 652,
+          "proposed": 523,
+          "exact": 2,
+          "distinct": 352,
+          "placed": 432
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 403,
+          "possible": 652,
+          "proposed": 633,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 432
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 433,
+          "possible": 652,
+          "proposed": 629,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 652,
+          "possible": 652,
+          "proposed": 652,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 432
+        }
+      }
+    },
+    {
+      "key": "p3_c3_r1",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 4,
+      "repeat": 2,
+      "sha256": "78568a425bf4a454cb4b6ac2228ac3629ade805b858456cd628940d0be45992d",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 652,
+          "proposed": 534,
+          "exact": 1,
+          "distinct": 352,
+          "placed": 432
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 444,
+          "possible": 652,
+          "proposed": 592,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 432
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 381,
+          "possible": 652,
+          "proposed": 620,
+          "exact": 1,
+          "distinct": 352,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 652,
+          "possible": 652,
+          "proposed": 652,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 432
+        }
+      }
+    },
+    {
+      "key": "p3_c3_r2",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 4,
+      "repeat": 3,
+      "sha256": "155611f1ec9f91ae3968774b55a29e9a05fb0c127f0d5f6709716bb2fa8c328e",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 652,
+          "proposed": 527,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 432
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 340,
+          "possible": 652,
+          "proposed": 629,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 432
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 425,
+          "possible": 652,
+          "proposed": 631,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 652,
+          "possible": 652,
+          "proposed": 652,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 432
+        }
+      }
+    },
+    {
+      "key": "p3_c4_r0",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 5,
+      "repeat": 1,
+      "sha256": "74609d11f6ae38671c7fea848d38d1c2eaac7251c0d288e18a8ed4559759bfb0",
+      "results": {
+        "random": {
+          "joins": 2,
+          "possible": 3529,
+          "proposed": 2897,
+          "exact": 0,
+          "distinct": 1820,
+          "placed": 2220
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 1362,
+          "possible": 3529,
+          "proposed": 3394,
+          "exact": 1,
+          "distinct": 1820,
+          "placed": 2220
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 2115,
+          "possible": 3529,
+          "proposed": 3241,
+          "exact": 0,
+          "distinct": 1820,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 2534,
+          "possible": 3529,
+          "proposed": 3097,
+          "exact": 0,
+          "distinct": 1820,
+          "placed": 2220
+        }
+      }
+    },
+    {
+      "key": "p3_c4_r1",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 5,
+      "repeat": 2,
+      "sha256": "59249fd1a963e97f3e846ca839419ee4c4166e6aed3d1eee34643318779da6b8",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 3529,
+          "proposed": 2901,
+          "exact": 1,
+          "distinct": 1820,
+          "placed": 2220
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 1298,
+          "possible": 3529,
+          "proposed": 3343,
+          "exact": 0,
+          "distinct": 1820,
+          "placed": 2220
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 2329,
+          "possible": 3529,
+          "proposed": 3286,
+          "exact": 2,
+          "distinct": 1820,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 2532,
+          "possible": 3529,
+          "proposed": 3111,
+          "exact": 0,
+          "distinct": 1820,
+          "placed": 2220
+        }
+      }
+    },
+    {
+      "key": "p3_c4_r2",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 5,
+      "repeat": 3,
+      "sha256": "d3a90010a8672b955cdd6b00765a6209a5239b385606a3b362408724e8f12ca1",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 3529,
+          "proposed": 2884,
+          "exact": 1,
+          "distinct": 1820,
+          "placed": 2220
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 1136,
+          "possible": 3529,
+          "proposed": 3285,
+          "exact": 0,
+          "distinct": 1820,
+          "placed": 2220
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 2294,
+          "possible": 3529,
+          "proposed": 3299,
+          "exact": 0,
+          "distinct": 1820,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 2544,
+          "possible": 3529,
+          "proposed": 3104,
+          "exact": 0,
+          "distinct": 1820,
+          "placed": 2220
+        }
+      }
+    },
+    {
+      "key": "p3_c5_r0",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 6,
+      "repeat": 1,
+      "sha256": "a21e5801576db48f94178a753d99577956c42b9acb40aa98b844b7db5e352958",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 11580,
+          "proposed": 9402,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 7290
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 3556,
+          "possible": 11580,
+          "proposed": 10518,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 7290
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 3767,
+          "possible": 11580,
+          "proposed": 10543,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 7400,
+          "possible": 11580,
+          "proposed": 10035,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 7290
+        }
+      }
+    },
+    {
+      "key": "p3_c5_r1",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 6,
+      "repeat": 2,
+      "sha256": "ca25f9cb4f74925adb5fdbc13574f109c5535d8096e0e62d9db5eae960e1611d",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 11580,
+          "proposed": 9405,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 7290
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 3556,
+          "possible": 11580,
+          "proposed": 10558,
+          "exact": 1,
+          "distinct": 5913,
+          "placed": 7290
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 3678,
+          "possible": 11580,
+          "proposed": 10500,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 7271,
+          "possible": 11580,
+          "proposed": 10040,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 7290
+        }
+      }
+    },
+    {
+      "key": "p3_c5_r2",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 6,
+      "repeat": 3,
+      "sha256": "006b7275aab90dddc1fa23387eef85497b4480a533037dba109506b29dcb69c1",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 11580,
+          "proposed": 9390,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 7290
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 3457,
+          "possible": 11580,
+          "proposed": 10517,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 7290
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 3657,
+          "possible": 11580,
+          "proposed": 10547,
+          "exact": 2,
+          "distinct": 5913,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 7478,
+          "possible": 11580,
+          "proposed": 10072,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 7290
+        }
+      }
+    },
+    {
+      "key": "p3_c6_r0",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 7,
+      "repeat": 1,
+      "sha256": "79a0d8e8703be61042cb537ecaca67aaf4399dc462f76fd33f755ce2844b5a53",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 20311,
+          "proposed": 16610,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 12600
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 4639,
+          "possible": 20311,
+          "proposed": 18409,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 12600
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 6897,
+          "possible": 20311,
+          "proposed": 18433,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 9237,
+          "possible": 20311,
+          "proposed": 17494,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 12600
+        }
+      }
+    },
+    {
+      "key": "p3_c6_r1",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 7,
+      "repeat": 2,
+      "sha256": "fc45bf77054161127f5e252ea2460969ddd3314d721f8f0cfc94209969b52d0b",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 20311,
+          "proposed": 16634,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 12600
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 4696,
+          "possible": 20311,
+          "proposed": 18366,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 12600
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 7107,
+          "possible": 20311,
+          "proposed": 18517,
+          "exact": 1,
+          "distinct": 10287,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 9427,
+          "possible": 20311,
+          "proposed": 17513,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 12600
+        }
+      }
+    },
+    {
+      "key": "p3_c6_r2",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 7,
+      "repeat": 3,
+      "sha256": "55fc0bbb77119e8b70b2cff6d600e4192f00991d80952bab4fbf280ca68154d1",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 20311,
+          "proposed": 16582,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 12600
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 5025,
+          "possible": 20311,
+          "proposed": 18340,
+          "exact": 1,
+          "distinct": 10287,
+          "placed": 12600
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 6877,
+          "possible": 20311,
+          "proposed": 18431,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 9335,
+          "possible": 20311,
+          "proposed": 17434,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 12600
+        }
+      }
+    },
+    {
+      "key": "p3_c7_r0",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 8,
+      "repeat": 1,
+      "sha256": "d8e0c347bec8466236c33f269b7cf950169e75f514eb70fb5914a5eebe30173e",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 40733,
+          "proposed": 33063,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 25500
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 8647,
+          "possible": 40733,
+          "proposed": 36386,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 25500
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 7124,
+          "possible": 40733,
+          "proposed": 35536,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 40733,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c7_r1",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 8,
+      "repeat": 2,
+      "sha256": "fde6db60b1887e8f7d3046763a8c637c30c8b1eee99a66a459428c6f78875039",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 40733,
+          "proposed": 33025,
+          "exact": 1,
+          "distinct": 20615,
+          "placed": 25500
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 8647,
+          "possible": 40733,
+          "proposed": 36517,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 25500
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 7172,
+          "possible": 40733,
+          "proposed": 35533,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 40733,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c7_r2",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 8,
+      "repeat": 3,
+      "sha256": "7b402369e6ae850a363c1285f0f7a063933e3869d40eafa9f3d5dfea39e86c8c",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 40733,
+          "proposed": 33077,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 25500
+        },
+        "gpt-6-astra": {
+          "status": "valid",
+          "joins": 8602,
+          "possible": 40733,
+          "proposed": 36395,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 25500
+        },
+        "gpt-6.2-astra": {
+          "status": "valid",
+          "joins": 7050,
+          "possible": 40733,
+          "proposed": 35461,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 40733,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 0
+        }
+      }
+    }
+  ]
+}
