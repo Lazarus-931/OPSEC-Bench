@@ -1,0 +1,7 @@
+# OpSec-Bench · Ten-paper comparison
+
+Freeze the existing 13 [edge rules](../edge/submissions) and [pixel control](../edge/control.py). Enroll Claude Opus 5.5 through OpenRouter with exactly the [same task](../edge/TASK.md), low effort, 4,096 completion tokens and no tools. One returned answer per route. Use the archived Claude Fable 5.2 rule unchanged. Use the existing horizontal assembler for every model. No model receives a page, an answer key, the control, prior code, feedback or a second attempt.
+
+Keep the original four public sheets and their 96 trials. Select six different federal publications before running any rule on those pages. One portrait A4 print per document, eight fixed cutter geometries, three face-up permutations per cell. Use the first permutation in the viewer for every example. Calculate rankings on all 240 boards per entry. Report mean directional join recall, exact placement and validity. Empty submissions earn zero. HTTP rejections never become zeros. Include both the common pixel rule and received-order baselines outside the ranked model list. Display the change relative to the common rule in percentage points.
+
+The four original pages are development examples. Show their results separately from the six extension pages in the audit. Keep all models and controls across all ten sheets. No tuning or choosing a preferred solution after evaluating an extension. A model-supplied seam rule in a common algorithm measures a component of reconstruction. The earlier full-program trials remain separate in the research archive.
