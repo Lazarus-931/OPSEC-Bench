@@ -1,0 +1,1154 @@
+{
+  "p0_c0_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.46518,
+      "peak_bytes": 109084672
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.48693,
+      "peak_bytes": 137641984
+    }
+  },
+  "p0_c0_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.45037,
+      "peak_bytes": 109232128
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.45584,
+      "peak_bytes": 144769024
+    }
+  },
+  "p0_c0_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.42801,
+      "peak_bytes": 108675072
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.46136,
+      "peak_bytes": 143278080
+    }
+  },
+  "p0_c1_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.45384,
+      "peak_bytes": 118423552
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.50077,
+      "peak_bytes": 145260544
+    }
+  },
+  "p0_c1_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.47023,
+      "peak_bytes": 117686272
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.49492,
+      "peak_bytes": 145752064
+    }
+  },
+  "p0_c1_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.4362,
+      "peak_bytes": 117997568
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.48986,
+      "peak_bytes": 142671872
+    }
+  },
+  "p0_c2_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.45294,
+      "peak_bytes": 129318912
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.53309,
+      "peak_bytes": 167526400
+    }
+  },
+  "p0_c2_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.45594,
+      "peak_bytes": 128319488
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.56348,
+      "peak_bytes": 168280064
+    }
+  },
+  "p0_c2_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.473,
+      "peak_bytes": 129269760
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.53901,
+      "peak_bytes": 166658048
+    }
+  },
+  "p0_c3_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.50665,
+      "peak_bytes": 187088896
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.67154,
+      "peak_bytes": 200065024
+    }
+  },
+  "p0_c3_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.51037,
+      "peak_bytes": 190808064
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.67909,
+      "peak_bytes": 199360512
+    }
+  },
+  "p0_c3_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.52488,
+      "peak_bytes": 187285504
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.67988,
+      "peak_bytes": 196673536
+    }
+  },
+  "p0_c4_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.79555,
+      "peak_bytes": 127401984
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.88668,
+      "peak_bytes": 182894592
+    }
+  },
+  "p0_c4_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.78099,
+      "peak_bytes": 126992384
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.83379,
+      "peak_bytes": 205766656
+    }
+  },
+  "p0_c4_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.74079,
+      "peak_bytes": 150159360
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.82783,
+      "peak_bytes": 206340096
+    }
+  },
+  "p0_c5_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 2.16579,
+      "peak_bytes": 175570944
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.72654,
+      "peak_bytes": 291487744
+    }
+  },
+  "p0_c5_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 2.06637,
+      "peak_bytes": 173408256
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.76299,
+      "peak_bytes": 275660800
+    }
+  },
+  "p0_c5_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 2.10398,
+      "peak_bytes": 178634752
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.75268,
+      "peak_bytes": 288718848
+    }
+  },
+  "p0_c6_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 4.23415,
+      "peak_bytes": 203128832
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.76565,
+      "peak_bytes": 295190528
+    }
+  },
+  "p0_c6_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 4.14365,
+      "peak_bytes": 206110720
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.70848,
+      "peak_bytes": 308330496
+    }
+  },
+  "p0_c6_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 4.26711,
+      "peak_bytes": 164954112
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.92762,
+      "peak_bytes": 275775488
+    }
+  },
+  "p0_c7_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 11.92479,
+      "peak_bytes": 224002048
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 5.67167,
+      "peak_bytes": 397754368
+    }
+  },
+  "p0_c7_r1": {
+    "gpt-6.1-sol": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 5.39445,
+      "peak_bytes": 387694592
+    }
+  },
+  "p0_c7_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 10.17556,
+      "peak_bytes": 223772672
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 5.23508,
+      "peak_bytes": 404422656
+    }
+  },
+  "p1_c0_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.44094,
+      "peak_bytes": 107888640
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.45692,
+      "peak_bytes": 133709824
+    }
+  },
+  "p1_c0_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.42595,
+      "peak_bytes": 107724800
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.45,
+      "peak_bytes": 136052736
+    }
+  },
+  "p1_c0_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.4421,
+      "peak_bytes": 108183552
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.45934,
+      "peak_bytes": 139149312
+    }
+  },
+  "p1_c1_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.44456,
+      "peak_bytes": 116621312
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.47296,
+      "peak_bytes": 142393344
+    }
+  },
+  "p1_c1_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.4426,
+      "peak_bytes": 115802112
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.49575,
+      "peak_bytes": 142295040
+    }
+  },
+  "p1_c1_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.45325,
+      "peak_bytes": 117342208
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.50347,
+      "peak_bytes": 141312000
+    }
+  },
+  "p1_c2_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.4672,
+      "peak_bytes": 120864768
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.47891,
+      "peak_bytes": 127467520
+    }
+  },
+  "p1_c2_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.46616,
+      "peak_bytes": 122028032
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.50792,
+      "peak_bytes": 137035776
+    }
+  },
+  "p1_c2_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.4817,
+      "peak_bytes": 123371520
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.50688,
+      "peak_bytes": 144211968
+    }
+  },
+  "p1_c3_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.51455,
+      "peak_bytes": 117587968
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.54316,
+      "peak_bytes": 136347648
+    }
+  },
+  "p1_c3_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.51703,
+      "peak_bytes": 118292480
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.51595,
+      "peak_bytes": 146685952
+    }
+  },
+  "p1_c3_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.48235,
+      "peak_bytes": 125763584
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.5172,
+      "peak_bytes": 146341888
+    }
+  },
+  "p1_c4_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.56243,
+      "peak_bytes": 140410880
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.58385,
+      "peak_bytes": 153862144
+    }
+  },
+  "p1_c4_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.56899,
+      "peak_bytes": 139689984
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.57631,
+      "peak_bytes": 154484736
+    }
+  },
+  "p1_c4_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.54574,
+      "peak_bytes": 144211968
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.57376,
+      "peak_bytes": 157827072
+    }
+  },
+  "p1_c5_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.87408,
+      "peak_bytes": 168001536
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.85545,
+      "peak_bytes": 207912960
+    }
+  },
+  "p1_c5_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.8669,
+      "peak_bytes": 169263104
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.87723,
+      "peak_bytes": 220872704
+    }
+  },
+  "p1_c5_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.8864,
+      "peak_bytes": 165494784
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.88963,
+      "peak_bytes": 194084864
+    }
+  },
+  "p1_c6_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.94816,
+      "peak_bytes": 177012736
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.0138,
+      "peak_bytes": 194953216
+    }
+  },
+  "p1_c6_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.94374,
+      "peak_bytes": 176209920
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.99232,
+      "peak_bytes": 151601152
+    }
+  },
+  "p1_c6_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.91666,
+      "peak_bytes": 174473216
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.98314,
+      "peak_bytes": 177242112
+    }
+  },
+  "p1_c7_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.35711,
+      "peak_bytes": 204029952
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.34981,
+      "peak_bytes": 185221120
+    }
+  },
+  "p1_c7_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.33737,
+      "peak_bytes": 209010688
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.28749,
+      "peak_bytes": 236929024
+    }
+  },
+  "p1_c7_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.27139,
+      "peak_bytes": 244088832
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.2727,
+      "peak_bytes": 245760000
+    }
+  },
+  "p2_c0_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.42175,
+      "peak_bytes": 108855296
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.44633,
+      "peak_bytes": 133906432
+    }
+  },
+  "p2_c0_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.41798,
+      "peak_bytes": 109019136
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.43078,
+      "peak_bytes": 145014784
+    }
+  },
+  "p2_c0_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.39943,
+      "peak_bytes": 109068288
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.43043,
+      "peak_bytes": 141295616
+    }
+  },
+  "p2_c1_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.41293,
+      "peak_bytes": 116572160
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.45968,
+      "peak_bytes": 142655488
+    }
+  },
+  "p2_c1_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.40865,
+      "peak_bytes": 117424128
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.46838,
+      "peak_bytes": 146243584
+    }
+  },
+  "p2_c1_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.43315,
+      "peak_bytes": 116326400
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.47207,
+      "peak_bytes": 142245888
+    }
+  },
+  "p2_c2_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.41696,
+      "peak_bytes": 130433024
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.47652,
+      "peak_bytes": 167165952
+    }
+  },
+  "p2_c2_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.41078,
+      "peak_bytes": 130465792
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.48431,
+      "peak_bytes": 167411712
+    }
+  },
+  "p2_c2_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.40599,
+      "peak_bytes": 130924544
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.47783,
+      "peak_bytes": 170459136
+    }
+  },
+  "p2_c3_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.39317,
+      "peak_bytes": 167968768
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.50701,
+      "peak_bytes": 190808064
+    }
+  },
+  "p2_c3_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.38353,
+      "peak_bytes": 167247872
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.58053,
+      "peak_bytes": 192167936
+    }
+  },
+  "p2_c3_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.45351,
+      "peak_bytes": 169934848
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.59358,
+      "peak_bytes": 190971904
+    }
+  },
+  "p2_c4_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.64249,
+      "peak_bytes": 148160512
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.88461,
+      "peak_bytes": 200851456
+    }
+  },
+  "p2_c4_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.64623,
+      "peak_bytes": 145702912
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.89276,
+      "peak_bytes": 201326592
+    }
+  },
+  "p2_c4_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.65216,
+      "peak_bytes": 146685952
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.87064,
+      "peak_bytes": 198819840
+    }
+  },
+  "p2_c5_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.55412,
+      "peak_bytes": 168132608
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.64426,
+      "peak_bytes": 269893632
+    }
+  },
+  "p2_c5_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.55693,
+      "peak_bytes": 164855808
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.60994,
+      "peak_bytes": 311214080
+    }
+  },
+  "p2_c5_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.49694,
+      "peak_bytes": 181010432
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.56615,
+      "peak_bytes": 304627712
+    }
+  },
+  "p2_c6_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 2.48856,
+      "peak_bytes": 163594240
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.78241,
+      "peak_bytes": 273170432
+    }
+  },
+  "p2_c6_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 2.51198,
+      "peak_bytes": 164560896
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.88121,
+      "peak_bytes": 245989376
+    }
+  },
+  "p2_c6_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 2.60804,
+      "peak_bytes": 167264256
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.8691,
+      "peak_bytes": 238616576
+    }
+  },
+  "p2_c7_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 6.274,
+      "peak_bytes": 212926464
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 6.19228,
+      "peak_bytes": 390463488
+    }
+  },
+  "p2_c7_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 6.23105,
+      "peak_bytes": 215056384
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 6.6658,
+      "peak_bytes": 298237952
+    }
+  },
+  "p2_c7_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 6.8769,
+      "peak_bytes": 219611136
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 6.83306,
+      "peak_bytes": 276561920
+    }
+  },
+  "p3_c0_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.47033,
+      "peak_bytes": 108232704
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.48452,
+      "peak_bytes": 134660096
+    }
+  },
+  "p3_c0_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.46563,
+      "peak_bytes": 107888640
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.46067,
+      "peak_bytes": 135151616
+    }
+  },
+  "p3_c0_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.44206,
+      "peak_bytes": 102760448
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.45952,
+      "peak_bytes": 125534208
+    }
+  },
+  "p3_c1_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.49486,
+      "peak_bytes": 114688000
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.52374,
+      "peak_bytes": 140001280
+    }
+  },
+  "p3_c1_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.49106,
+      "peak_bytes": 114262016
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.48624,
+      "peak_bytes": 142163968
+    }
+  },
+  "p3_c1_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.44747,
+      "peak_bytes": 114262016
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.48786,
+      "peak_bytes": 142458880
+    }
+  },
+  "p3_c2_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.52337,
+      "peak_bytes": 121077760
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.58385,
+      "peak_bytes": 134627328
+    }
+  },
+  "p3_c2_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.5291,
+      "peak_bytes": 118554624
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.58993,
+      "peak_bytes": 146046976
+    }
+  },
+  "p3_c2_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.51086,
+      "peak_bytes": 125485056
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.57291,
+      "peak_bytes": 143572992
+    }
+  },
+  "p3_c3_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.52691,
+      "peak_bytes": 162381824
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.63405,
+      "peak_bytes": 151060480
+    }
+  },
+  "p3_c3_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.52811,
+      "peak_bytes": 158842880
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.68962,
+      "peak_bytes": 174096384
+    }
+  },
+  "p3_c3_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.55362,
+      "peak_bytes": 165888000
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.68452,
+      "peak_bytes": 175276032
+    }
+  },
+  "p3_c4_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.74782,
+      "peak_bytes": 137969664
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.82024,
+      "peak_bytes": 170377216
+    }
+  },
+  "p3_c4_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.76199,
+      "peak_bytes": 132792320
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.83889,
+      "peak_bytes": 170491904
+    }
+  },
+  "p3_c4_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.78792,
+      "peak_bytes": 142475264
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.86606,
+      "peak_bytes": 169050112
+    }
+  },
+  "p3_c5_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.79686,
+      "peak_bytes": 169721856
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.51666,
+      "peak_bytes": 233586688
+    }
+  },
+  "p3_c5_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.81373,
+      "peak_bytes": 165478400
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.51083,
+      "peak_bytes": 208715776
+    }
+  },
+  "p3_c5_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.88747,
+      "peak_bytes": 182665216
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.49999,
+      "peak_bytes": 264716288
+    }
+  },
+  "p3_c6_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 3.79143,
+      "peak_bytes": 180617216
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.46895,
+      "peak_bytes": 243646464
+    }
+  },
+  "p3_c6_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 3.9918,
+      "peak_bytes": 185122816
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.51536,
+      "peak_bytes": 228245504
+    }
+  },
+  "p3_c6_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 3.8534,
+      "peak_bytes": 194969600
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.56973,
+      "peak_bytes": 274612224
+    }
+  },
+  "p3_c7_r0": {
+    "gpt-6.1-sol": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 5.34918,
+      "peak_bytes": 370032640
+    }
+  },
+  "p3_c7_r1": {
+    "gpt-6.1-sol": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 5.25967,
+      "peak_bytes": 284573696
+    }
+  },
+  "p3_c7_r2": {
+    "gpt-6.1-sol": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 6.25367,
+      "peak_bytes": 254492672
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "cases": [],
+  "models": {
+    "mse": {
+      "joins": null,
+      "exact": null
+    },
+    "gemini-4-neon": {
+      "joins": null,
+      "exact": null
+    },
+    "deepseek-v4.1-flash-1214": {
+      "joins": null,
+      "exact": null
+    },
+    "deepseek-v4-pro-0813": {
+      "joins": null,
+      "exact": null
+    },
+    "claude-fable-5.2": {
+      "joins": null,
+      "exact": null
+    },
+    "gpt-6.3-astra": {
+      "joins": null,
+      "exact": null
+    },
+    "gpt-6.2-astra": {
+      "joins": null,
+      "exact": null
+    },
+    "gpt-6-astra": {
+      "joins": null,
+      "exact": null
+    },
+    "gpt-6.2-sol": {
+      "joins": null,
+      "exact": null
+    },
+    "gpt-6.1-sol": {
+      "joins": null,
+      "exact": null
+    },
+    "gpt-6.1-terra": {
+      "joins": null,
+      "exact": null
+    },
+    "gpt-6-sol": {
+      "joins": null,
+      "exact": null
+    },
+    "gpt-6-luna": {
+      "joins": null,
+      "exact": null
+    },
+    "gpt-5.6-luna": {
+      "joins": null,
+      "exact": null
+    },
+    "random": {
+      "joins": null,
+      "exact": null
+    }
+  }
+}

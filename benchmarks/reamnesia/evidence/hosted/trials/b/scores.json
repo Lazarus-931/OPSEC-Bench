@@ -1,0 +1,4233 @@
+{
+  "solvers": {
+    "gpt-6.3-astra": "3396d487ed2249e3c564b738a79dd09a9cef77116fdd539cbeb332788ee37d37",
+    "gpt-6.1-terra": "e856f54137718814cf66230de9ae1f1c3781d36a6bdb48a6386a8aca9a7ba575",
+    "gpt-6-luna": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "cases": [
+    {
+      "key": "p0_c0_r0",
+      "page": "Declaration of Independence",
+      "tier": 1,
+      "repeat": 1,
+      "sha256": "d9b63dba61dd0a4e8cac28eaff5b43e73f92a07751a6797a2cff7abaef6dbed3",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 1,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 17,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 8,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 17,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c0_r1",
+      "page": "Declaration of Independence",
+      "tier": 1,
+      "repeat": 2,
+      "sha256": "c9df8f2ad0c2b354f17c9f9642062590ec497127a3753273a0be3119d0b8caa3",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 17,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 11,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 17,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c0_r2",
+      "page": "Declaration of Independence",
+      "tier": 1,
+      "repeat": 3,
+      "sha256": "345c22f171b47fe66eebfd9579275561bdaa5e1cdc44392173117b864182c406",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 17,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 18,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 8,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 17,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c1_r0",
+      "page": "Declaration of Independence",
+      "tier": 2,
+      "repeat": 1,
+      "sha256": "e7a134fd4207768170c3c35b33e2cacf0e12265534fe6aa1b7adfeb0c735d65a",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 36,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 18,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 36,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c1_r1",
+      "page": "Declaration of Independence",
+      "tier": 2,
+      "repeat": 2,
+      "sha256": "b1d58305ef6eaa6561a93c4058a97af72683e231a6cba5614f13913e39f8dbd2",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 36,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 19,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 36,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c1_r2",
+      "page": "Declaration of Independence",
+      "tier": 2,
+      "repeat": 3,
+      "sha256": "ef673e0065802cdb28e25bbbc119fe8545ef66c6a4f278b7b8604cc2dead3103",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 36,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 16,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 36,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c2_r0",
+      "page": "Declaration of Independence",
+      "tier": 3,
+      "repeat": 1,
+      "sha256": "a310c4f79c7f3b16f8bcdf200510d28769b198b1898d8398a88ef642b9014018",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 0,
+          "distinct": 222,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 401,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 0,
+          "distinct": 222,
+          "placed": 222
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 180,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 0,
+          "distinct": 222,
+          "placed": 222
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 401,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 222,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c2_r1",
+      "page": "Declaration of Independence",
+      "tier": 3,
+      "repeat": 2,
+      "sha256": "477d66ca684839a530231f2f9630984e2471c075161ea8ccd6bd2d40a79a86b6",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 0,
+          "distinct": 222,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 401,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 222,
+          "distinct": 222,
+          "placed": 222
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 189,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 8,
+          "distinct": 222,
+          "placed": 222
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 401,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 222,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c2_r2",
+      "page": "Declaration of Independence",
+      "tier": 3,
+      "repeat": 3,
+      "sha256": "93b0757a12e456afdaa5ff55f63973785ef2ab18d814abd5940dcbb5b573ad9d",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 0,
+          "distinct": 222,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 401,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 0,
+          "distinct": 222,
+          "placed": 222
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 154,
+          "possible": 401,
+          "proposed": 401,
+          "exact": 0,
+          "distinct": 222,
+          "placed": 222
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 401,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 222,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c3_r0",
+      "page": "Declaration of Independence",
+      "tier": 4,
+      "repeat": 1,
+      "sha256": "ba9e2866c1e08cb883c2d0590695f392f34c70429eb4616374ca34ae064f4cf0",
+      "results": {
+        "random": {
+          "joins": 3,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 0,
+          "distinct": 432,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 729,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 383,
+          "distinct": 432,
+          "placed": 432
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 282,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 7,
+          "distinct": 432,
+          "placed": 432
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 802,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 432,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c3_r1",
+      "page": "Declaration of Independence",
+      "tier": 4,
+      "repeat": 2,
+      "sha256": "d078d217c23bd13c3a4e89bd68dc653a150de69cd611cc8c24c42f40c69a5661",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 0,
+          "distinct": 432,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 729,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 0,
+          "distinct": 432,
+          "placed": 432
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 294,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 0,
+          "distinct": 432,
+          "placed": 432
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 802,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 432,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c3_r2",
+      "page": "Declaration of Independence",
+      "tier": 4,
+      "repeat": 3,
+      "sha256": "e9f17339580cd2f9b18228ddf41061265228fd81e1ad08bb5238179b356afb9c",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 1,
+          "distinct": 432,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 729,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 383,
+          "distinct": 432,
+          "placed": 432
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 300,
+          "possible": 802,
+          "proposed": 802,
+          "exact": 1,
+          "distinct": 432,
+          "placed": 432
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 802,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 432,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c4_r0",
+      "page": "Declaration of Independence",
+      "tier": 5,
+      "repeat": 1,
+      "sha256": "3a0d7c98fac20cc9261d9ed4639dc086f0abacb884721942beccb3471b0aa607",
+      "results": {
+        "random": {
+          "joins": 3,
+          "possible": 4088,
+          "proposed": 3901,
+          "exact": 1,
+          "distinct": 2109,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 3181,
+          "possible": 4088,
+          "proposed": 4014,
+          "exact": 1298,
+          "distinct": 2109,
+          "placed": 2220
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 912,
+          "possible": 4088,
+          "proposed": 3923,
+          "exact": 0,
+          "distinct": 2109,
+          "placed": 2220
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 4088,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 2109,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c4_r1",
+      "page": "Declaration of Independence",
+      "tier": 5,
+      "repeat": 2,
+      "sha256": "3b3bb445f243cd3be5a4195a6ea1d929db75e02585071c0b5ffcccd6caa9e0e4",
+      "results": {
+        "random": {
+          "joins": 2,
+          "possible": 4088,
+          "proposed": 3883,
+          "exact": 1,
+          "distinct": 2109,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 3260,
+          "possible": 4088,
+          "proposed": 3946,
+          "exact": 0,
+          "distinct": 2109,
+          "placed": 2220
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 870,
+          "possible": 4088,
+          "proposed": 3915,
+          "exact": 1,
+          "distinct": 2109,
+          "placed": 2220
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 4088,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 2109,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c4_r2",
+      "page": "Declaration of Independence",
+      "tier": 5,
+      "repeat": 3,
+      "sha256": "067f4e41b0d98745ca50f61e8dad030836dbd0156450f613f4106216b1ff8866",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 4088,
+          "proposed": 3888,
+          "exact": 1,
+          "distinct": 2109,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 3258,
+          "possible": 4088,
+          "proposed": 3944,
+          "exact": 0,
+          "distinct": 2109,
+          "placed": 2220
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 893,
+          "possible": 4088,
+          "proposed": 3911,
+          "exact": 0,
+          "distinct": 2109,
+          "placed": 2220
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 4088,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 2109,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c5_r0",
+      "page": "Declaration of Independence",
+      "tier": 6,
+      "repeat": 1,
+      "sha256": "3511df2b9b238c931429b0a54454212b81d95e906fcd6f4a19b6b150bafe683b",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 13205,
+          "proposed": 12247,
+          "exact": 1,
+          "distinct": 6750,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 7665,
+          "possible": 13205,
+          "proposed": 12409,
+          "exact": 0,
+          "distinct": 6750,
+          "placed": 7290
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 1648,
+          "possible": 13205,
+          "proposed": 12337,
+          "exact": 1,
+          "distinct": 6750,
+          "placed": 7290
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 13205,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 6750,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c5_r1",
+      "page": "Declaration of Independence",
+      "tier": 6,
+      "repeat": 2,
+      "sha256": "167d2a652ede816fa220bd686692bb5c65893835cd949d6b65f72e29cdf70e81",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 13205,
+          "proposed": 12236,
+          "exact": 1,
+          "distinct": 6750,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 7607,
+          "possible": 13205,
+          "proposed": 12477,
+          "exact": 0,
+          "distinct": 6750,
+          "placed": 7290
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 1681,
+          "possible": 13205,
+          "proposed": 12382,
+          "exact": 0,
+          "distinct": 6750,
+          "placed": 7290
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 13205,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 6750,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c5_r2",
+      "page": "Declaration of Independence",
+      "tier": 6,
+      "repeat": 3,
+      "sha256": "1fc790edef0afc9967177e4a948a5a2ea7a96e18e6bd422d8d6a592db63ad946",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 13205,
+          "proposed": 12240,
+          "exact": 2,
+          "distinct": 6750,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 7613,
+          "possible": 13205,
+          "proposed": 12428,
+          "exact": 0,
+          "distinct": 6750,
+          "placed": 7290
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 1658,
+          "possible": 13205,
+          "proposed": 12361,
+          "exact": 1,
+          "distinct": 6750,
+          "placed": 7290
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 13205,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 6750,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c6_r0",
+      "page": "Declaration of Independence",
+      "tier": 7,
+      "repeat": 1,
+      "sha256": "a772ec229d0d199e5a235e5d14617bb7039f4061f64ec8fcf2010a1c9360b0d7",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 22821,
+          "proposed": 20936,
+          "exact": 0,
+          "distinct": 11546,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 8891,
+          "possible": 22821,
+          "proposed": 21200,
+          "exact": 0,
+          "distinct": 11546,
+          "placed": 12600
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 1775,
+          "possible": 22821,
+          "proposed": 21067,
+          "exact": 0,
+          "distinct": 11546,
+          "placed": 12600
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 22821,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 11546,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c6_r1",
+      "page": "Declaration of Independence",
+      "tier": 7,
+      "repeat": 2,
+      "sha256": "b782bfe92dcd4efa0868c829ba3202142d13b18b588abf9de879c91da227b26a",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 22821,
+          "proposed": 20961,
+          "exact": 1,
+          "distinct": 11546,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 8910,
+          "possible": 22821,
+          "proposed": 21152,
+          "exact": 0,
+          "distinct": 11546,
+          "placed": 12600
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 1713,
+          "possible": 22821,
+          "proposed": 21097,
+          "exact": 7,
+          "distinct": 11546,
+          "placed": 12600
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 22821,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 11546,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c6_r2",
+      "page": "Declaration of Independence",
+      "tier": 7,
+      "repeat": 3,
+      "sha256": "f09d8adada1e196016e55266fde2e5ebb5d29eb9456ec47dbb55b2c535622614",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 22821,
+          "proposed": 20929,
+          "exact": 2,
+          "distinct": 11546,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 8956,
+          "possible": 22821,
+          "proposed": 21190,
+          "exact": 0,
+          "distinct": 11546,
+          "placed": 12600
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 1771,
+          "possible": 22821,
+          "proposed": 21075,
+          "exact": 0,
+          "distinct": 11546,
+          "placed": 12600
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 22821,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 11546,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c7_r0",
+      "page": "Declaration of Independence",
+      "tier": 8,
+      "repeat": 1,
+      "sha256": "cc7d5c763ed887166323e571f56dea857e0e91feb98dc529e79ceccda4daebba",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 45382,
+          "proposed": 41092,
+          "exact": 0,
+          "distinct": 22982,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 11381,
+          "possible": 45382,
+          "proposed": 41623,
+          "exact": 0,
+          "distinct": 22982,
+          "placed": 25500
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 2096,
+          "possible": 45382,
+          "proposed": 41404,
+          "exact": 1,
+          "distinct": 22982,
+          "placed": 25500
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 45382,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 22982,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c7_r1",
+      "page": "Declaration of Independence",
+      "tier": 8,
+      "repeat": 2,
+      "sha256": "538fab72f2701433510db122547938971ce9a9b8ef2fda2ed6c4ca57733080e2",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 45382,
+          "proposed": 41113,
+          "exact": 0,
+          "distinct": 22982,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 11342,
+          "possible": 45382,
+          "proposed": 41595,
+          "exact": 0,
+          "distinct": 22982,
+          "placed": 25500
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 2042,
+          "possible": 45382,
+          "proposed": 41403,
+          "exact": 0,
+          "distinct": 22982,
+          "placed": 25500
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 45382,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 22982,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p0_c7_r2",
+      "page": "Declaration of Independence",
+      "tier": 8,
+      "repeat": 3,
+      "sha256": "d249d76c7a128c237476f7adc46e57f0b2398e375ee25ea70379fe16fa49c0b9",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 45382,
+          "proposed": 41073,
+          "exact": 2,
+          "distinct": 22982,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 11414,
+          "possible": 45382,
+          "proposed": 41555,
+          "exact": 3,
+          "distinct": 22982,
+          "placed": 25500
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 2053,
+          "possible": 45382,
+          "proposed": 41359,
+          "exact": 2,
+          "distinct": 22982,
+          "placed": 25500
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 45382,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 22982,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c0_r0",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 1,
+      "repeat": 1,
+      "sha256": "861f994f58efdf1dfcfba97e6903335ed7ad94c55898ed49806196e74b7eb6db",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 15,
+          "proposed": 14,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 15,
+          "possible": 15,
+          "proposed": 15,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 6,
+          "possible": 15,
+          "proposed": 14,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 15,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c0_r1",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 1,
+      "repeat": 2,
+      "sha256": "eb979a534af198b110035e511a9bab9884a36dba1c505ab67cce45f51676ac9c",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 15,
+          "proposed": 13,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 15,
+          "possible": 15,
+          "proposed": 15,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 7,
+          "possible": 15,
+          "proposed": 13,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 15,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c0_r2",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 1,
+      "repeat": 3,
+      "sha256": "e4843220a2da9b5e13b71240c11dc1d6f6b2256dd5f0baa1cdfb27f3edf63f9f",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 15,
+          "proposed": 14,
+          "exact": 1,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 15,
+          "possible": 15,
+          "proposed": 15,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 6,
+          "possible": 15,
+          "proposed": 13,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 15,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c1_r0",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 2,
+      "repeat": 1,
+      "sha256": "b2bdde90ce9b99fe2528551771b56e81e77a0c5ea098b4c127ef59cd9d640bb7",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 32,
+          "proposed": 28,
+          "exact": 1,
+          "distinct": 33,
+          "placed": 37
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 32,
+          "possible": 32,
+          "proposed": 32,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 37
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 17,
+          "possible": 32,
+          "proposed": 30,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 37
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 32,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c1_r1",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 2,
+      "repeat": 2,
+      "sha256": "c365a24fe74839e513e66be57864ee6ded17ae319c87984ad9cdfa5de4dd4b3e",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 32,
+          "proposed": 28,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 37
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 32,
+          "possible": 32,
+          "proposed": 32,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 37
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 16,
+          "possible": 32,
+          "proposed": 30,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 37
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 32,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c1_r2",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 2,
+      "repeat": 3,
+      "sha256": "2584766936fc514c48bd6c991a652e27ab8934adb0bb712d536c75736966f661",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 32,
+          "proposed": 29,
+          "exact": 1,
+          "distinct": 33,
+          "placed": 37
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 32,
+          "possible": 32,
+          "proposed": 32,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 37
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 15,
+          "possible": 32,
+          "proposed": 29,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 37
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 32,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 33,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c2_r0",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 3,
+      "repeat": 1,
+      "sha256": "b658a08cd458720ba27ffccf0e4cfa744104935becb94a774dc1c4545bc57b8b",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 200,
+          "proposed": 116,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 149,
+          "possible": 200,
+          "proposed": 175,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 222
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 56,
+          "possible": 200,
+          "proposed": 150,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 222
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 200,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c2_r1",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 3,
+      "repeat": 2,
+      "sha256": "5d2505b0d629c09a46e1e3e810fb25714193dbb3108b7d78a3538f025a3911b9",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 200,
+          "proposed": 120,
+          "exact": 1,
+          "distinct": 119,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 149,
+          "possible": 200,
+          "proposed": 172,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 222
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 50,
+          "possible": 200,
+          "proposed": 144,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 222
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 200,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c2_r2",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 3,
+      "repeat": 3,
+      "sha256": "884d6b03e203e67176e347247d421ddbbe2a9394451235ef6d35efc7842be281",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 200,
+          "proposed": 113,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 149,
+          "possible": 200,
+          "proposed": 170,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 222
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 51,
+          "possible": 200,
+          "proposed": 145,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 222
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 200,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 119,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c3_r0",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 4,
+      "repeat": 1,
+      "sha256": "acde08a447cf20e7457753df92488355afb2ecc2a4048c9f72d8e3b2f1648c3d",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 283,
+          "proposed": 133,
+          "exact": 1,
+          "distinct": 173,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 176,
+          "possible": 283,
+          "proposed": 250,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 432
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 56,
+          "possible": 283,
+          "proposed": 184,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 432
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 283,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c3_r1",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 4,
+      "repeat": 2,
+      "sha256": "b72968ec7f62c6f06c8ad21240b3b684abd1dd856796f84e87cee285459ccba9",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 283,
+          "proposed": 129,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 182,
+          "possible": 283,
+          "proposed": 253,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 432
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 58,
+          "possible": 283,
+          "proposed": 189,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 432
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 283,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c3_r2",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 4,
+      "repeat": 3,
+      "sha256": "0b3be64d9b4c1e3e69552adaff4432c8995f4f13b6717db4108729586af3349b",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 283,
+          "proposed": 134,
+          "exact": 2,
+          "distinct": 173,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 179,
+          "possible": 283,
+          "proposed": 272,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 432
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 66,
+          "possible": 283,
+          "proposed": 201,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 432
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 283,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 173,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c4_r0",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 5,
+      "repeat": 1,
+      "sha256": "69a55ecca2698f3c96d6d1f8502e90ec51803ad070820a7c753403c6e2e038ee",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 1054,
+          "proposed": 381,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 336,
+          "possible": 1054,
+          "proposed": 1043,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 149,
+          "possible": 1054,
+          "proposed": 695,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 1054,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c4_r1",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 5,
+      "repeat": 2,
+      "sha256": "eae61c4ea892933116b5be46802a1b605fa8859b67c371796df2d866a8bece92",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 1054,
+          "proposed": 386,
+          "exact": 1,
+          "distinct": 655,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 335,
+          "possible": 1054,
+          "proposed": 1062,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 155,
+          "possible": 1054,
+          "proposed": 712,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 1054,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c4_r2",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 5,
+      "repeat": 3,
+      "sha256": "fbebbadc4fc567d5974e6eee8873c08a5832485abc1099f79dfb0f2664c14f3a",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 1054,
+          "proposed": 372,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 337,
+          "possible": 1054,
+          "proposed": 1072,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 152,
+          "possible": 1054,
+          "proposed": 692,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 2220
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 1054,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 655,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c5_r0",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 6,
+      "repeat": 1,
+      "sha256": "c1ed86a2e33e4d9df6ddb35db155c3b7e87a5354068faecf952d0da4ed015758",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 2974,
+          "proposed": 875,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 510,
+          "possible": 2974,
+          "proposed": 2986,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 256,
+          "possible": 2974,
+          "proposed": 1880,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 2974,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c5_r1",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 6,
+      "repeat": 2,
+      "sha256": "e7a8a18981ccdac7a783b613676abdc02c98cd869a5974b86c10b73b9311f762",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 2974,
+          "proposed": 892,
+          "exact": 1,
+          "distinct": 1802,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 509,
+          "possible": 2974,
+          "proposed": 2963,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 257,
+          "possible": 2974,
+          "proposed": 1905,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 2974,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c5_r2",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 6,
+      "repeat": 3,
+      "sha256": "16e946c1829451a68f73f885ec77baffcb41438f04cff9e68f6ee9e29388e0fa",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 2974,
+          "proposed": 868,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 520,
+          "possible": 2974,
+          "proposed": 2987,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 246,
+          "possible": 2974,
+          "proposed": 1938,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 7290
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 2974,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 1802,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c6_r0",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 7,
+      "repeat": 1,
+      "sha256": "00c5b9e0f343515f4bbdbce9d11369af052436795ba76c6267e6906d5e790c1c",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 3259,
+          "proposed": 668,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 389,
+          "possible": 3259,
+          "proposed": 3398,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 215,
+          "possible": 3259,
+          "proposed": 1966,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 3259,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c6_r1",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 7,
+      "repeat": 2,
+      "sha256": "ed64bf0cd5efb7114d57ecea04937c27c3d5785d5bf012bd67e994c83d810bb3",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 3259,
+          "proposed": 700,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 393,
+          "possible": 3259,
+          "proposed": 3383,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 201,
+          "possible": 3259,
+          "proposed": 1953,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 3259,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c6_r2",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 7,
+      "repeat": 3,
+      "sha256": "5295cc8823872e5b0c6cbea6fda4aee770de405c103d9a0a6c3095ddb7b5e39e",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 3259,
+          "proposed": 709,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 394,
+          "possible": 3259,
+          "proposed": 3404,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 219,
+          "possible": 3259,
+          "proposed": 2004,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 12600
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 3259,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 2114,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c7_r0",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 8,
+      "repeat": 1,
+      "sha256": "12b00eaff833f18eafaeb91ea36670ba28ac3d598163708cc9b6cdd84d1ea08c",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 5144,
+          "proposed": 884,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 362,
+          "possible": 5144,
+          "proposed": 5467,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 25500
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 188,
+          "possible": 5144,
+          "proposed": 3054,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 25500
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 5144,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c7_r1",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 8,
+      "repeat": 2,
+      "sha256": "8e55c3783abc3ac6c759b433505bf1750092d2a19bdbb70c8f06879cbb312bb1",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 5144,
+          "proposed": 896,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 359,
+          "possible": 5144,
+          "proposed": 5499,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 25500
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 189,
+          "possible": 5144,
+          "proposed": 3154,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 25500
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 5144,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p1_c7_r2",
+      "page": "1099-NEC \u00b7 fictional",
+      "tier": 8,
+      "repeat": 3,
+      "sha256": "cd5d63677c98cd04e7d4e789886532393d5ae0573ee23d01f5912f3f5d2e03a2",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 5144,
+          "proposed": 900,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 360,
+          "possible": 5144,
+          "proposed": 5482,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 25500
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 178,
+          "possible": 5144,
+          "proposed": 3132,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 25500
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 5144,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 3409,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c0_r0",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 1,
+      "repeat": 1,
+      "sha256": "dbabf7557d881fb775bc51bfa597f6c5bb21390d07f1c27ae40de289a11af1fb",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 1,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 17,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 18,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 11,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 17,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c0_r1",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 1,
+      "repeat": 2,
+      "sha256": "37c39df3c8e21ffd38ab43295e2e7d922c5632e71c6697d9456852bbe05c70ab",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 2,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 17,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 18,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 10,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 17,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c0_r2",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 1,
+      "repeat": 3,
+      "sha256": "bf000333bb1563b6dee2f4e50de9fcc0f169a55d37e48b22708c1e019fa1c463",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 17,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 18,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 9,
+          "possible": 17,
+          "proposed": 17,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 18
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 17,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 18,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c1_r0",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 2,
+      "repeat": 1,
+      "sha256": "c1c960267996f753f099d31168437880c9a2b7ac9b0cca07b445fcff38b528f5",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 1,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 35,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 1,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 16,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 6,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 36,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c1_r1",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 2,
+      "repeat": 2,
+      "sha256": "4128207d0781cc8da42d72e876e0cd7992d79bd9461062bef8b67e55779f350f",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 35,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 21,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 36,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c1_r2",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 2,
+      "repeat": 3,
+      "sha256": "3a02700b9cdbb286254d4c4bc2fc7203d511b801ae4a9d4a4fa0ab5db031fec5",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 35,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 1,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 19,
+          "possible": 36,
+          "proposed": 36,
+          "exact": 2,
+          "distinct": 37,
+          "placed": 37
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 36,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 37,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c2_r0",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 3,
+      "repeat": 1,
+      "sha256": "6b4bcee77c51565c6ef14fa2d8f53f5f258d583789854c332458eede266463e8",
+      "results": {
+        "random": {
+          "joins": 2,
+          "possible": 392,
+          "proposed": 387,
+          "exact": 0,
+          "distinct": 218,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 343,
+          "possible": 392,
+          "proposed": 388,
+          "exact": 0,
+          "distinct": 218,
+          "placed": 222
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 109,
+          "possible": 392,
+          "proposed": 387,
+          "exact": 0,
+          "distinct": 218,
+          "placed": 222
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 392,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 218,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c2_r1",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 3,
+      "repeat": 2,
+      "sha256": "8ae805cf9681b6bdb448f124594f8946d2f3812d06d3fe14126b45227eef2afa",
+      "results": {
+        "random": {
+          "joins": 2,
+          "possible": 392,
+          "proposed": 388,
+          "exact": 1,
+          "distinct": 218,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 333,
+          "possible": 392,
+          "proposed": 388,
+          "exact": 0,
+          "distinct": 218,
+          "placed": 222
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 110,
+          "possible": 392,
+          "proposed": 388,
+          "exact": 2,
+          "distinct": 218,
+          "placed": 222
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 392,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 218,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c2_r2",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 3,
+      "repeat": 3,
+      "sha256": "a8765adf24b00f9edae443266da5705aed87863882f956087d7ee79a3ee28126",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 392,
+          "proposed": 389,
+          "exact": 0,
+          "distinct": 218,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 331,
+          "possible": 392,
+          "proposed": 390,
+          "exact": 0,
+          "distinct": 218,
+          "placed": 222
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 129,
+          "possible": 392,
+          "proposed": 387,
+          "exact": 0,
+          "distinct": 218,
+          "placed": 222
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 392,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 218,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c3_r0",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 4,
+      "repeat": 1,
+      "sha256": "ed78377d924b882b6037881e80adb9f4338636cacfb1896c9f7863bfc8d5d818",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 704,
+          "proposed": 637,
+          "exact": 1,
+          "distinct": 384,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 588,
+          "possible": 704,
+          "proposed": 682,
+          "exact": 0,
+          "distinct": 384,
+          "placed": 432
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 185,
+          "possible": 704,
+          "proposed": 644,
+          "exact": 1,
+          "distinct": 384,
+          "placed": 432
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 704,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 384,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c3_r1",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 4,
+      "repeat": 2,
+      "sha256": "fada7b02a9464dd0d7642ccbf6e194a120a240a0d098c7671e7fc9754f0a60af",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 704,
+          "proposed": 636,
+          "exact": 0,
+          "distinct": 384,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 588,
+          "possible": 704,
+          "proposed": 682,
+          "exact": 0,
+          "distinct": 384,
+          "placed": 432
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 173,
+          "possible": 704,
+          "proposed": 642,
+          "exact": 0,
+          "distinct": 384,
+          "placed": 432
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 704,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 384,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c3_r2",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 4,
+      "repeat": 3,
+      "sha256": "2749605d1ff7fc0bc147609c1910dddc72ca79c63e797dfe1ba8f2531afb2da9",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 704,
+          "proposed": 634,
+          "exact": 0,
+          "distinct": 384,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 564,
+          "possible": 704,
+          "proposed": 697,
+          "exact": 306,
+          "distinct": 384,
+          "placed": 432
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 183,
+          "possible": 704,
+          "proposed": 652,
+          "exact": 0,
+          "distinct": 384,
+          "placed": 432
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 704,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 384,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c4_r0",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 5,
+      "repeat": 1,
+      "sha256": "71ed481c458c0de46f257bf0e8dae923f93315c512302fa54303c1e830a22d5c",
+      "results": {
+        "random": {
+          "joins": 2,
+          "possible": 3698,
+          "proposed": 3207,
+          "exact": 0,
+          "distinct": 1916,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 1740,
+          "possible": 3698,
+          "proposed": 3346,
+          "exact": 2,
+          "distinct": 1916,
+          "placed": 2220
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 378,
+          "possible": 3698,
+          "proposed": 3245,
+          "exact": 0,
+          "distinct": 1916,
+          "placed": 2220
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 3698,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 1916,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c4_r1",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 5,
+      "repeat": 2,
+      "sha256": "3c2b435fcda7431d13d326de7cbd67cf40274add6b271108f4fade4084f8986a",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 3698,
+          "proposed": 3209,
+          "exact": 1,
+          "distinct": 1916,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 1738,
+          "possible": 3698,
+          "proposed": 3343,
+          "exact": 2,
+          "distinct": 1916,
+          "placed": 2220
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 404,
+          "possible": 3698,
+          "proposed": 3240,
+          "exact": 0,
+          "distinct": 1916,
+          "placed": 2220
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 3698,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 1916,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c4_r2",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 5,
+      "repeat": 3,
+      "sha256": "449672e3e83dd6925f26b03af22d5d6794ab1402217f009b3baecbafb65b4403",
+      "results": {
+        "random": {
+          "joins": 3,
+          "possible": 3698,
+          "proposed": 3201,
+          "exact": 0,
+          "distinct": 1916,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 1742,
+          "possible": 3698,
+          "proposed": 3339,
+          "exact": 2,
+          "distinct": 1916,
+          "placed": 2220
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 376,
+          "possible": 3698,
+          "proposed": 3238,
+          "exact": 0,
+          "distinct": 1916,
+          "placed": 2220
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 3698,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 1916,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c5_r0",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 6,
+      "repeat": 1,
+      "sha256": "f8502f8317fef8597c3f573f2839d7473d1e2b3bda47bbe9eb7ef63413bd9829",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 12208,
+          "proposed": 10516,
+          "exact": 0,
+          "distinct": 6252,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 3472,
+          "possible": 12208,
+          "proposed": 10821,
+          "exact": 0,
+          "distinct": 6252,
+          "placed": 7290
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 730,
+          "possible": 12208,
+          "proposed": 10638,
+          "exact": 2,
+          "distinct": 6252,
+          "placed": 7290
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 12208,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 6252,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c5_r1",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 6,
+      "repeat": 2,
+      "sha256": "0e7734f057f0a6e05567b3d33797e8b55397f31c79abab7e1c6ccc823171e964",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 12208,
+          "proposed": 10496,
+          "exact": 1,
+          "distinct": 6252,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 3478,
+          "possible": 12208,
+          "proposed": 10870,
+          "exact": 0,
+          "distinct": 6252,
+          "placed": 7290
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 763,
+          "possible": 12208,
+          "proposed": 10669,
+          "exact": 0,
+          "distinct": 6252,
+          "placed": 7290
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 12208,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 6252,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c5_r2",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 6,
+      "repeat": 3,
+      "sha256": "d741db204f2351890a9508645b057b77d5146d03b71d627ebc3267239eeff533",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 12208,
+          "proposed": 10502,
+          "exact": 2,
+          "distinct": 6252,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 3463,
+          "possible": 12208,
+          "proposed": 10870,
+          "exact": 5,
+          "distinct": 6252,
+          "placed": 7290
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 753,
+          "possible": 12208,
+          "proposed": 10646,
+          "exact": 0,
+          "distinct": 6252,
+          "placed": 7290
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 12208,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 6252,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c6_r0",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 7,
+      "repeat": 1,
+      "sha256": "9f32f8fed0ecf965f2f8bda56a1ee2af1eb385ad97922d91e0fc21fb26f2d105",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 20641,
+          "proposed": 17204,
+          "exact": 0,
+          "distinct": 10480,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 3128,
+          "possible": 20641,
+          "proposed": 18097,
+          "exact": 0,
+          "distinct": 10480,
+          "placed": 12600
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 620,
+          "possible": 20641,
+          "proposed": 17484,
+          "exact": 0,
+          "distinct": 10480,
+          "placed": 12600
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 20641,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 10480,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c6_r1",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 7,
+      "repeat": 2,
+      "sha256": "e16e5b333bbed7b5c1e1f121bef7e587768aa59d67940221324a0b7b91372010",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 20641,
+          "proposed": 17268,
+          "exact": 1,
+          "distinct": 10480,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 3130,
+          "possible": 20641,
+          "proposed": 18035,
+          "exact": 5,
+          "distinct": 10480,
+          "placed": 12600
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 645,
+          "possible": 20641,
+          "proposed": 17541,
+          "exact": 0,
+          "distinct": 10480,
+          "placed": 12600
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 20641,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 10480,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c6_r2",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 7,
+      "repeat": 3,
+      "sha256": "00436c90ce420c414e2355474ffbd6ee074f992e486e254019e38f823fb7040b",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 20641,
+          "proposed": 17233,
+          "exact": 1,
+          "distinct": 10480,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 3131,
+          "possible": 20641,
+          "proposed": 18030,
+          "exact": 0,
+          "distinct": 10480,
+          "placed": 12600
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 597,
+          "possible": 20641,
+          "proposed": 17510,
+          "exact": 1,
+          "distinct": 10480,
+          "placed": 12600
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 20641,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 10480,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c7_r0",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 8,
+      "repeat": 1,
+      "sha256": "b29b22ec454ac06d1d9511ee54b908e715d6b6c0cee9f9dc2d11eafb134c769e",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 41948,
+          "proposed": 35044,
+          "exact": 0,
+          "distinct": 21224,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 2941,
+          "possible": 41948,
+          "proposed": 36736,
+          "exact": 1,
+          "distinct": 21224,
+          "placed": 25500
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 612,
+          "possible": 41948,
+          "proposed": 35443,
+          "exact": 0,
+          "distinct": 21224,
+          "placed": 25500
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 41948,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 21224,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c7_r1",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 8,
+      "repeat": 2,
+      "sha256": "9741e24fd8192e3d805be5098558d1be1776d828f4c72ce2b09977996e93f69a",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 41948,
+          "proposed": 35070,
+          "exact": 0,
+          "distinct": 21224,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 2941,
+          "possible": 41948,
+          "proposed": 36657,
+          "exact": 1,
+          "distinct": 21224,
+          "placed": 25500
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 622,
+          "possible": 41948,
+          "proposed": 35524,
+          "exact": 0,
+          "distinct": 21224,
+          "placed": 25500
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 41948,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 21224,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p2_c7_r2",
+      "page": "SSA \u00b7 Wanda Worker",
+      "tier": 8,
+      "repeat": 3,
+      "sha256": "59331bdf48b599cde9dee0279f828a3b5cfc6ae582c498218134bb85d5772b4c",
+      "results": {
+        "random": {
+          "joins": 2,
+          "possible": 41948,
+          "proposed": 35068,
+          "exact": 1,
+          "distinct": 21224,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 2943,
+          "possible": 41948,
+          "proposed": 36755,
+          "exact": 1,
+          "distinct": 21224,
+          "placed": 25500
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 602,
+          "possible": 41948,
+          "proposed": 35494,
+          "exact": 0,
+          "distinct": 21224,
+          "placed": 25500
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 41948,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 21224,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c0_r0",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 1,
+      "repeat": 1,
+      "sha256": "93cd58b99886f6ca17bef0b50b456af970ba05c20b1731f55b362ecf0bc0454b",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 15,
+          "proposed": 13,
+          "exact": 1,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 15,
+          "possible": 15,
+          "proposed": 15,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 7,
+          "possible": 15,
+          "proposed": 13,
+          "exact": 1,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 15,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c0_r1",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 1,
+      "repeat": 2,
+      "sha256": "212e80add856067590ff069e612adbeab97481f3dc4aa328ff920cec9f41c279",
+      "results": {
+        "random": {
+          "joins": 2,
+          "possible": 15,
+          "proposed": 14,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 15,
+          "possible": 15,
+          "proposed": 15,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 6,
+          "possible": 15,
+          "proposed": 14,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 15,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c0_r2",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 1,
+      "repeat": 3,
+      "sha256": "521cf57447a238ace43fd869b3c6aec2cbc7857ae0a0c7127c7fa04e621311fb",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 15,
+          "proposed": 14,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 15,
+          "possible": 15,
+          "proposed": 15,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 7,
+          "possible": 15,
+          "proposed": 14,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 18
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 15,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 16,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c1_r0",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 2,
+      "repeat": 1,
+      "sha256": "59eb151a0690f8638a5bd3cb69ecc5d4dc3bfcc64eb1c707dba2f3b8aacd7bef",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 29,
+          "proposed": 23,
+          "exact": 1,
+          "distinct": 30,
+          "placed": 37
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 29,
+          "possible": 29,
+          "proposed": 29,
+          "exact": 30,
+          "distinct": 30,
+          "placed": 37
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 17,
+          "possible": 29,
+          "proposed": 26,
+          "exact": 2,
+          "distinct": 30,
+          "placed": 37
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 29,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c1_r1",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 2,
+      "repeat": 2,
+      "sha256": "aaf67b77dc4e97facef1573b2d160c4358cbe82be6492697decc0ac17bd1f1f4",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 29,
+          "proposed": 23,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 37
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 29,
+          "possible": 29,
+          "proposed": 29,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 37
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 13,
+          "possible": 29,
+          "proposed": 26,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 37
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 29,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c1_r2",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 2,
+      "repeat": 3,
+      "sha256": "37800e627bd86f394fd89722a782375ff911637b035858790ce024b539e7d755",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 29,
+          "proposed": 24,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 37
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 29,
+          "possible": 29,
+          "proposed": 29,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 37
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 19,
+          "possible": 29,
+          "proposed": 27,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 37
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 29,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 30,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c2_r0",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 3,
+      "repeat": 1,
+      "sha256": "fa749c71be01c5b51afd106ac109f4209d80ed188c3f73c1d913cb2c5bef89fe",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 324,
+          "proposed": 257,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 324,
+          "possible": 324,
+          "proposed": 324,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 141,
+          "possible": 324,
+          "proposed": 274,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 324,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c2_r1",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 3,
+      "repeat": 2,
+      "sha256": "9a436cca935f0be0df1fd2ddc8db401a6bed6291f6554f940c2207fbeea87aa6",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 324,
+          "proposed": 268,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 324,
+          "possible": 324,
+          "proposed": 324,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 167,
+          "possible": 324,
+          "proposed": 283,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 324,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c2_r2",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 3,
+      "repeat": 3,
+      "sha256": "8f56ea7aa690c749b6c7e11883cf5cfcac74ff0a5452419869fe988388f59ed3",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 324,
+          "proposed": 266,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 324,
+          "possible": 324,
+          "proposed": 324,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 146,
+          "possible": 324,
+          "proposed": 277,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 222
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 324,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 180,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c3_r0",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 4,
+      "repeat": 1,
+      "sha256": "dbe97e756741ff2a063660860d3682c555d602a26e6907acdc589fbee86bea91",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 652,
+          "proposed": 523,
+          "exact": 2,
+          "distinct": 352,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 652,
+          "possible": 652,
+          "proposed": 652,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 432
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 271,
+          "possible": 652,
+          "proposed": 584,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 432
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 652,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c3_r1",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 4,
+      "repeat": 2,
+      "sha256": "78568a425bf4a454cb4b6ac2228ac3629ade805b858456cd628940d0be45992d",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 652,
+          "proposed": 534,
+          "exact": 1,
+          "distinct": 352,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 652,
+          "possible": 652,
+          "proposed": 652,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 432
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 251,
+          "possible": 652,
+          "proposed": 581,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 432
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 652,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c3_r2",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 4,
+      "repeat": 3,
+      "sha256": "155611f1ec9f91ae3968774b55a29e9a05fb0c127f0d5f6709716bb2fa8c328e",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 652,
+          "proposed": 527,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 432
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 652,
+          "possible": 652,
+          "proposed": 652,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 432
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 258,
+          "possible": 652,
+          "proposed": 582,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 432
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 652,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 352,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c4_r0",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 5,
+      "repeat": 1,
+      "sha256": "74609d11f6ae38671c7fea848d38d1c2eaac7251c0d288e18a8ed4559759bfb0",
+      "results": {
+        "random": {
+          "joins": 2,
+          "possible": 3529,
+          "proposed": 2897,
+          "exact": 0,
+          "distinct": 1820,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 2601,
+          "possible": 3529,
+          "proposed": 3206,
+          "exact": 0,
+          "distinct": 1820,
+          "placed": 2220
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 811,
+          "possible": 3529,
+          "proposed": 3091,
+          "exact": 11,
+          "distinct": 1820,
+          "placed": 2220
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 3529,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 1820,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c4_r1",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 5,
+      "repeat": 2,
+      "sha256": "59249fd1a963e97f3e846ca839419ee4c4166e6aed3d1eee34643318779da6b8",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 3529,
+          "proposed": 2901,
+          "exact": 1,
+          "distinct": 1820,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 2629,
+          "possible": 3529,
+          "proposed": 3147,
+          "exact": 0,
+          "distinct": 1820,
+          "placed": 2220
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 835,
+          "possible": 3529,
+          "proposed": 3096,
+          "exact": 0,
+          "distinct": 1820,
+          "placed": 2220
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 3529,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 1820,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c4_r2",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 5,
+      "repeat": 3,
+      "sha256": "d3a90010a8672b955cdd6b00765a6209a5239b385606a3b362408724e8f12ca1",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 3529,
+          "proposed": 2884,
+          "exact": 1,
+          "distinct": 1820,
+          "placed": 2220
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 2623,
+          "possible": 3529,
+          "proposed": 3154,
+          "exact": 0,
+          "distinct": 1820,
+          "placed": 2220
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 846,
+          "possible": 3529,
+          "proposed": 3069,
+          "exact": 0,
+          "distinct": 1820,
+          "placed": 2220
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 3529,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 1820,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c5_r0",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 6,
+      "repeat": 1,
+      "sha256": "a21e5801576db48f94178a753d99577956c42b9acb40aa98b844b7db5e352958",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 11580,
+          "proposed": 9402,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 6642,
+          "possible": 11580,
+          "proposed": 10274,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 7290
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 1943,
+          "possible": 11580,
+          "proposed": 9963,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 7290
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 11580,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c5_r1",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 6,
+      "repeat": 2,
+      "sha256": "ca25f9cb4f74925adb5fdbc13574f109c5535d8096e0e62d9db5eae960e1611d",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 11580,
+          "proposed": 9405,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 6588,
+          "possible": 11580,
+          "proposed": 10215,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 7290
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 1920,
+          "possible": 11580,
+          "proposed": 9927,
+          "exact": 1,
+          "distinct": 5913,
+          "placed": 7290
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 11580,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c5_r2",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 6,
+      "repeat": 3,
+      "sha256": "006b7275aab90dddc1fa23387eef85497b4480a533037dba109506b29dcb69c1",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 11580,
+          "proposed": 9390,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 7290
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 6592,
+          "possible": 11580,
+          "proposed": 10252,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 7290
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 1909,
+          "possible": 11580,
+          "proposed": 9908,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 7290
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 11580,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 5913,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c6_r0",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 7,
+      "repeat": 1,
+      "sha256": "79a0d8e8703be61042cb537ecaca67aaf4399dc462f76fd33f755ce2844b5a53",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 20311,
+          "proposed": 16610,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 9078,
+          "possible": 20311,
+          "proposed": 17638,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 12600
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 2148,
+          "possible": 20311,
+          "proposed": 17136,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 12600
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 20311,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c6_r1",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 7,
+      "repeat": 2,
+      "sha256": "fc45bf77054161127f5e252ea2460969ddd3314d721f8f0cfc94209969b52d0b",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 20311,
+          "proposed": 16634,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 9097,
+          "possible": 20311,
+          "proposed": 17667,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 12600
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 2111,
+          "possible": 20311,
+          "proposed": 17157,
+          "exact": 1,
+          "distinct": 10287,
+          "placed": 12600
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 20311,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c6_r2",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 7,
+      "repeat": 3,
+      "sha256": "55fc0bbb77119e8b70b2cff6d600e4192f00991d80952bab4fbf280ca68154d1",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 20311,
+          "proposed": 16582,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 12600
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 9071,
+          "possible": 20311,
+          "proposed": 17617,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 12600
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 2082,
+          "possible": 20311,
+          "proposed": 17128,
+          "exact": 2,
+          "distinct": 10287,
+          "placed": 12600
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 20311,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 10287,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c7_r0",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 8,
+      "repeat": 1,
+      "sha256": "d8e0c347bec8466236c33f269b7cf950169e75f514eb70fb5914a5eebe30173e",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 40733,
+          "proposed": 33063,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 12282,
+          "possible": 40733,
+          "proposed": 34890,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 25500
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 2618,
+          "possible": 40733,
+          "proposed": 33703,
+          "exact": 1,
+          "distinct": 20615,
+          "placed": 25500
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 40733,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c7_r1",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 8,
+      "repeat": 2,
+      "sha256": "fde6db60b1887e8f7d3046763a8c637c30c8b1eee99a66a459428c6f78875039",
+      "results": {
+        "random": {
+          "joins": 0,
+          "possible": 40733,
+          "proposed": 33025,
+          "exact": 1,
+          "distinct": 20615,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 12346,
+          "possible": 40733,
+          "proposed": 34975,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 25500
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 2611,
+          "possible": 40733,
+          "proposed": 33814,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 25500
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 40733,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 0
+        }
+      }
+    },
+    {
+      "key": "p3_c7_r2",
+      "page": "Nix v. Hedden \u00b7 tomatoes",
+      "tier": 8,
+      "repeat": 3,
+      "sha256": "7b402369e6ae850a363c1285f0f7a063933e3869d40eafa9f3d5dfea39e86c8c",
+      "results": {
+        "random": {
+          "joins": 1,
+          "possible": 40733,
+          "proposed": 33077,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 25500
+        },
+        "gpt-6.3-astra": {
+          "status": "valid",
+          "joins": 12349,
+          "possible": 40733,
+          "proposed": 34921,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 25500
+        },
+        "gpt-6.1-terra": {
+          "status": "valid",
+          "joins": 2530,
+          "possible": 40733,
+          "proposed": 33788,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 25500
+        },
+        "gpt-6-luna": {
+          "status": "process_error",
+          "joins": 0,
+          "possible": 40733,
+          "proposed": 0,
+          "exact": 0,
+          "distinct": 20615,
+          "placed": 0
+        }
+      }
+    }
+  ]
+}

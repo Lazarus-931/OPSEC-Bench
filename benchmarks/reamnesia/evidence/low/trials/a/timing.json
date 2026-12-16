@@ -1,0 +1,3606 @@
+{
+  "p0_c0_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.41343,
+      "peak_bytes": 200966144
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.52304,
+      "peak_bytes": 260046848,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.40615,
+      "peak_bytes": 191168512
+    }
+  },
+  "p0_c0_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.57455,
+      "peak_bytes": 226410496
+    },
+    "gpt-6-luna": {
+      "status": "valid",
+      "cpu_s": 0.71814,
+      "peak_bytes": 281886720
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.57976,
+      "peak_bytes": 222412800
+    }
+  },
+  "p0_c0_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.55544,
+      "peak_bytes": 228065280
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.55955,
+      "peak_bytes": 330596352,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.50567,
+      "peak_bytes": 237617152
+    }
+  },
+  "p0_c1_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.57516,
+      "peak_bytes": 203194368
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.67482,
+      "peak_bytes": 280674304,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.50069,
+      "peak_bytes": 165920768
+    }
+  },
+  "p0_c1_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.45985,
+      "peak_bytes": 229900288
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.5554,
+      "peak_bytes": 336429056,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.46823,
+      "peak_bytes": 236257280
+    }
+  },
+  "p0_c1_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.44391,
+      "peak_bytes": 229294080
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.55848,
+      "peak_bytes": 336134144,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.46698,
+      "peak_bytes": 236126208
+    }
+  },
+  "p0_c2_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.56417,
+      "peak_bytes": 231276544
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.76952,
+      "peak_bytes": 309510144,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.55638,
+      "peak_bytes": 219316224
+    }
+  },
+  "p0_c2_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.53851,
+      "peak_bytes": 233046016
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.85584,
+      "peak_bytes": 340017152,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.5343,
+      "peak_bytes": 219480064
+    }
+  },
+  "p0_c2_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.53484,
+      "peak_bytes": 232407040
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.79735,
+      "peak_bytes": 340705280,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.51683,
+      "peak_bytes": 220774400
+    }
+  },
+  "p0_c3_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.61893,
+      "peak_bytes": 242270208
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 1.16482,
+      "peak_bytes": 357318656,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.57543,
+      "peak_bytes": 229720064
+    }
+  },
+  "p0_c3_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.66308,
+      "peak_bytes": 241549312
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 1.05856,
+      "peak_bytes": 333021184,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.63288,
+      "peak_bytes": 208830464
+    }
+  },
+  "p0_c3_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.57071,
+      "peak_bytes": 242253824
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 1.0086,
+      "peak_bytes": 357154816,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.53023,
+      "peak_bytes": 229998592
+    }
+  },
+  "p0_c4_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 1.50226,
+      "peak_bytes": 248446976
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 7.24382,
+      "peak_bytes": 354254848,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.82678,
+      "peak_bytes": 230178816
+    }
+  },
+  "p0_c4_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 1.5931,
+      "peak_bytes": 237551616
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 5.81305,
+      "peak_bytes": 348487680,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.9172,
+      "peak_bytes": 231505920
+    }
+  },
+  "p0_c4_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 1.63581,
+      "peak_bytes": 227622912
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 5.20123,
+      "peak_bytes": 344588288,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.8361,
+      "peak_bytes": 215089152
+    }
+  },
+  "p0_c5_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 4.30187,
+      "peak_bytes": 218677248
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 2.43684,
+      "peak_bytes": 193462272
+    }
+  },
+  "p0_c5_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 4.25062,
+      "peak_bytes": 234127360
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 2.14543,
+      "peak_bytes": 263946240
+    }
+  },
+  "p0_c5_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 4.46663,
+      "peak_bytes": 263634944
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 2.11335,
+      "peak_bytes": 255934464
+    }
+  },
+  "p0_c6_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 8.97213,
+      "peak_bytes": 249905152
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 4.69564,
+      "peak_bytes": 248545280
+    }
+  },
+  "p0_c6_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 9.06907,
+      "peak_bytes": 271351808
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 5.40241,
+      "peak_bytes": 248037376
+    }
+  },
+  "p0_c6_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 7.80135,
+      "peak_bytes": 248201216
+    }
+  },
+  "p0_c7_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    }
+  },
+  "p0_c7_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    }
+  },
+  "p0_c7_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    }
+  },
+  "p1_c0_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.39451,
+      "peak_bytes": 227737600
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.46986,
+      "peak_bytes": 330874880,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.39873,
+      "peak_bytes": 232767488
+    }
+  },
+  "p1_c0_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.48074,
+      "peak_bytes": 227360768
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.5568,
+      "peak_bytes": 331202560,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.47989,
+      "peak_bytes": 232734720
+    }
+  },
+  "p1_c0_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.47821,
+      "peak_bytes": 227278848
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.54647,
+      "peak_bytes": 330629120,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.48092,
+      "peak_bytes": 233472000
+    }
+  },
+  "p1_c1_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.50124,
+      "peak_bytes": 229228544
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.62729,
+      "peak_bytes": 336510976,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.5056,
+      "peak_bytes": 236257280
+    }
+  },
+  "p1_c1_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.51065,
+      "peak_bytes": 229343232
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.65482,
+      "peak_bytes": 336248832,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.52748,
+      "peak_bytes": 236175360
+    }
+  },
+  "p1_c1_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.48025,
+      "peak_bytes": 229523456
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.58262,
+      "peak_bytes": 336658432,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.47806,
+      "peak_bytes": 236027904
+    }
+  },
+  "p1_c2_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.55018,
+      "peak_bytes": 232636416
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.70911,
+      "peak_bytes": 340230144,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.50375,
+      "peak_bytes": 218775552
+    }
+  },
+  "p1_c2_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.5532,
+      "peak_bytes": 232833024
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.70087,
+      "peak_bytes": 340328448,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.50636,
+      "peak_bytes": 218693632
+    }
+  },
+  "p1_c2_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.56225,
+      "peak_bytes": 232587264
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.72519,
+      "peak_bytes": 340344832,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.52996,
+      "peak_bytes": 216432640
+    }
+  },
+  "p1_c3_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.65963,
+      "peak_bytes": 238141440
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.93261,
+      "peak_bytes": 315539456,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.54564,
+      "peak_bytes": 213434368
+    }
+  },
+  "p1_c3_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.64059,
+      "peak_bytes": 242089984
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.94036,
+      "peak_bytes": 357040128,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.54417,
+      "peak_bytes": 228409344
+    }
+  },
+  "p1_c3_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.62321,
+      "peak_bytes": 242106368
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.89716,
+      "peak_bytes": 357744640,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.52681,
+      "peak_bytes": 230080512
+    }
+  },
+  "p1_c4_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 1.4436,
+      "peak_bytes": 242941952
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 4.6402,
+      "peak_bytes": 353140736,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.60521,
+      "peak_bytes": 228409344
+    }
+  },
+  "p1_c4_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 1.4468,
+      "peak_bytes": 228507648
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 4.53925,
+      "peak_bytes": 345194496,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.6093,
+      "peak_bytes": 227688448
+    }
+  },
+  "p1_c4_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 1.42746,
+      "peak_bytes": 228818944
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 4.55941,
+      "peak_bytes": 331776000,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.61899,
+      "peak_bytes": 224985088
+    }
+  },
+  "p1_c5_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 5.50509,
+      "peak_bytes": 234946560
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 1.00865,
+      "peak_bytes": 252526592
+    }
+  },
+  "p1_c5_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 5.55613,
+      "peak_bytes": 261570560
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.93849,
+      "peak_bytes": 252510208
+    }
+  },
+  "p1_c5_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 5.51739,
+      "peak_bytes": 257867776
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 1.04215,
+      "peak_bytes": 252461056
+    }
+  },
+  "p1_c6_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 1.44857,
+      "peak_bytes": 232112128
+    }
+  },
+  "p1_c6_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 1.43319,
+      "peak_bytes": 235520000
+    }
+  },
+  "p1_c6_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 1.32446,
+      "peak_bytes": 246235136
+    }
+  },
+  "p1_c7_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 2.30096,
+      "peak_bytes": 246235136
+    }
+  },
+  "p1_c7_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 2.64804,
+      "peak_bytes": 258162688
+    }
+  },
+  "p1_c7_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 2.405,
+      "peak_bytes": 250986496
+    }
+  },
+  "p2_c0_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.52387,
+      "peak_bytes": 195477504
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.61227,
+      "peak_bytes": 297058304,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.52702,
+      "peak_bytes": 200572928
+    }
+  },
+  "p2_c0_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.50737,
+      "peak_bytes": 226869248
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.59501,
+      "peak_bytes": 310378496,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.51007,
+      "peak_bytes": 216252416
+    }
+  },
+  "p2_c0_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.49532,
+      "peak_bytes": 227672064
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.55161,
+      "peak_bytes": 331300864,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.48496,
+      "peak_bytes": 235683840
+    }
+  },
+  "p2_c1_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.47712,
+      "peak_bytes": 229441536
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.59787,
+      "peak_bytes": 336248832,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.48838,
+      "peak_bytes": 244203520
+    }
+  },
+  "p2_c1_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.51319,
+      "peak_bytes": 229179392
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.61221,
+      "peak_bytes": 336035840,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.50479,
+      "peak_bytes": 243597312
+    }
+  },
+  "p2_c1_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.49275,
+      "peak_bytes": 229244928
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.62241,
+      "peak_bytes": 336134144,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.529,
+      "peak_bytes": 242941952
+    }
+  },
+  "p2_c2_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.60679,
+      "peak_bytes": 198377472
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.85297,
+      "peak_bytes": 309510144,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.56178,
+      "peak_bytes": 184778752
+    }
+  },
+  "p2_c2_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.55912,
+      "peak_bytes": 232751104
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.79933,
+      "peak_bytes": 339968000,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.53022,
+      "peak_bytes": 219201536
+    }
+  },
+  "p2_c2_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.59787,
+      "peak_bytes": 232259584
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.7998,
+      "peak_bytes": 339542016,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.57768,
+      "peak_bytes": 218103808
+    }
+  },
+  "p2_c3_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.63296,
+      "peak_bytes": 242434048
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 1.09365,
+      "peak_bytes": 357400576,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.55403,
+      "peak_bytes": 228491264
+    }
+  },
+  "p2_c3_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.66107,
+      "peak_bytes": 230834176
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 1.26045,
+      "peak_bytes": 345014272,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.5876,
+      "peak_bytes": 218382336
+    }
+  },
+  "p2_c3_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.65802,
+      "peak_bytes": 233095168
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 1.09037,
+      "peak_bytes": 348913664,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.60651,
+      "peak_bytes": 219693056
+    }
+  },
+  "p2_c4_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 1.56831,
+      "peak_bytes": 236830720
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 7.90795,
+      "peak_bytes": 351354880,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.82107,
+      "peak_bytes": 228573184
+    }
+  },
+  "p2_c4_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 1.58446,
+      "peak_bytes": 248643584
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 9.95828,
+      "peak_bytes": 359219200,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.81649,
+      "peak_bytes": 228884480
+    }
+  },
+  "p2_c4_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 1.56663,
+      "peak_bytes": 250183680
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 8.57866,
+      "peak_bytes": 356073472,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.83391,
+      "peak_bytes": 229523456
+    }
+  },
+  "p2_c5_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 6.61721,
+      "peak_bytes": 185090048
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 3.30777,
+      "peak_bytes": 177094656
+    }
+  },
+  "p2_c5_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 6.59524,
+      "peak_bytes": 224444416
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 3.31901,
+      "peak_bytes": 229441536
+    }
+  },
+  "p2_c5_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 6.68992,
+      "peak_bytes": 227803136
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 3.15662,
+      "peak_bytes": 243384320
+    }
+  },
+  "p2_c6_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 6.10929,
+      "peak_bytes": 223789056
+    }
+  },
+  "p2_c6_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 5.70124,
+      "peak_bytes": 241057792
+    }
+  },
+  "p2_c6_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 5.93999,
+      "peak_bytes": 251838464
+    }
+  },
+  "p2_c7_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    }
+  },
+  "p2_c7_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    }
+  },
+  "p2_c7_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    }
+  },
+  "p3_c0_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.49372,
+      "peak_bytes": 227688448
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.5894,
+      "peak_bytes": 330956800,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.49786,
+      "peak_bytes": 232816640
+    }
+  },
+  "p3_c0_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.49212,
+      "peak_bytes": 227835904
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.58558,
+      "peak_bytes": 330711040,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.5038,
+      "peak_bytes": 234323968
+    }
+  },
+  "p3_c0_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.48479,
+      "peak_bytes": 227803136
+    },
+    "gpt-6-luna": {
+      "status": "valid",
+      "cpu_s": 0.57159,
+      "peak_bytes": 330973184
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.50887,
+      "peak_bytes": 232964096
+    }
+  },
+  "p3_c1_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.47715,
+      "peak_bytes": 229785600
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.59525,
+      "peak_bytes": 336510976,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.49962,
+      "peak_bytes": 236126208
+    }
+  },
+  "p3_c1_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.50592,
+      "peak_bytes": 229572608
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.64255,
+      "peak_bytes": 336199680,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.5266,
+      "peak_bytes": 236191744
+    }
+  },
+  "p3_c1_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.49739,
+      "peak_bytes": 229965824
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.62142,
+      "peak_bytes": 336543744,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.513,
+      "peak_bytes": 236716032
+    }
+  },
+  "p3_c2_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.58363,
+      "peak_bytes": 208289792
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.76388,
+      "peak_bytes": 294191104,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.55316,
+      "peak_bytes": 185450496
+    }
+  },
+  "p3_c2_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.54228,
+      "peak_bytes": 232685568
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.73476,
+      "peak_bytes": 340574208,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.51263,
+      "peak_bytes": 220364800
+    }
+  },
+  "p3_c2_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.56622,
+      "peak_bytes": 232423424
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 0.81238,
+      "peak_bytes": 335839232,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.5516,
+      "peak_bytes": 214892544
+    }
+  },
+  "p3_c3_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.64471,
+      "peak_bytes": 203964416
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 1.0471,
+      "peak_bytes": 284950528,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.58507,
+      "peak_bytes": 182042624
+    }
+  },
+  "p3_c3_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.60182,
+      "peak_bytes": 233177088
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 1.116,
+      "peak_bytes": 341360640,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.5771,
+      "peak_bytes": 217153536
+    }
+  },
+  "p3_c3_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 0.64109,
+      "peak_bytes": 242515968
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 1.14753,
+      "peak_bytes": 357253120,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.59633,
+      "peak_bytes": 228245504
+    }
+  },
+  "p3_c4_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 1.56603,
+      "peak_bytes": 204668928
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 7.43706,
+      "peak_bytes": 305184768,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.86431,
+      "peak_bytes": 183533568
+    }
+  },
+  "p3_c4_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 1.55363,
+      "peak_bytes": 239222784
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 7.29929,
+      "peak_bytes": 351387648,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.8438,
+      "peak_bytes": 231653376
+    }
+  },
+  "p3_c4_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 1.48744,
+      "peak_bytes": 228818944
+    },
+    "gpt-6-luna": {
+      "status": "invalid",
+      "cpu_s": 6.52548,
+      "peak_bytes": 347013120,
+      "detail": "Repeated piece"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.78502,
+      "peak_bytes": 229621760
+    }
+  },
+  "p3_c5_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 5.24824,
+      "peak_bytes": 244973568
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 2.23364,
+      "peak_bytes": 244580352
+    }
+  },
+  "p3_c5_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 5.43659,
+      "peak_bytes": 255115264
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 2.5857,
+      "peak_bytes": 244760576
+    }
+  },
+  "p3_c5_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "valid",
+      "cpu_s": 5.95349,
+      "peak_bytes": 235372544
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 2.88801,
+      "peak_bytes": 243810304
+    }
+  },
+  "p3_c6_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "timeout"
+    },
+    "gpt-6-luna": {
+      "status": "timeout"
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 7.37723,
+      "peak_bytes": 237338624
+    }
+  },
+  "p3_c6_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "timeout"
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 7.43411,
+      "peak_bytes": 245547008
+    }
+  },
+  "p3_c6_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 6.8351,
+      "peak_bytes": 234061824
+    }
+  },
+  "p3_c7_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    }
+  },
+  "p3_c7_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    }
+  },
+  "p3_c7_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gemini-4-neon": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "gpt-5.6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    },
+    "gpt-6.1-terra": {
+      "status": "process_error",
+      "code": -24,
+      "detail": ""
+    }
+  }
+}

@@ -1,0 +1,5 @@
+Each tile is represented in both allowed orientations.  For each edge direction,
+the two-pixel grayscale boundary strip is indexed with a KD tree; nearest strips
+provide a short list of likely continuations.  The board is then filled in a
+deterministic row-major scan, selecting the lowest-distance unused continuation
+from the left and/or upper neighbor while preserving tile identity and rotation.

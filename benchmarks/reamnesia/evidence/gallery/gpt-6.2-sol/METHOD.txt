@@ -1,0 +1,9 @@
+I compare facing RGB edges in both tile orientations using the border pixels
+and a short extrapolation from the second pixel line. For larger boards a
+projected edge profile finds candidate neighbors, which I rerank using the
+full RGB data. I favor reciprocal matches with a clear lead over their
+alternatives and give extra weight to consistent four-tile loops.
+
+I merge components in confidence order when the relative placement fits the
+board and introduces no overlap. I then place complete components in free
+board space, allowing a half turn where it helps them fit.

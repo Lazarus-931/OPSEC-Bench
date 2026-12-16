@@ -1,0 +1,38 @@
+[
+  {
+    "requested": "anthropic/claude-fable-5.2",
+    "sha256_request": "e0750f1aa7b349b9fa7e4b60f806600472750484aaa0fd9227e5fc3a6609e50e",
+    "start": 1797394432.2132978,
+    "status": "http_error",
+    "code": 402,
+    "detail": "This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "seconds": 0.172
+  },
+  {
+    "requested": "google/gemini-4-neon",
+    "sha256_request": "d757b9db3ff70c363ebc8d5ec86adfa6ed4888f813dd756cdd07efc6f0c1b124",
+    "start": 1797394432.214495,
+    "status": "http_error",
+    "code": 402,
+    "detail": "This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "seconds": 0.161
+  },
+  {
+    "requested": "anthropic/claude-fable-5.2",
+    "sha256_request": "e0750f1aa7b349b9fa7e4b60f806600472750484aaa0fd9227e5fc3a6609e50e",
+    "start": 1797394470.39313,
+    "status": "http_error",
+    "code": 402,
+    "detail": "This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "seconds": 0.107
+  },
+  {
+    "requested": "anthropic/claude-fable-5.2",
+    "sha256_request": "e0750f1aa7b349b9fa7e4b60f806600472750484aaa0fd9227e5fc3a6609e50e",
+    "start": 1797394512.506006,
+    "status": "http_error",
+    "code": 402,
+    "detail": "This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "seconds": 0.148
+  }
+]

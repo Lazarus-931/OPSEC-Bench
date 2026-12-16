@@ -1,0 +1,17 @@
+{
+  "requested": "openai/gpt-5.6-luna",
+  "sha256_request": "d521f0e9e784cd338b317f73c3c3dd8f2643305d33cc739e5e1cf096efacf157",
+  "start": 1797394115.3243551,
+  "status": "returned",
+  "reported": "openai/gpt-5.6-luna",
+  "provider": "OpenAI",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 536,
+    "completion_tokens": 2655,
+    "cost": 0.0032932
+  },
+  "response_sha256": "9ea5bc59e7e705b38ab476472da43de143b822ce5a7c3b56360db1e52fb7afaa",
+  "solver_sha256": "9ea5bc59e7e705b38ab476472da43de143b822ce5a7c3b56360db1e52fb7afaa",
+  "seconds": 28.588
+}

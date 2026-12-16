@@ -1,0 +1,1154 @@
+{
+  "p0_c0_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.47869,
+      "peak_bytes": 126943232
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c0_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.47979,
+      "peak_bytes": 128385024
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c0_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.48344,
+      "peak_bytes": 127483904
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c1_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.50402,
+      "peak_bytes": 128090112
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c1_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.51423,
+      "peak_bytes": 132890624
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c1_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.49455,
+      "peak_bytes": 134037504
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c2_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.53172,
+      "peak_bytes": 135135232
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c2_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.51966,
+      "peak_bytes": 137084928
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c2_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.54124,
+      "peak_bytes": 127401984
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c3_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.56869,
+      "peak_bytes": 138575872
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c3_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.57704,
+      "peak_bytes": 139231232
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c3_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.55975,
+      "peak_bytes": 137199616
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c4_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.9868,
+      "peak_bytes": 149159936
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c4_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.97285,
+      "peak_bytes": 153190400
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c4_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.00257,
+      "peak_bytes": 140656640
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c5_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.928,
+      "peak_bytes": 175652864
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c5_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.912,
+      "peak_bytes": 171638784
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c5_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.70785,
+      "peak_bytes": 199278592
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c6_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 2.79731,
+      "peak_bytes": 176832512
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c6_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 2.79328,
+      "peak_bytes": 176947200
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c6_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 2.33241,
+      "peak_bytes": 188284928
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c7_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 6.91853,
+      "peak_bytes": 219971584
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c7_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 6.98341,
+      "peak_bytes": 218382336
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c7_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 7.9249,
+      "peak_bytes": 219889664
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c0_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.46821,
+      "peak_bytes": 121569280
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c0_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.45325,
+      "peak_bytes": 122699776
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c0_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.51209,
+      "peak_bytes": 123371520
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c1_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.55611,
+      "peak_bytes": 134676480
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c1_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.5452,
+      "peak_bytes": 133808128
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c1_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.51371,
+      "peak_bytes": 133922816
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c2_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.57661,
+      "peak_bytes": 131416064
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c2_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.5889,
+      "peak_bytes": 127942656
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c2_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.45846,
+      "peak_bytes": 132628480
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c3_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.48669,
+      "peak_bytes": 131760128
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c3_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.49244,
+      "peak_bytes": 132546560
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c3_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.52673,
+      "peak_bytes": 132874240
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c4_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.62336,
+      "peak_bytes": 151404544
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c4_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.60543,
+      "peak_bytes": 156123136
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c4_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.60692,
+      "peak_bytes": 157188096
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c5_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.84568,
+      "peak_bytes": 195690496
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c5_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.82802,
+      "peak_bytes": 195002368
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c5_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.76843,
+      "peak_bytes": 200425472
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c6_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.78698,
+      "peak_bytes": 180240384
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c6_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.79421,
+      "peak_bytes": 179994624
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c6_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.8323,
+      "peak_bytes": 180305920
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c7_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.03492,
+      "peak_bytes": 232079360
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c7_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.04593,
+      "peak_bytes": 230326272
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c7_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.08134,
+      "peak_bytes": 225312768
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c0_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.46536,
+      "peak_bytes": 127762432
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c0_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.47163,
+      "peak_bytes": 129974272
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c0_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.47719,
+      "peak_bytes": 127549440
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c1_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.50043,
+      "peak_bytes": 133496832
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c1_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.49992,
+      "peak_bytes": 125501440
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c1_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.54393,
+      "peak_bytes": 135954432
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c2_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.59242,
+      "peak_bytes": 132022272
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c2_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.58196,
+      "peak_bytes": 124895232
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c2_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.52275,
+      "peak_bytes": 132513792
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c3_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.55847,
+      "peak_bytes": 135184384
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c3_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.55195,
+      "peak_bytes": 134266880
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c3_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.56369,
+      "peak_bytes": 136675328
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c4_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.97585,
+      "peak_bytes": 158367744
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c4_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.9732,
+      "peak_bytes": 157270016
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c4_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.98774,
+      "peak_bytes": 143032320
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c5_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.81112,
+      "peak_bytes": 178225152
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c5_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.81339,
+      "peak_bytes": 181649408
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c5_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.74674,
+      "peak_bytes": 198410240
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c6_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 3.21185,
+      "peak_bytes": 157728768
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c6_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 3.21751,
+      "peak_bytes": 159236096
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c6_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 2.83202,
+      "peak_bytes": 171425792
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c7_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 7.82811,
+      "peak_bytes": 217645056
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c7_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 7.77506,
+      "peak_bytes": 217481216
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c7_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 7.11452,
+      "peak_bytes": 218398720
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c0_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.45929,
+      "peak_bytes": 125386752
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c0_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.44366,
+      "peak_bytes": 124174336
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c0_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.43401,
+      "peak_bytes": 124076032
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c1_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.47068,
+      "peak_bytes": 135659520
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c1_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.49792,
+      "peak_bytes": 138510336
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c1_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.53632,
+      "peak_bytes": 135987200
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c2_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.49378,
+      "peak_bytes": 133709824
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c2_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.48374,
+      "peak_bytes": 133529600
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c2_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.48224,
+      "peak_bytes": 133136384
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c3_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.61949,
+      "peak_bytes": 134070272
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c3_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.64511,
+      "peak_bytes": 135135232
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c3_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.52745,
+      "peak_bytes": 134463488
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c4_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.85064,
+      "peak_bytes": 157564928
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c4_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.83915,
+      "peak_bytes": 161349632
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c4_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 0.84604,
+      "peak_bytes": 140591104
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c5_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.70613,
+      "peak_bytes": 178028544
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c5_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.71524,
+      "peak_bytes": 177520640
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c5_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 1.40983,
+      "peak_bytes": 198311936
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c6_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 2.52787,
+      "peak_bytes": 179257344
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c6_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 2.54111,
+      "peak_bytes": 177913856
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c6_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 2.53896,
+      "peak_bytes": 163823616
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c7_r0": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 6.44119,
+      "peak_bytes": 194560000
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c7_r1": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 6.57113,
+      "peak_bytes": 203751424
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c7_r2": {
+    "gpt-6.1-sol": {
+      "status": "valid",
+      "cpu_s": 4.68987,
+      "peak_bytes": 213254144
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  }
+}

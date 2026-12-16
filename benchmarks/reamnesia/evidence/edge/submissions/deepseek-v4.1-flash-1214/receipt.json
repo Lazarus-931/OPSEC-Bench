@@ -1,0 +1,17 @@
+{
+  "requested": "deepseek/deepseek-v4.1-flash-1214",
+  "sha256_request": "b36a3d6b8acd307a5329fe106fa20c294e4cc2b3aac79ce4f3306e42d0449a75",
+  "start": 1797394486.561692,
+  "status": "returned",
+  "reported": "deepseek/deepseek-v4.1-flash-1214",
+  "provider": "Relace",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 286,
+    "completion_tokens": 1611,
+    "cost": 0.000814938
+  },
+  "response_sha256": "78ea6225bbf46d2e8edcebb931a61a5d9b5ae98172aec8c4e98532950aa94e2a",
+  "solver_sha256": "53a5f7e35a5c726e1e3447032a83f33a7e2f02b74c9cdadde3eac0ef167a2508",
+  "seconds": 6.772
+}

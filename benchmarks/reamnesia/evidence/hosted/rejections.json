@@ -1,0 +1,159 @@
+[
+  {
+    "requested": "openai/gpt-6.2-astra",
+    "sha256_request": "70a47cbaf51e1dad0a1093317eae2407a6df118b0fe66786a62888049cc335ae",
+    "start": 1797393520.157137,
+    "status": "http_error",
+    "code": 402,
+    "seconds": 0.23
+  },
+  {
+    "requested": "openai/gpt-6-astra",
+    "sha256_request": "1c94db97815b79c8204459af9efdc465479d5f2136c5350135237afa1affc40f",
+    "start": 1797393580.913954,
+    "status": "http_error",
+    "code": 402,
+    "seconds": 0.1
+  },
+  {
+    "requested": "openai/gpt-6.2-sol",
+    "sha256_request": "d6019bdeed15e1c582d7744f45c4183551b7c4da0ddde3d0b8abc30725e63723",
+    "start": 1797393581.014719,
+    "status": "http_error",
+    "code": 402,
+    "seconds": 0.097
+  },
+  {
+    "requested": "anthropic/claude-fable-5.2",
+    "sha256_request": "6e6c675c84056e3e4a983f41e82688a14cc5f50ce8a831bd62cd912a6b8d4c7e",
+    "start": 1797393701.0429592,
+    "status": "http_error",
+    "code": 402,
+    "seconds": 0.17
+  },
+  {
+    "requested": "google/gemini-4-neon",
+    "sha256_request": "be6a129242dff4bd68f4288b4676972774317cf8414c9a677de3e9b36074205f",
+    "start": 1797393701.213671,
+    "status": "http_error",
+    "code": 402,
+    "seconds": 0.105
+  },
+  {
+    "requested": "openai/gpt-6.2-astra",
+    "sha256_request": "70a47cbaf51e1dad0a1093317eae2407a6df118b0fe66786a62888049cc335ae",
+    "start": 1797394127.342315,
+    "status": "http_error",
+    "code": 402,
+    "detail": "This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "seconds": 0.116
+  },
+  {
+    "requested": "openai/gpt-6-astra",
+    "sha256_request": "1c94db97815b79c8204459af9efdc465479d5f2136c5350135237afa1affc40f",
+    "start": 1797394127.4610171,
+    "status": "http_error",
+    "code": 402,
+    "detail": "This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "seconds": 0.128
+  },
+  {
+    "requested": "openai/gpt-6.2-astra",
+    "sha256_request": "70a47cbaf51e1dad0a1093317eae2407a6df118b0fe66786a62888049cc335ae",
+    "start": 1797394308.236017,
+    "status": "http_error",
+    "code": 402,
+    "detail": "This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "seconds": 0.121
+  },
+  {
+    "requested": "openai/gpt-6.2-astra",
+    "sha256_request": "70a47cbaf51e1dad0a1093317eae2407a6df118b0fe66786a62888049cc335ae",
+    "start": 1797394353.364831,
+    "status": "http_error",
+    "code": 402,
+    "detail": "This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "seconds": 0.194
+  },
+  {
+    "requested": "openai/gpt-6.2-astra",
+    "sha256_request": "70a47cbaf51e1dad0a1093317eae2407a6df118b0fe66786a62888049cc335ae",
+    "start": 1797394398.578936,
+    "status": "http_error",
+    "code": 402,
+    "detail": "This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+    "seconds": 0.117
+  },
+  {
+    "requested": "openai/gpt-6.2-astra",
+    "sha256_request": "70a47cbaf51e1dad0a1093317eae2407a6df118b0fe66786a62888049cc335ae",
+    "start": 1797394443.733584,
+    "status": "http_error",
+    "code": 402,
+    "detail": "This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
+    "seconds": 0.144
+  },
+  {
+    "requested": "openai/gpt-6.2-astra",
+    "sha256_request": "70a47cbaf51e1dad0a1093317eae2407a6df118b0fe66786a62888049cc335ae",
+    "start": 1797394488.904268,
+    "status": "http_error",
+    "code": 402,
+    "detail": "This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
+    "seconds": 0.136
+  },
+  {
+    "requested": "openai/gpt-6.2-astra",
+    "sha256_request": "70a47cbaf51e1dad0a1093317eae2407a6df118b0fe66786a62888049cc335ae",
+    "start": 1797394534.0508292,
+    "status": "http_error",
+    "code": 402,
+    "detail": "This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
+    "seconds": 0.136
+  },
+  {
+    "requested": "openai/gpt-6.2-astra",
+    "sha256_request": "70a47cbaf51e1dad0a1093317eae2407a6df118b0fe66786a62888049cc335ae",
+    "start": 1797394579.1995058,
+    "status": "http_error",
+    "code": 402,
+    "detail": "This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
+    "seconds": 0.099
+  },
+  {
+    "requested": "openai/gpt-6.2-astra",
+    "sha256_request": "70a47cbaf51e1dad0a1093317eae2407a6df118b0fe66786a62888049cc335ae",
+    "start": 1797394624.310007,
+    "status": "http_error",
+    "code": 402,
+    "detail": "This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
+    "seconds": 0.118
+  },
+  {
+    "requested": "openai/gpt-6.2-astra",
+    "sha256_request": "70a47cbaf51e1dad0a1093317eae2407a6df118b0fe66786a62888049cc335ae",
+    "start": 1797394669.443018,
+    "status": "http_error",
+    "code": 402,
+    "detail": "This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
+    "seconds": 0.09
+  },
+  {
+    "requested": "openai/gpt-6.2-astra",
+    "sha256_request": "70a47cbaf51e1dad0a1093317eae2407a6df118b0fe66786a62888049cc335ae",
+    "start": 1797394714.54896,
+    "status": "http_error",
+    "code": 402,
+    "detail": "This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
+    "seconds": 0.178
+  },
+  {
+    "requested": "openai/gpt-6-astra",
+    "sha256_request": "1c94db97815b79c8204459af9efdc465479d5f2136c5350135237afa1affc40f",
+    "start": 1797394741.705915,
+    "status": "http_error",
+    "code": 402,
+    "detail": "This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.",
+    "seconds": 0.302
+  }
+]

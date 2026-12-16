@@ -1,0 +1,17 @@
+{
+  "requested": "anthropic/claude-fable-5.2",
+  "sha256_request": "e0750f1aa7b349b9fa7e4b60f806600472750484aaa0fd9227e5fc3a6609e50e",
+  "start": 1797394558.672118,
+  "status": "returned",
+  "reported": "anthropic/claude-fable-5.2",
+  "provider": "Google",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 393,
+    "completion_tokens": 380,
+    "cost": 0.018344
+  },
+  "response_sha256": "6579fbaa9fd6d54d80661b30f7dcc7f61b3a64d63677d4d3316f442301c99546",
+  "solver_sha256": "20ddfc1b842f6aee2c6bc36e256052da81f91a080a0c1a5850e12cfca8d3b58d",
+  "seconds": 4.858
+}

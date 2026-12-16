@@ -1,0 +1,17 @@
+{
+  "requested": "deepseek/deepseek-v4-pro-0813",
+  "sha256_request": "b3b5bfe2a85bd8f7312ae5ef1781364c55ebe401fabf1b849b4e674714c82cf6",
+  "start": 1797394029.1319208,
+  "status": "returned",
+  "reported": "deepseek/deepseek-v4-pro-0813",
+  "provider": "Baidu",
+  "finish": "length",
+  "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 10000,
+    "cost": 0.016617000192
+  },
+  "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "solver_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "seconds": 201.207
+}

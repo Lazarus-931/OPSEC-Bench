@@ -1,0 +1,1634 @@
+{
+  "p0_c0_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.58657,
+      "peak_bytes": 180174848
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.49529,
+      "peak_bytes": 192610304
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c0_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.56757,
+      "peak_bytes": 180109312
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.45108,
+      "peak_bytes": 192495616
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c0_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.51009,
+      "peak_bytes": 179421184
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.43051,
+      "peak_bytes": 192643072
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c1_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.6708,
+      "peak_bytes": 195215360
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.49978,
+      "peak_bytes": 201523200
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c1_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.66666,
+      "peak_bytes": 195002368
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.54793,
+      "peak_bytes": 197165056
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c1_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.67891,
+      "peak_bytes": 189349888
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.52845,
+      "peak_bytes": 197607424
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c2_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.00877,
+      "peak_bytes": 199131136
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.50569,
+      "peak_bytes": 200097792
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c2_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.00669,
+      "peak_bytes": 198574080
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.55313,
+      "peak_bytes": 201097216
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c2_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.99708,
+      "peak_bytes": 200523776
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.49758,
+      "peak_bytes": 202424320
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c3_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.25047,
+      "peak_bytes": 215760896
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.50056,
+      "peak_bytes": 211648512
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c3_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.29851,
+      "peak_bytes": 216432640
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.58926,
+      "peak_bytes": 210976768
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c3_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.25681,
+      "peak_bytes": 215990272
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.53804,
+      "peak_bytes": 210878464
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c4_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.05687,
+      "peak_bytes": 233324544
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.60287,
+      "peak_bytes": 205766656
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c4_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.06876,
+      "peak_bytes": 215220224
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.67101,
+      "peak_bytes": 194543616
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c4_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.04148,
+      "peak_bytes": 239550464
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.66406,
+      "peak_bytes": 206848000
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c5_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 4.38478,
+      "peak_bytes": 303185920
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 1.0651,
+      "peak_bytes": 199000064
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c5_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 4.45257,
+      "peak_bytes": 316375040
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 1.02939,
+      "peak_bytes": 222904320
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c5_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 4.19639,
+      "peak_bytes": 364167168
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 1.05583,
+      "peak_bytes": 227049472
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c6_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 3.83396,
+      "peak_bytes": 298762240
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 1.68425,
+      "peak_bytes": 196722688
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c6_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 3.85852,
+      "peak_bytes": 308805632
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 1.67526,
+      "peak_bytes": 196247552
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c6_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 3.61997,
+      "peak_bytes": 340836352
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 1.57955,
+      "peak_bytes": 224919552
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c7_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 7.17048,
+      "peak_bytes": 365182976
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 3.49451,
+      "peak_bytes": 203194368
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c7_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 7.17574,
+      "peak_bytes": 374358016
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 3.63401,
+      "peak_bytes": 204816384
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c7_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 6.60467,
+      "peak_bytes": 403767296
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 3.51266,
+      "peak_bytes": 204013568
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c0_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.57236,
+      "peak_bytes": 146554880
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.51263,
+      "peak_bytes": 185810944
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c0_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.59453,
+      "peak_bytes": 148193280
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.51161,
+      "peak_bytes": 188727296
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c0_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.579,
+      "peak_bytes": 148520960
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.51616,
+      "peak_bytes": 189743104
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c1_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.70632,
+      "peak_bytes": 160169984
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.59379,
+      "peak_bytes": 193576960
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c1_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.72094,
+      "peak_bytes": 160612352
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.54886,
+      "peak_bytes": 199458816
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c1_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.59835,
+      "peak_bytes": 167198720
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.49325,
+      "peak_bytes": 199016448
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c2_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.55544,
+      "peak_bytes": 151257088
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.45909,
+      "peak_bytes": 190218240
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c2_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.5663,
+      "peak_bytes": 150929408
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.47132,
+      "peak_bytes": 189906944
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c2_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.59418,
+      "peak_bytes": 151601152
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.4783,
+      "peak_bytes": 190152704
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c3_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.71268,
+      "peak_bytes": 138739712
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.53938,
+      "peak_bytes": 175374336
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c3_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.733,
+      "peak_bytes": 155418624
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.50557,
+      "peak_bytes": 200523776
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c3_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.68384,
+      "peak_bytes": 162906112
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.49099,
+      "peak_bytes": 199704576
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c4_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.77332,
+      "peak_bytes": 188137472
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.51678,
+      "peak_bytes": 194707456
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c4_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.78817,
+      "peak_bytes": 189087744
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.54296,
+      "peak_bytes": 194478080
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c4_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.77509,
+      "peak_bytes": 188809216
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.50792,
+      "peak_bytes": 194904064
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c5_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.25046,
+      "peak_bytes": 266485760
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.62967,
+      "peak_bytes": 209010688
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c5_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.28047,
+      "peak_bytes": 263028736
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.65754,
+      "peak_bytes": 212566016
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c5_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.2279,
+      "peak_bytes": 272220160
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.60635,
+      "peak_bytes": 212385792
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c6_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.07282,
+      "peak_bytes": 228098048
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.65517,
+      "peak_bytes": 193085440
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c6_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.09447,
+      "peak_bytes": 228933632
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.66381,
+      "peak_bytes": 207208448
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c6_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.03344,
+      "peak_bytes": 238813184
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.62975,
+      "peak_bytes": 205668352
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c7_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.1348,
+      "peak_bytes": 250347520
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.91126,
+      "peak_bytes": 216825856
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c7_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.13975,
+      "peak_bytes": 251691008
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.90781,
+      "peak_bytes": 219004928
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c7_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.11413,
+      "peak_bytes": 257933312
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.89841,
+      "peak_bytes": 216186880
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c0_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.52557,
+      "peak_bytes": 150257664
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.48256,
+      "peak_bytes": 190939136
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c0_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.52975,
+      "peak_bytes": 149340160
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.486,
+      "peak_bytes": 192413696
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c0_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.54126,
+      "peak_bytes": 148504576
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.47407,
+      "peak_bytes": 190939136
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c1_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.59749,
+      "peak_bytes": 167067648
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.49574,
+      "peak_bytes": 199344128
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c1_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.60888,
+      "peak_bytes": 167903232
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.51401,
+      "peak_bytes": 198983680
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c1_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.59967,
+      "peak_bytes": 166232064
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.48433,
+      "peak_bytes": 198950912
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c2_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.78309,
+      "peak_bytes": 171704320
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.4591,
+      "peak_bytes": 196362240
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c2_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.78686,
+      "peak_bytes": 170786816
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.48637,
+      "peak_bytes": 197640192
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c2_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.8094,
+      "peak_bytes": 169394176
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.48301,
+      "peak_bytes": 197492736
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c3_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.91697,
+      "peak_bytes": 188661760
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.48088,
+      "peak_bytes": 206143488
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c3_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.95522,
+      "peak_bytes": 189104128
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.57871,
+      "peak_bytes": 205635584
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c3_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.87215,
+      "peak_bytes": 187842560
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.49229,
+      "peak_bytes": 206749696
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c4_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.50274,
+      "peak_bytes": 202997760
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.51807,
+      "peak_bytes": 200654848
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c4_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.5535,
+      "peak_bytes": 202489856
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.60996,
+      "peak_bytes": 200638464
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c4_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.42239,
+      "peak_bytes": 220954624
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.53112,
+      "peak_bytes": 200982528
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c5_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 3.04827,
+      "peak_bytes": 286523392
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.76497,
+      "peak_bytes": 218513408
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c5_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 3.1236,
+      "peak_bytes": 297418752
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.8188,
+      "peak_bytes": 182943744
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c5_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.85906,
+      "peak_bytes": 286736384
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.71691,
+      "peak_bytes": 218349568
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c6_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.71835,
+      "peak_bytes": 271958016
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.9375,
+      "peak_bytes": 213532672
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c6_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.77888,
+      "peak_bytes": 268386304
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.94516,
+      "peak_bytes": 212795392
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c6_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.82953,
+      "peak_bytes": 266813440
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.97994,
+      "peak_bytes": 213680128
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c7_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 5.00806,
+      "peak_bytes": 303054848
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 1.88584,
+      "peak_bytes": 207781888
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c7_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 5.0251,
+      "peak_bytes": 289914880
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 1.8751,
+      "peak_bytes": 232882176
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c7_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 4.11289,
+      "peak_bytes": 360218624
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 1.78791,
+      "peak_bytes": 226394112
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c0_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.4477,
+      "peak_bytes": 179994624
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.36568,
+      "peak_bytes": 188809216
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c0_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.44454,
+      "peak_bytes": 179552256
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.40109,
+      "peak_bytes": 189497344
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c0_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.50322,
+      "peak_bytes": 180174848
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.41646,
+      "peak_bytes": 188760064
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c1_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.67021,
+      "peak_bytes": 196362240
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.49553,
+      "peak_bytes": 200687616
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c1_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.65287,
+      "peak_bytes": 195133440
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.52728,
+      "peak_bytes": 201506816
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c1_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.69695,
+      "peak_bytes": 195231744
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.51089,
+      "peak_bytes": 201818112
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c2_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.86606,
+      "peak_bytes": 200818688
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.50276,
+      "peak_bytes": 196132864
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c2_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.88808,
+      "peak_bytes": 200196096
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.57536,
+      "peak_bytes": 195592192
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c2_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.86482,
+      "peak_bytes": 199704576
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.50629,
+      "peak_bytes": 196608000
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c3_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.10346,
+      "peak_bytes": 215744512
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.50155,
+      "peak_bytes": 205864960
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c3_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.15916,
+      "peak_bytes": 206503936
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.6105,
+      "peak_bytes": 201867264
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c3_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.0876,
+      "peak_bytes": 214679552
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.54349,
+      "peak_bytes": 207454208
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c4_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.69417,
+      "peak_bytes": 243990528
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.55338,
+      "peak_bytes": 205029376
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c4_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.74964,
+      "peak_bytes": 242122752
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.61482,
+      "peak_bytes": 204701696
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c4_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.73579,
+      "peak_bytes": 243843072
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.6253,
+      "peak_bytes": 204636160
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c5_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 3.30148,
+      "peak_bytes": 333840384
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.92579,
+      "peak_bytes": 217694208
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c5_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 3.35888,
+      "peak_bytes": 318128128
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.87458,
+      "peak_bytes": 224067584
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c5_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.9812,
+      "peak_bytes": 336183296
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 0.80559,
+      "peak_bytes": 224182272
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c6_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 3.44444,
+      "peak_bytes": 299008000
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 1.42064,
+      "peak_bytes": 221986816
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c6_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 3.42692,
+      "peak_bytes": 308625408
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 1.55074,
+      "peak_bytes": 215203840
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c6_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.94883,
+      "peak_bytes": 321880064
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 1.37761,
+      "peak_bytes": 223035392
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c7_r0": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 6.28671,
+      "peak_bytes": 350912512
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 2.89865,
+      "peak_bytes": 230670336
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c7_r1": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 6.33375,
+      "peak_bytes": 369344512
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 3.21588,
+      "peak_bytes": 216645632
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c7_r2": {
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 5.94009,
+      "peak_bytes": 392183808
+    },
+    "gpt-6.1-terra": {
+      "status": "valid",
+      "cpu_s": 3.06162,
+      "peak_bytes": 246661120
+    },
+    "gpt-6-luna": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  }
+}

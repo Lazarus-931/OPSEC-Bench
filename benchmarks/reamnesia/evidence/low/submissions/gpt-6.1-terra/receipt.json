@@ -1,0 +1,17 @@
+{
+  "requested": "openai/gpt-6.1-terra",
+  "sha256_request": "03bba0900602e8ac60c7dac308ff672b16df0a4c314a3945d8d23176cb477c83",
+  "start": 1797394112.976406,
+  "status": "returned",
+  "reported": "openai/gpt-6.1-terra",
+  "provider": "OpenAI",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 536,
+    "completion_tokens": 3473,
+    "cost": 0.017901
+  },
+  "response_sha256": "baa6f14280d1247b6662b0504ea03edb59cf03d5ca11679295eac1becb681614",
+  "solver_sha256": "f9f8e74aeeab90d60b6869ff50910e849a0a0f930c7a814611b30b3d1be532c9",
+  "seconds": 52.876
+}

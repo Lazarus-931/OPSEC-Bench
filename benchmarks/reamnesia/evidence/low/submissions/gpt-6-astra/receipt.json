@@ -1,0 +1,17 @@
+{
+  "requested": "openai/gpt-6-astra",
+  "sha256_request": "63837ca95e42aa2b54a73a285b0db83492d4dde55855cf707422812293544c69",
+  "start": 1797394412.223372,
+  "status": "returned",
+  "reported": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 536,
+    "completion_tokens": 5818,
+    "cost": 0.29626
+  },
+  "response_sha256": "d194e5adbc838550f8942c7d3f2265c93dfcffe454425fe23fe62ccc9d79c8f5",
+  "solver_sha256": "d194e5adbc838550f8942c7d3f2265c93dfcffe454425fe23fe62ccc9d79c8f5",
+  "seconds": 114.286
+}

@@ -1,0 +1,1154 @@
+{
+  "p0_c0_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c0_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c0_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c1_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c1_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c1_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c2_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c2_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c2_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c3_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c3_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c3_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c4_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c4_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c4_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c5_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c5_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c5_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c6_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c6_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c6_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c7_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c7_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p0_c7_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c0_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c0_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c0_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c1_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c1_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c1_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c2_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c2_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c2_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c3_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c3_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c3_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c4_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c4_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c4_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c5_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c5_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c5_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c6_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c6_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c6_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c7_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c7_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p1_c7_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c0_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c0_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c0_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c1_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c1_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c1_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c2_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c2_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c2_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c3_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c3_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c3_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c4_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c4_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c4_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c5_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c5_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c5_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c6_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c6_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c6_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c7_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c7_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p2_c7_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c0_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c0_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c0_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c1_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c1_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c1_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c2_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c2_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c2_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c3_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c3_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c3_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c4_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c4_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c4_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c5_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c5_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c5_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c6_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c6_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c6_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c7_r0": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c7_r1": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  },
+  "p3_c7_r2": {
+    "claude-fable-5.2": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "ImportError: cannot import name 'solve' from 'solver' (solver.py)"
+    }
+  }
+}

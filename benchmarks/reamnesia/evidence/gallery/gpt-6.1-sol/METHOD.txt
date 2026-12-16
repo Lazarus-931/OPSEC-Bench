@@ -1,0 +1,5 @@
+The solver represents both half-turn orientations of each tile and compares grayscale boundary profiles. Pooled profiles provide deterministic approximate nearest-neighbor candidates; full-resolution edge squared error reranks candidates. A margin between the first and second choices prioritizes distinctive joins, while nearly white boundaries are omitted.
+
+Joins are greedily assembled into components. Each merge applies a translation and optional half turn, checks the board dimensions and rejects overlapping pieces. Small components are transformed into larger components to limit bookkeeping. Components are packed in descending size using row bitsets; a convolution fallback minimizes overlap when an intact placement is unavailable. Remaining pieces fill unused cells.
+
+Validation: check.py completed all eight practice shapes with unique valid placements; the largest shape took 7.64 CPU seconds on the final check. Practice data was used only for validity and timing, with no reconstruction score inspection.

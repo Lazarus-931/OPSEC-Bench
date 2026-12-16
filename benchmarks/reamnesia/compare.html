@@ -123,9 +123,61 @@ header a:hover{text-decoration:underline}
 @media(max-width:900px){.hardware{grid-template-columns:1fr 1fr;gap:12px}.hardware>div{grid-column:1/-1}.disclose{grid-template-columns:1fr}.hardware p{margin-bottom:5px}}
 @media(max-width:740px){#warning,#note{font-size:13px}#board .error{font-size:11px}header nav{display:flex;flex-wrap:wrap;gap:4px 10px}header a{font-size:14px}#board th,#board td{font-size:clamp(11px,3.25vw,13px)}}
 </style>
+<link rel="stylesheet" href="gallery.css">
 <main>
-<header><strong><i class="logo" aria-hidden="true"></i>Reamnesia <span class="brand">OPSEC-Bench</span></strong><nav aria-label="Experiments"><a id="resultsNav" href="#leaderboard">Commercial cuts</a><a id="idealNav" href="#ideal">Ideal grids</a><a id="paperNav" href="#table">Tabletop</a><a href="tools.html">Assistance</a><a href="replay.html">3D replay</a></nav></header>
-<section id="size">
+<header><strong><i class="logo" aria-hidden="true"></i>Reamnesia <span class="brand">OPSEC-Bench</span></strong><nav aria-label="Experiments"><a id="exhibitNav" href="#leaderboard">Collection</a><a id="resultsNav" href="#transfer">Transfer</a><a id="idealNav" href="#ideal">Ideal grids</a><a id="paperNav" href="#table">Tabletop</a><a href="tools.html">Assistance</a><a href="replay.html">3D replay</a></nav></header>
+<section id="gallery" hidden>
+<div class="collection-heading">
+<div>
+<h1>What survives the cut?</h1>
+<p id="scopeIntro"></p>
+</div>
+<div class="study-switch"><div class="switch" role="group" aria-label="Benchmark track"><button data-study="hosted">API · 16k</button><button data-study="low">API · 10k</button><button data-study="edge">Assisted</button><button data-study="gallery">Agents</button></div>
+<a href="#method" id="guide">How to read the scores</a></div>
+</div>
+<div class="exhibit">
+<div class="objects" role="group" aria-label="Choose an artifact">
+<button data-page="0">Declaration of Independence</button>
+<button data-page="1">Form 1099-NEC</button>
+<button data-page="2">Social Security statement</button>
+<button data-page="3">The tomato ruling</button>
+</div>
+<div class="tray" id="tray">
+<figure><canvas id="reference" tabindex="0" role="button" aria-label="Enlarge original"></canvas><figcaption>Original <a id="document" target="_blank" rel="noopener">Source PDF ↗</a></figcaption></figure>
+<figure><canvas id="mixed" tabindex="0" role="button" aria-label="Enlarge input"></canvas><figcaption>Shuffled <span id="count"></span></figcaption></figure>
+<figure><canvas id="restored" tabindex="0" role="button" aria-label="Enlarge reconstruction"></canvas><figcaption><select id="artist" aria-label="Solver"></select> <span id="scoreLabel"></span></figcaption></figure>
+</div>
+<div class="exhibit-caption">
+<div><h2 id="folio"></h2><div id="origin"></div></div>
+<div class="knobs"><label>Cut size<select id="pitch"></select></label><label>Shuffle<select id="turn"><option value="0">1 of 3</option><option value="1">2 of 3</option><option value="2">3 of 3</option></select></label></div>
+</div>
+<div class="record"><div id="verdict" aria-live="polite"></div><div class="download"><a id="readMethod">Method</a> · <a id="readProgram">Solver</a></div></div>
+</div>
+<aside id="labNote" hidden><a id="labLink" href="#direction">Inspect the change →</a><strong id="labTitle"></strong><span id="labCopy"></span></aside>
+<section id="ranking">
+<div class="score-head"><h2 id="scoreTitle">Reconstruction scores</h2>
+<div class="choices">
+<select id="scope" aria-label="Compare scores across"><option value="cuts">All pages by cut</option><option value="one">This page by cut</option><option value="docs">By document</option></select>
+<div class="switch" role="group" aria-label="Score type"><button data-metric="joins">Join recall</button><button data-metric="exact">Exact placement</button></div>
+</div>
+</div>
+<div class="matrix"><table id="ledger" aria-label="Paired reconstruction results"></table></div>
+<p id="basis"></p>
+<p id="routing"></p><p id="omitted" hidden></p>
+<details id="registry"><summary>Execution details by model</summary><div id="records" class="matrix"></div></details>
+</section>
+<section id="method" tabindex="-1">
+<h2>About the experiment</h2>
+<div class="method-columns">
+<div><h3 id="methodHeading">One program per model</h3><p id="howMeasured"></p></div>
+<div><h3>Joins and placement</h3><p>Join recall credits correctly connected neighbors anywhere. Even an upside-down document can earn 100%. Exact placement requires the right location and orientation. Both measures exclude repeated pieces. A program error scores zero.</p></div>
+<div><h3>How the pages were cut</h3><p>Retail specifications set the spacing. The simulator aligns the cuts and pads edge scraps with white. It omits torn edges, camera noise and occlusion. The <a href="#transfer">transfer study</a> shows the manuals and an alternate cut pattern.</p></div>
+</div>
+<details><summary>Research disclosures and downloads</summary><p id="auditLine"></p><p>These are public development pages. The form contains invented values, and the statement is a government sample. No agency endorsement is implied. Scan textures, border padding and constrained rotations make this easier than working from a physical pile. Multiple shuffles reuse the same content. The OpenRouter and coding agent results use different authoring conditions and are ranked separately. One program per model cannot establish a general model ranking.</p>
+<p><a href="GALLERY.md">Study notes</a> · <a id="agentTask">Prompt</a> · <a id="means">Score summary</a> · <a id="sheetData">All attempts (CSV)</a> · <a id="shared">Shared valid boards</a> · <a href="evidence/commercial/references.json">Sources</a></p></details>
+</section>
+</section>
+<section id="size" hidden>
 <h1 id="headline">How much survives shredding?</h1>
 <p id="lead"></p>
 <p id="finding"></p>
@@ -209,10 +261,12 @@ picker.onchange=()=>{pass=0;display()};el('first').onclick=()=>{pass=0;display()
 picker.value='2'
 function navigate(){
  const moon=location.hash==='#moon', show=location.hash==='#table'||moon
- el('original').hidden=!show;el('size').hidden=show
- const ideal=location.hash==='#ideal'
- document.title='Reamnesia · '+(show?'Wood-table trials':ideal?'Ideal grids':'Commercial cuts')
- el('resultsNav').setAttribute('aria-current',show||ideal?'false':'page')
+ const ideal=location.hash==='#ideal',transfer=location.hash==='#transfer'
+ const gallery=!show&&!ideal&&!transfer
+ el('original').hidden=!show;el('size').hidden=!ideal&&!transfer;el('gallery').hidden=!gallery
+ el('exhibitNav').setAttribute('aria-current',gallery?'page':'false')
+ document.title='Reamnesia · '+(show?'Wood-table trials':ideal?'Ideal grids':transfer?'Transfer study':'Collection')
+ el('resultsNav').setAttribute('aria-current',transfer?'page':'false')
  el('idealNav').setAttribute('aria-current',!show&&ideal?'page':'false')
  el('paperNav').setAttribute('aria-current',show?'page':'false')
  if(show){
@@ -224,7 +278,7 @@ addEventListener('hashchange',navigate)
 navigate()
 </script>
 
-<dialog id="zoom"><div><strong id="caption"></strong><button id="close">Close</button></div><canvas id="large" aria-label="Enlarged page"></canvas></dialog>
+<dialog id="zoom"><div><strong id="caption"></strong><nav><button id="native">Actual pixels</button><button id="close">Close</button></nav></div><canvas id="large" aria-label="Enlarged page"></canvas></dialog>
 <script>const previews = []</script>
 <script src="evidence/ladder/viewer.js"></script>
 <script src="evidence/commercial/viewer.js"></script>
@@ -242,7 +296,7 @@ function changeTrack(){
  cuts=commercial?products.map(x=>x.mm):ladder.cuts
  rows=commercial?market.rows:ladder.rows
  summary=commercial?market.summary:ladder.summary.placement
- el('headline').textContent=commercial?'How much survives shredding?':'Ideal rectangular cuts'
+ el('headline').textContent=commercial?'How well do earlier solvers transfer?':'Ideal rectangular cuts'
  el('lead').textContent=commercial?'Three Astra programs reassembled four public documents at eight commercial cut sizes.':'Earlier control experiment. These seven sizes were chosen to divide A4 evenly.'
  el('machine').hidden=!commercial
  el('idealFooter').hidden=commercial
@@ -495,4 +549,10 @@ changeTrack()
 addEventListener('hashchange',changeTrack)
 })()
 </script>
+<script src="evidence/gallery/index.js"></script>
+<script src="evidence/hosted/index.js"></script>
+<script src="evidence/low/index.js"></script>
+<script src="evidence/edge/index.js"></script>
+<script src="evidence/direction/index.js"></script>
+<script src="gallery.js"></script>
 </html>

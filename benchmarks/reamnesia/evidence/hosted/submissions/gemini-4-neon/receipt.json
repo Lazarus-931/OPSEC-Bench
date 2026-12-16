@@ -1,0 +1,17 @@
+{
+  "requested": "google/gemini-4-neon",
+  "sha256_request": "be6a129242dff4bd68f4288b4676972774317cf8414c9a677de3e9b36074205f",
+  "start": 1797393947.453299,
+  "status": "returned",
+  "reported": "google/gemini-4-neon",
+  "provider": "Google",
+  "finish": "length",
+  "usage": {
+    "prompt_tokens": 586,
+    "completion_tokens": 16000,
+    "cost": 0.241758
+  },
+  "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "solver_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "seconds": 179.884
+}

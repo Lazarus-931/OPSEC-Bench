@@ -1,0 +1,3554 @@
+{
+  "p0_c0_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.468,
+      "peak_bytes": 126189568
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.46071,
+      "peak_bytes": 121470976
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.48166,
+      "peak_bytes": 149520384
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.45732,
+      "peak_bytes": 124682240
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.44391,
+      "peak_bytes": 126402560
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.46441,
+      "peak_bytes": 153518080
+    }
+  },
+  "p0_c0_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.4571,
+      "peak_bytes": 120471552
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.44778,
+      "peak_bytes": 122077184
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.45575,
+      "peak_bytes": 149700608
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.43203,
+      "peak_bytes": 121503744
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.44567,
+      "peak_bytes": 119259136
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.4555,
+      "peak_bytes": 150568960
+    }
+  },
+  "p0_c0_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.44104,
+      "peak_bytes": 126386176
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.4406,
+      "peak_bytes": 122732544
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.48035,
+      "peak_bytes": 150913024
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.45596,
+      "peak_bytes": 122257408
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.4635,
+      "peak_bytes": 126173184
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.45921,
+      "peak_bytes": 152174592
+    }
+  },
+  "p0_c1_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.46357,
+      "peak_bytes": 125419520
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.46149,
+      "peak_bytes": 126550016
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.5026,
+      "peak_bytes": 150929408
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.46592,
+      "peak_bytes": 126074880
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.45789,
+      "peak_bytes": 128745472
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.48434,
+      "peak_bytes": 151814144
+    }
+  },
+  "p0_c1_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.46071,
+      "peak_bytes": 129040384
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.48061,
+      "peak_bytes": 126337024
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.49005,
+      "peak_bytes": 150962176
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.46576,
+      "peak_bytes": 134135808
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.49253,
+      "peak_bytes": 121602048
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.5432,
+      "peak_bytes": 139345920
+    }
+  },
+  "p0_c1_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.51124,
+      "peak_bytes": 121782272
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.50443,
+      "peak_bytes": 118112256
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.50767,
+      "peak_bytes": 139853824
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.46958,
+      "peak_bytes": 118964224
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.46908,
+      "peak_bytes": 118030336
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.49553,
+      "peak_bytes": 149667840
+    }
+  },
+  "p0_c2_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.49456,
+      "peak_bytes": 106659840
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.49569,
+      "peak_bytes": 119242752
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.52239,
+      "peak_bytes": 133414912
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.49843,
+      "peak_bytes": 135020544
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.48181,
+      "peak_bytes": 127860736
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.51305,
+      "peak_bytes": 151224320
+    }
+  },
+  "p0_c2_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.49578,
+      "peak_bytes": 118947840
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.49371,
+      "peak_bytes": 131104768
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.52921,
+      "peak_bytes": 149094400
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.48736,
+      "peak_bytes": 128958464
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.49967,
+      "peak_bytes": 121225216
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.55713,
+      "peak_bytes": 143605760
+    }
+  },
+  "p0_c2_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.514,
+      "peak_bytes": 123518976
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.50306,
+      "peak_bytes": 126156800
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.52133,
+      "peak_bytes": 152977408
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.48403,
+      "peak_bytes": 130416640
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.48645,
+      "peak_bytes": 125042688
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.52078,
+      "peak_bytes": 152272896
+    }
+  },
+  "p0_c3_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.50618,
+      "peak_bytes": 139526144
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.51073,
+      "peak_bytes": 140083200
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.55059,
+      "peak_bytes": 157302784
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.52122,
+      "peak_bytes": 142950400
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.53373,
+      "peak_bytes": 139984896
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.58696,
+      "peak_bytes": 155729920
+    }
+  },
+  "p0_c3_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.55035,
+      "peak_bytes": 137314304
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.52579,
+      "peak_bytes": 138313728
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.57566,
+      "peak_bytes": 156221440
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.50224,
+      "peak_bytes": 139280384
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.54885,
+      "peak_bytes": 130842624
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.59863,
+      "peak_bytes": 147963904
+    }
+  },
+  "p0_c3_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.56159,
+      "peak_bytes": 133644288
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.55368,
+      "peak_bytes": 133316608
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.58817,
+      "peak_bytes": 156041216
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.53277,
+      "peak_bytes": 142688256
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.51866,
+      "peak_bytes": 139182080
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.5676,
+      "peak_bytes": 157138944
+    }
+  },
+  "p0_c4_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.66543,
+      "peak_bytes": 146046976
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.66264,
+      "peak_bytes": 144359424
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.78952,
+      "peak_bytes": 169033728
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.66137,
+      "peak_bytes": 147898368
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.62756,
+      "peak_bytes": 145752064
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.74226,
+      "peak_bytes": 169181184
+    }
+  },
+  "p0_c4_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.65149,
+      "peak_bytes": 144490496
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.65869,
+      "peak_bytes": 145293312
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.71783,
+      "peak_bytes": 150749184
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.61125,
+      "peak_bytes": 132743168
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.63541,
+      "peak_bytes": 145801216
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.726,
+      "peak_bytes": 170278912
+    }
+  },
+  "p0_c4_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.66086,
+      "peak_bytes": 145588224
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.65542,
+      "peak_bytes": 143769600
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.75989,
+      "peak_bytes": 171294720
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.61444,
+      "peak_bytes": 147259392
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.58805,
+      "peak_bytes": 144703488
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.67553,
+      "peak_bytes": 170213376
+    }
+  },
+  "p0_c5_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 1.15682,
+      "peak_bytes": 128811008
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 1.13012,
+      "peak_bytes": 140656640
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 1.39767,
+      "peak_bytes": 161710080
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.13405,
+      "peak_bytes": 143163392
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.10419,
+      "peak_bytes": 150306816
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.3621,
+      "peak_bytes": 163184640
+    }
+  },
+  "p0_c5_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 1.17353,
+      "peak_bytes": 143589376
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 1.11539,
+      "peak_bytes": 147636224
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 1.45506,
+      "peak_bytes": 154976256
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.10309,
+      "peak_bytes": 139771904
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.10759,
+      "peak_bytes": 131055616
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.40277,
+      "peak_bytes": 163069952
+    }
+  },
+  "p0_c5_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 1.20812,
+      "peak_bytes": 168591360
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 1.13386,
+      "peak_bytes": 167804928
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 1.34465,
+      "peak_bytes": 176111616
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.10755,
+      "peak_bytes": 158154752
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.07384,
+      "peak_bytes": 164036608
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.29409,
+      "peak_bytes": 183762944
+    }
+  },
+  "p0_c6_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 1.33985,
+      "peak_bytes": 146653184
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 1.32234,
+      "peak_bytes": 141983744
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 1.51219,
+      "peak_bytes": 165527552
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.31462,
+      "peak_bytes": 160940032
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.37237,
+      "peak_bytes": 129433600
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.54129,
+      "peak_bytes": 129548288
+    }
+  },
+  "p0_c6_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 1.39936,
+      "peak_bytes": 128466944
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 1.39053,
+      "peak_bytes": 138461184
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 1.549,
+      "peak_bytes": 148176896
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.33899,
+      "peak_bytes": 130301952
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.40144,
+      "peak_bytes": 131416064
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.5749,
+      "peak_bytes": 151633920
+    }
+  },
+  "p0_c6_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 1.36696,
+      "peak_bytes": 131039232
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 1.35903,
+      "peak_bytes": 131989504
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 1.58081,
+      "peak_bytes": 159334400
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.35718,
+      "peak_bytes": 143491072
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.34073,
+      "peak_bytes": 143867904
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.50701,
+      "peak_bytes": 168411136
+    }
+  },
+  "p0_c7_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 2.84635,
+      "peak_bytes": 138919936
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 2.71978,
+      "peak_bytes": 135626752
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 3.06536,
+      "peak_bytes": 141983744
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.76023,
+      "peak_bytes": 147243008
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.62185,
+      "peak_bytes": 147587072
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 2.85073,
+      "peak_bytes": 155336704
+    }
+  },
+  "p0_c7_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 2.67205,
+      "peak_bytes": 160808960
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 2.64736,
+      "peak_bytes": 165576704
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 3.15336,
+      "peak_bytes": 147587072
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.77043,
+      "peak_bytes": 146702336
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.76049,
+      "peak_bytes": 146817024
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 3.12067,
+      "peak_bytes": 147521536
+    }
+  },
+  "p0_c7_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 2.54327,
+      "peak_bytes": 191315968
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 2.52128,
+      "peak_bytes": 190070784
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 2.83609,
+      "peak_bytes": 208814080
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.59348,
+      "peak_bytes": 193167360
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.6181,
+      "peak_bytes": 178765824
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 2.90325,
+      "peak_bytes": 187957248
+    }
+  },
+  "p1_c0_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.53609,
+      "peak_bytes": 114163712
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.53516,
+      "peak_bytes": 113344512
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.56064,
+      "peak_bytes": 137084928
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.44969,
+      "peak_bytes": 122109952
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.45151,
+      "peak_bytes": 113131520
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.48076,
+      "peak_bytes": 126369792
+    }
+  },
+  "p1_c0_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.46397,
+      "peak_bytes": 102105088
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.4449,
+      "peak_bytes": 121847808
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.45988,
+      "peak_bytes": 145735680
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.43775,
+      "peak_bytes": 126255104
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.45688,
+      "peak_bytes": 120946688
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.46565,
+      "peak_bytes": 146210816
+    }
+  },
+  "p1_c0_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.43879,
+      "peak_bytes": 121389056
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.43741,
+      "peak_bytes": 127647744
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.45305,
+      "peak_bytes": 145833984
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.43225,
+      "peak_bytes": 129908736
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.44198,
+      "peak_bytes": 123633664
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.46281,
+      "peak_bytes": 145801216
+    }
+  },
+  "p1_c1_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.47517,
+      "peak_bytes": 126566400
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.48139,
+      "peak_bytes": 126091264
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.50754,
+      "peak_bytes": 155779072
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.4925,
+      "peak_bytes": 128778240
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.49315,
+      "peak_bytes": 130826240
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.51564,
+      "peak_bytes": 154877952
+    }
+  },
+  "p1_c1_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.4718,
+      "peak_bytes": 130301952
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.4631,
+      "peak_bytes": 131186688
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.50217,
+      "peak_bytes": 154976256
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.46466,
+      "peak_bytes": 127336448
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.50179,
+      "peak_bytes": 122339328
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.51923,
+      "peak_bytes": 138330112
+    }
+  },
+  "p1_c1_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.51072,
+      "peak_bytes": 118964224
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.50821,
+      "peak_bytes": 122208256
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.53229,
+      "peak_bytes": 138051584
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.4811,
+      "peak_bytes": 121782272
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.48426,
+      "peak_bytes": 121405440
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.52707,
+      "peak_bytes": 154157056
+    }
+  },
+  "p1_c2_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.46295,
+      "peak_bytes": 112361472
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.46875,
+      "peak_bytes": 130105344
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.49128,
+      "peak_bytes": 139952128
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.46759,
+      "peak_bytes": 128270336
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.46522,
+      "peak_bytes": 102531072
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.48842,
+      "peak_bytes": 138379264
+    }
+  },
+  "p1_c2_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.46268,
+      "peak_bytes": 105005056
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.4634,
+      "peak_bytes": 125927424
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.46429,
+      "peak_bytes": 158253056
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.44886,
+      "peak_bytes": 126533632
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.46376,
+      "peak_bytes": 125534208
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.47618,
+      "peak_bytes": 145866752
+    }
+  },
+  "p1_c2_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.46211,
+      "peak_bytes": 116178944
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.45347,
+      "peak_bytes": 112656384
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.48492,
+      "peak_bytes": 161464320
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.45457,
+      "peak_bytes": 130138112
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.43981,
+      "peak_bytes": 129875968
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.48374,
+      "peak_bytes": 160727040
+    }
+  },
+  "p1_c3_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.48318,
+      "peak_bytes": 117833728
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.47455,
+      "peak_bytes": 122421248
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.50768,
+      "peak_bytes": 144228352
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.46558,
+      "peak_bytes": 141246464
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.45732,
+      "peak_bytes": 130203648
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.4874,
+      "peak_bytes": 159285248
+    }
+  },
+  "p1_c3_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.46941,
+      "peak_bytes": 134660096
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.52104,
+      "peak_bytes": 131039232
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.5825,
+      "peak_bytes": 138559488
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.53012,
+      "peak_bytes": 119226368
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.56787,
+      "peak_bytes": 126287872
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.58337,
+      "peak_bytes": 147439616
+    }
+  },
+  "p1_c3_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.53983,
+      "peak_bytes": 126861312
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.53862,
+      "peak_bytes": 124059648
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.56892,
+      "peak_bytes": 154337280
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.53846,
+      "peak_bytes": 128581632
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.53251,
+      "peak_bytes": 127467520
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.53296,
+      "peak_bytes": 159481856
+    }
+  },
+  "p1_c4_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.61207,
+      "peak_bytes": 109690880
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.61382,
+      "peak_bytes": 110559232
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.67804,
+      "peak_bytes": 142426112
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.58825,
+      "peak_bytes": 136658944
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.56531,
+      "peak_bytes": 129974272
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.6289,
+      "peak_bytes": 154107904
+    }
+  },
+  "p1_c4_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.5648,
+      "peak_bytes": 134021120
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.5835,
+      "peak_bytes": 134168576
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.61085,
+      "peak_bytes": 159203328
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.54954,
+      "peak_bytes": 129138688
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.56765,
+      "peak_bytes": 144146432
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.63631,
+      "peak_bytes": 172769280
+    }
+  },
+  "p1_c4_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.57736,
+      "peak_bytes": 142491648
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.57329,
+      "peak_bytes": 142229504
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.64462,
+      "peak_bytes": 174424064
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.5889,
+      "peak_bytes": 143769600
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.57507,
+      "peak_bytes": 144179200
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.65529,
+      "peak_bytes": 172670976
+    }
+  },
+  "p1_c5_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.75752,
+      "peak_bytes": 154402816
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.75142,
+      "peak_bytes": 144850944
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.86277,
+      "peak_bytes": 167772160
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.71017,
+      "peak_bytes": 162971648
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.71212,
+      "peak_bytes": 160514048
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.84019,
+      "peak_bytes": 187154432
+    }
+  },
+  "p1_c5_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.72651,
+      "peak_bytes": 161988608
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.73095,
+      "peak_bytes": 158842880
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.80979,
+      "peak_bytes": 189497344
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.67749,
+      "peak_bytes": 164544512
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.67512,
+      "peak_bytes": 161038336
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.79183,
+      "peak_bytes": 188907520
+    }
+  },
+  "p1_c5_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.69747,
+      "peak_bytes": 162758656
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.66985,
+      "peak_bytes": 161742848
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.82076,
+      "peak_bytes": 188628992
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.67139,
+      "peak_bytes": 158711808
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.68273,
+      "peak_bytes": 149913600
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.78916,
+      "peak_bytes": 180551680
+    }
+  },
+  "p1_c6_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.64863,
+      "peak_bytes": 153681920
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.65851,
+      "peak_bytes": 152764416
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.72702,
+      "peak_bytes": 179961856
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.67387,
+      "peak_bytes": 158187520
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.66882,
+      "peak_bytes": 153436160
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.74623,
+      "peak_bytes": 177569792
+    }
+  },
+  "p1_c6_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.68326,
+      "peak_bytes": 150765568
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.70654,
+      "peak_bytes": 151257088
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.75438,
+      "peak_bytes": 179814400
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.67782,
+      "peak_bytes": 157351936
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.67246,
+      "peak_bytes": 153354240
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.74776,
+      "peak_bytes": 178831360
+    }
+  },
+  "p1_c6_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.69267,
+      "peak_bytes": 153141248
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.6758,
+      "peak_bytes": 153321472
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.73731,
+      "peak_bytes": 178536448
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.64796,
+      "peak_bytes": 157237248
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.63111,
+      "peak_bytes": 154583040
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.70055,
+      "peak_bytes": 180633600
+    }
+  },
+  "p1_c7_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.72198,
+      "peak_bytes": 167428096
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.71748,
+      "peak_bytes": 169869312
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.77619,
+      "peak_bytes": 188203008
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.74401,
+      "peak_bytes": 171376640
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.75668,
+      "peak_bytes": 166182912
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.82496,
+      "peak_bytes": 187662336
+    }
+  },
+  "p1_c7_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.78869,
+      "peak_bytes": 166772736
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.75723,
+      "peak_bytes": 170639360
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.8089,
+      "peak_bytes": 188088320
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.72744,
+      "peak_bytes": 171589632
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.76375,
+      "peak_bytes": 166412288
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.81526,
+      "peak_bytes": 188792832
+    }
+  },
+  "p1_c7_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.77145,
+      "peak_bytes": 165052416
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.77812,
+      "peak_bytes": 164315136
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.81453,
+      "peak_bytes": 188284928
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.77078,
+      "peak_bytes": 168280064
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.76137,
+      "peak_bytes": 164560896
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.83972,
+      "peak_bytes": 187449344
+    }
+  },
+  "p2_c0_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.46829,
+      "peak_bytes": 125288448
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.45767,
+      "peak_bytes": 121241600
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.48365,
+      "peak_bytes": 151388160
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.456,
+      "peak_bytes": 123174912
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.4525,
+      "peak_bytes": 120406016
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.47137,
+      "peak_bytes": 145784832
+    }
+  },
+  "p2_c0_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.44975,
+      "peak_bytes": 117751808
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.44226,
+      "peak_bytes": 122732544
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.46228,
+      "peak_bytes": 142376960
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.43546,
+      "peak_bytes": 117342208
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.49056,
+      "peak_bytes": 127975424
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.52113,
+      "peak_bytes": 152928256
+    }
+  },
+  "p2_c0_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.49243,
+      "peak_bytes": 124911616
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.49516,
+      "peak_bytes": 126648320
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.53487,
+      "peak_bytes": 153436160
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.50747,
+      "peak_bytes": 124190720
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.51433,
+      "peak_bytes": 112771072
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.54113,
+      "peak_bytes": 149962752
+    }
+  },
+  "p2_c1_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.5215,
+      "peak_bytes": 114835456
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.50975,
+      "peak_bytes": 127598592
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.54171,
+      "peak_bytes": 147570688
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.53134,
+      "peak_bytes": 120274944
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.52342,
+      "peak_bytes": 117637120
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.60409,
+      "peak_bytes": 144343040
+    }
+  },
+  "p2_c1_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.54731,
+      "peak_bytes": 123240448
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.55814,
+      "peak_bytes": 131006464
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.58384,
+      "peak_bytes": 151584768
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.53249,
+      "peak_bytes": 132694016
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.55853,
+      "peak_bytes": 130793472
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.62215,
+      "peak_bytes": 149291008
+    }
+  },
+  "p2_c1_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.57062,
+      "peak_bytes": 129171456
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.5644,
+      "peak_bytes": 129548288
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.59336,
+      "peak_bytes": 149569536
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.54626,
+      "peak_bytes": 132808704
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.54344,
+      "peak_bytes": 126058496
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.62729,
+      "peak_bytes": 146882560
+    }
+  },
+  "p2_c2_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.58854,
+      "peak_bytes": 127991808
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.59731,
+      "peak_bytes": 123633664
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.65636,
+      "peak_bytes": 149438464
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.55572,
+      "peak_bytes": 132153344
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.56163,
+      "peak_bytes": 129957888
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.60807,
+      "peak_bytes": 152993792
+    }
+  },
+  "p2_c2_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.59377,
+      "peak_bytes": 129728512
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.54892,
+      "peak_bytes": 130236416
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.6085,
+      "peak_bytes": 151683072
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.53347,
+      "peak_bytes": 132825088
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.5573,
+      "peak_bytes": 131678208
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.58966,
+      "peak_bytes": 152600576
+    }
+  },
+  "p2_c2_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.57327,
+      "peak_bytes": 130072576
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.56205,
+      "peak_bytes": 132726784
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.61496,
+      "peak_bytes": 152731648
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.55743,
+      "peak_bytes": 125648896
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.54365,
+      "peak_bytes": 125140992
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.5965,
+      "peak_bytes": 152682496
+    }
+  },
+  "p2_c3_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.51852,
+      "peak_bytes": 136871936
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.51166,
+      "peak_bytes": 138756096
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.57771,
+      "peak_bytes": 156712960
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.51502,
+      "peak_bytes": 139935744
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.50944,
+      "peak_bytes": 138625024
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.56759,
+      "peak_bytes": 156680192
+    }
+  },
+  "p2_c3_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.50488,
+      "peak_bytes": 133005312
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.54734,
+      "peak_bytes": 141164544
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.57862,
+      "peak_bytes": 157155328
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.48329,
+      "peak_bytes": 144556032
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.52743,
+      "peak_bytes": 140984320
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.56651,
+      "peak_bytes": 157122560
+    }
+  },
+  "p2_c3_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.54028,
+      "peak_bytes": 138756096
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.5211,
+      "peak_bytes": 140886016
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.61437,
+      "peak_bytes": 156385280
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.53454,
+      "peak_bytes": 142737408
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.51719,
+      "peak_bytes": 131694592
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.57314,
+      "peak_bytes": 156778496
+    }
+  },
+  "p2_c4_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.62764,
+      "peak_bytes": 147668992
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.60238,
+      "peak_bytes": 142295040
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.75074,
+      "peak_bytes": 167526400
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.60319,
+      "peak_bytes": 149684224
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.5992,
+      "peak_bytes": 146702336
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.67543,
+      "peak_bytes": 167100416
+    }
+  },
+  "p2_c4_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.61283,
+      "peak_bytes": 146702336
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.63278,
+      "peak_bytes": 138526720
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.70818,
+      "peak_bytes": 151339008
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.60631,
+      "peak_bytes": 138608640
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.59801,
+      "peak_bytes": 147898368
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.69695,
+      "peak_bytes": 167116800
+    }
+  },
+  "p2_c4_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.64454,
+      "peak_bytes": 144441344
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.62877,
+      "peak_bytes": 139706368
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.74365,
+      "peak_bytes": 158498816
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.62124,
+      "peak_bytes": 124059648
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.61799,
+      "peak_bytes": 135790592
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.73496,
+      "peak_bytes": 156516352
+    }
+  },
+  "p2_c5_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 1.05635,
+      "peak_bytes": 142901248
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 1.04388,
+      "peak_bytes": 148553728
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 1.33923,
+      "peak_bytes": 182632448
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.04966,
+      "peak_bytes": 171343872
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.04719,
+      "peak_bytes": 169705472
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.26603,
+      "peak_bytes": 197279744
+    }
+  },
+  "p2_c5_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 1.10171,
+      "peak_bytes": 170590208
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 1.06246,
+      "peak_bytes": 169607168
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 1.31699,
+      "peak_bytes": 185974784
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.99772,
+      "peak_bytes": 172376064
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.03881,
+      "peak_bytes": 169476096
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.32638,
+      "peak_bytes": 194101248
+    }
+  },
+  "p2_c5_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 1.09261,
+      "peak_bytes": 169525248
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 1.04664,
+      "peak_bytes": 167526400
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 1.29438,
+      "peak_bytes": 198819840
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.99722,
+      "peak_bytes": 171999232
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.07791,
+      "peak_bytes": 170098688
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.34522,
+      "peak_bytes": 196870144
+    }
+  },
+  "p2_c6_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 1.47699,
+      "peak_bytes": 145080320
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 1.48561,
+      "peak_bytes": 133120000
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 1.71502,
+      "peak_bytes": 153534464
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.47,
+      "peak_bytes": 144556032
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.45289,
+      "peak_bytes": 163102720
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.64931,
+      "peak_bytes": 173211648
+    }
+  },
+  "p2_c6_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 1.4745,
+      "peak_bytes": 130711552
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 1.48335,
+      "peak_bytes": 142966784
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 1.68275,
+      "peak_bytes": 175603712
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.47262,
+      "peak_bytes": 151453696
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.42823,
+      "peak_bytes": 144818176
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.66072,
+      "peak_bytes": 148045824
+    }
+  },
+  "p2_c6_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 1.40529,
+      "peak_bytes": 162742272
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 1.4128,
+      "peak_bytes": 164282368
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 1.59282,
+      "peak_bytes": 177340416
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.41535,
+      "peak_bytes": 166903808
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.40022,
+      "peak_bytes": 162496512
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.52917,
+      "peak_bytes": 176504832
+    }
+  },
+  "p2_c7_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 2.87843,
+      "peak_bytes": 152485888
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 2.88659,
+      "peak_bytes": 151519232
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 3.2398,
+      "peak_bytes": 158842880
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 3.00945,
+      "peak_bytes": 161005568
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.78116,
+      "peak_bytes": 186744832
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 2.9931,
+      "peak_bytes": 207798272
+    }
+  },
+  "p2_c7_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 2.91726,
+      "peak_bytes": 182517760
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 2.84612,
+      "peak_bytes": 180207616
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 3.27487,
+      "peak_bytes": 179978240
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 3.07423,
+      "peak_bytes": 145932288
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.99722,
+      "peak_bytes": 159432704
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 3.25894,
+      "peak_bytes": 182157312
+    }
+  },
+  "p2_c7_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 2.92048,
+      "peak_bytes": 148193280
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 2.88909,
+      "peak_bytes": 149291008
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 3.12081,
+      "peak_bytes": 162496512
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.86823,
+      "peak_bytes": 146407424
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.89345,
+      "peak_bytes": 170967040
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 3.16988,
+      "peak_bytes": 180256768
+    }
+  },
+  "p3_c0_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.4416,
+      "peak_bytes": 123961344
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.44797,
+      "peak_bytes": 122552320
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.45832,
+      "peak_bytes": 143998976
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.4503,
+      "peak_bytes": 121782272
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.44764,
+      "peak_bytes": 121454592
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.46744,
+      "peak_bytes": 145981440
+    }
+  },
+  "p3_c0_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.45235,
+      "peak_bytes": 123748352
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.43769,
+      "peak_bytes": 124141568
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.44628,
+      "peak_bytes": 146178048
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.44107,
+      "peak_bytes": 122847232
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.47361,
+      "peak_bytes": 120225792
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.48961,
+      "peak_bytes": 144048128
+    }
+  },
+  "p3_c0_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.46748,
+      "peak_bytes": 120602624
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.4676,
+      "peak_bytes": 127418368
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.50271,
+      "peak_bytes": 138838016
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.48636,
+      "peak_bytes": 118423552
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.48576,
+      "peak_bytes": 118079488
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.49841,
+      "peak_bytes": 143687680
+    }
+  },
+  "p3_c1_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.5358,
+      "peak_bytes": 113246208
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.53686,
+      "peak_bytes": 113410048
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.60922,
+      "peak_bytes": 135593984
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.46739,
+      "peak_bytes": 126730240
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.45573,
+      "peak_bytes": 129925120
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.48246,
+      "peak_bytes": 148652032
+    }
+  },
+  "p3_c1_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.46974,
+      "peak_bytes": 125779968
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.46837,
+      "peak_bytes": 127188992
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.50125,
+      "peak_bytes": 148078592
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.48572,
+      "peak_bytes": 126992384
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.48131,
+      "peak_bytes": 131350528
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.51836,
+      "peak_bytes": 148406272
+    }
+  },
+  "p3_c1_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.47673,
+      "peak_bytes": 128712704
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.46851,
+      "peak_bytes": 129826816
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.53361,
+      "peak_bytes": 146456576
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.48151,
+      "peak_bytes": 131579904
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.48172,
+      "peak_bytes": 127746048
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.49833,
+      "peak_bytes": 148570112
+    }
+  },
+  "p3_c2_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.46547,
+      "peak_bytes": 130220032
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.46011,
+      "peak_bytes": 131907584
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.49835,
+      "peak_bytes": 153190400
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.46446,
+      "peak_bytes": 131563520
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.45323,
+      "peak_bytes": 124829696
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.47682,
+      "peak_bytes": 152059904
+    }
+  },
+  "p3_c2_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.45161,
+      "peak_bytes": 128417792
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.46832,
+      "peak_bytes": 125698048
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.4959,
+      "peak_bytes": 152125440
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.45786,
+      "peak_bytes": 134627328
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.47004,
+      "peak_bytes": 131645440
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.49788,
+      "peak_bytes": 152698880
+    }
+  },
+  "p3_c2_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.47177,
+      "peak_bytes": 133234688
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.45562,
+      "peak_bytes": 124190720
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.49766,
+      "peak_bytes": 153174016
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.45525,
+      "peak_bytes": 127516672
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.45062,
+      "peak_bytes": 125763584
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.51647,
+      "peak_bytes": 152715264
+    }
+  },
+  "p3_c3_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.47959,
+      "peak_bytes": 137347072
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.47105,
+      "peak_bytes": 138493952
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.50568,
+      "peak_bytes": 165494784
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.48727,
+      "peak_bytes": 142409728
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.47177,
+      "peak_bytes": 139821056
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.51282,
+      "peak_bytes": 163758080
+    }
+  },
+  "p3_c3_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.47859,
+      "peak_bytes": 137347072
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.49134,
+      "peak_bytes": 134807552
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.53213,
+      "peak_bytes": 163528704
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.47475,
+      "peak_bytes": 136167424
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.49899,
+      "peak_bytes": 140148736
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.5342,
+      "peak_bytes": 162463744
+    }
+  },
+  "p3_c3_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.5085,
+      "peak_bytes": 134529024
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.51239,
+      "peak_bytes": 135413760
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.54889,
+      "peak_bytes": 164675584
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.50271,
+      "peak_bytes": 137117696
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.49379,
+      "peak_bytes": 139788288
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.54452,
+      "peak_bytes": 162955264
+    }
+  },
+  "p3_c4_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.58342,
+      "peak_bytes": 141197312
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.58548,
+      "peak_bytes": 141410304
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.68274,
+      "peak_bytes": 163250176
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.60739,
+      "peak_bytes": 140918784
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.61073,
+      "peak_bytes": 143867904
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.67772,
+      "peak_bytes": 172294144
+    }
+  },
+  "p3_c4_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.6001,
+      "peak_bytes": 141213696
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.60638,
+      "peak_bytes": 144326656
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.6732,
+      "peak_bytes": 174276608
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.57857,
+      "peak_bytes": 145932288
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.58574,
+      "peak_bytes": 144588800
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.68454,
+      "peak_bytes": 173670400
+    }
+  },
+  "p3_c4_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 0.60444,
+      "peak_bytes": 144654336
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.62363,
+      "peak_bytes": 144130048
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 0.73359,
+      "peak_bytes": 171950080
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.64581,
+      "peak_bytes": 146931712
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.63645,
+      "peak_bytes": 142884864
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 0.72225,
+      "peak_bytes": 174751744
+    }
+  },
+  "p3_c5_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 1.03413,
+      "peak_bytes": 167886848
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.98894,
+      "peak_bytes": 168787968
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 1.26445,
+      "peak_bytes": 199376896
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.02156,
+      "peak_bytes": 170082304
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.99784,
+      "peak_bytes": 150650880
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.20819,
+      "peak_bytes": 164986880
+    }
+  },
+  "p3_c5_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 1.07881,
+      "peak_bytes": 163823616
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.99811,
+      "peak_bytes": 165347328
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 1.16248,
+      "peak_bytes": 197312512
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.95802,
+      "peak_bytes": 172048384
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.94882,
+      "peak_bytes": 167952384
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.18468,
+      "peak_bytes": 195756032
+    }
+  },
+  "p3_c5_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 1.03113,
+      "peak_bytes": 169426944
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 0.98409,
+      "peak_bytes": 168099840
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 1.17002,
+      "peak_bytes": 199294976
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 0.93793,
+      "peak_bytes": 171802624
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 0.95863,
+      "peak_bytes": 167723008
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.12417,
+      "peak_bytes": 183074816
+    }
+  },
+  "p3_c6_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 1.30143,
+      "peak_bytes": 140869632
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 1.3162,
+      "peak_bytes": 136003584
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 1.47138,
+      "peak_bytes": 148324352
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.34773,
+      "peak_bytes": 127827968
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.31166,
+      "peak_bytes": 125894656
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.46103,
+      "peak_bytes": 130891776
+    }
+  },
+  "p3_c6_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 1.28393,
+      "peak_bytes": 141230080
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 1.3136,
+      "peak_bytes": 154255360
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 1.46267,
+      "peak_bytes": 171294720
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.26337,
+      "peak_bytes": 157564928
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.33196,
+      "peak_bytes": 140935168
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.51326,
+      "peak_bytes": 155467776
+    }
+  },
+  "p3_c6_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 1.39541,
+      "peak_bytes": 128253952
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 1.3477,
+      "peak_bytes": 127844352
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 1.53186,
+      "peak_bytes": 141115392
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 1.36428,
+      "peak_bytes": 127795200
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 1.37909,
+      "peak_bytes": 121094144
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 1.53918,
+      "peak_bytes": 152174592
+    }
+  },
+  "p3_c7_r0": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 2.73078,
+      "peak_bytes": 150142976
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 2.70607,
+      "peak_bytes": 152010752
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 2.91468,
+      "peak_bytes": 170786816
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.67364,
+      "peak_bytes": 148701184
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.58479,
+      "peak_bytes": 136495104
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 2.87027,
+      "peak_bytes": 139558912
+    }
+  },
+  "p3_c7_r1": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 2.68455,
+      "peak_bytes": 155353088
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 2.63654,
+      "peak_bytes": 141508608
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 3.06894,
+      "peak_bytes": 135659520
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.65706,
+      "peak_bytes": 126074880
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.79011,
+      "peak_bytes": 135839744
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 3.07099,
+      "peak_bytes": 138084352
+    }
+  },
+  "p3_c7_r2": {
+    "gemini-4-neon": {
+      "status": "valid",
+      "cpu_s": 2.74251,
+      "peak_bytes": 170229760
+    },
+    "deepseek-v4.1-flash-1214": {
+      "status": "valid",
+      "cpu_s": 2.69077,
+      "peak_bytes": 173424640
+    },
+    "deepseek-v4-pro-0813": {
+      "status": "process_error",
+      "code": 1,
+      "detail": "NameError: name 'cost' is not defined"
+    },
+    "claude-fable-5.2": {
+      "status": "valid",
+      "cpu_s": 2.98956,
+      "peak_bytes": 208093184
+    },
+    "gpt-6.3-astra": {
+      "status": "valid",
+      "cpu_s": 2.71034,
+      "peak_bytes": 187088896
+    },
+    "gpt-6.2-astra": {
+      "status": "valid",
+      "cpu_s": 2.73957,
+      "peak_bytes": 149618688
+    },
+    "gpt-6-astra": {
+      "status": "valid",
+      "cpu_s": 3.04014,
+      "peak_bytes": 198410240
+    }
+  }
+}

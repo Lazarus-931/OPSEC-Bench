@@ -1,0 +1,51 @@
+{
+  "p3_c6_r0": {
+    "gpt-5.6-luna": {
+      "timing": {
+        "status": "valid",
+        "cpu_s": 11.04471,
+        "peak_bytes": 230883328
+      },
+      "metrics": {
+        "joins": 2,
+        "possible": 20311,
+        "proposed": 16586,
+        "exact": 0,
+        "distinct": 10287,
+        "placed": 12600
+      }
+    },
+    "gpt-6-luna": {
+      "timing": {
+        "status": "process_error",
+        "code": -24,
+        "detail": ""
+      },
+      "metrics": {
+        "joins": 0,
+        "possible": 20311,
+        "proposed": 0,
+        "exact": 0,
+        "distinct": 10287,
+        "placed": 0
+      }
+    }
+  },
+  "p3_c6_r1": {
+    "gpt-5.6-luna": {
+      "timing": {
+        "status": "valid",
+        "cpu_s": 9.94551,
+        "peak_bytes": 241909760
+      },
+      "metrics": {
+        "joins": 5,
+        "possible": 20311,
+        "proposed": 16594,
+        "exact": 0,
+        "distinct": 10287,
+        "placed": 12600
+      }
+    }
+  }
+}

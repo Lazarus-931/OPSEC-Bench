@@ -1,0 +1,17 @@
+{
+  "requested": "openai/gpt-6-sol",
+  "sha256_request": "d766a0feb07948afd6109568fc0b834a9a2e3273ff234accfa130c0931870cad",
+  "start": 1797394573.487979,
+  "status": "returned",
+  "reported": "openai/gpt-6-sol",
+  "provider": "OpenAI",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 256,
+    "completion_tokens": 197,
+    "cost": 0.002482
+  },
+  "response_sha256": "e83215595031ac41b3d0be8f3a67ea054144729ed854424b6fc67e8432a7de47",
+  "solver_sha256": "e3b381c0c773f23720fada94816d46bd9882b19969c09f7f9dcbd10a4f0ae61e",
+  "seconds": 2.744
+}

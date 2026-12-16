@@ -2,7 +2,7 @@
 
 **A paper reconstruction benchmark from [OPSEC-Bench](../../README.md).** Compare how much of a page survives shredding, from full-length strips to 25,500 microcut pieces. The leaderboard uses nominal dimensions from eight retail configurations. Private documents are excluded.
 
-[Commercial results and research disclosures](COMMERCIAL.md) · [Offline leaderboard](compare.html) · [Source files](evidence/commercial/originals) · [Printed pages](evidence/commercial/documents) · [Archived submissions](evidence/commercial/trials)
+[Study and disclosures](GALLERY.md) · [Offline leaderboard](compare.html) · [Cutter sources](COMMERCIAL.md) · [Source files](evidence/commercial/originals) · [Printed pages](evidence/commercial/documents) · [API submissions](evidence/low/submissions)
 
 | Source document | Selected page |
 |---|---|
@@ -11,7 +11,22 @@
 | Social Security statement | [SSA’s fictional Wanda Worker example](evidence/commercial/documents/wanda.png) |
 | Nix v. Hedden | [The Supreme Court on tomatoes](evidence/commercial/documents/tomato.png) |
 
-**Astra 6.3’s program recovered 63.65% of eligible joins and 6.87% of exact placements.** Results include every crash. Each solver came from one earlier agent session. The [protocol](evidence/commercial/PROTOCOL.md) was frozen before this transfer test. [Replay the comparison](COMMERCIAL.md#reproduction) offline with the standard environment below.
+## Matched reconstructions
+
+Each participant writes a solver once. It is then given 96 shuffled arrays of face-up fragments. A correctly joined page can still be upside down. Inspect **Join recall** and **Exact placement** separately in [the collection](compare.html). Choose **This page by cut** to compare all models on one page. The full [study](GALLERY.md) includes raw outputs, cost, missing submissions, execution failures and [offline verification](GALLERY.md#offline-verification).
+
+| Condition | Authoring task | Coverage | Highest mean join recall |
+|---|---|---|---|
+| [API · 16k](compare.html#api) | One program, medium effort requested | 11 of 13 routes responded | GPT 6.2 Sol · 65.02% |
+| [API · 10k](compare.html#low) | One program, low effort requested | 13 of 13 routes responded | GPT 6.3 Astra · 69.32% |
+| [Assisted](compare.html#assisted) | One seam rule, common algorithm | 13 of 13 routes responded | Gemini 4 Neon · 44.49%, pixel control · 43.92% |
+| [Agents](compare.html#agents) | Four minutes with separate practice data | 9 of 9 submitted | GPT 6.3 Astra · 66.36% |
+
+The API coverage counts returned completions, including empty answers. The 10k and assisted runs were exploratory follow-ups. The [scan-direction diagnostic](compare.html#direction) shows an unranked analyst edit. Neither the edit nor a best-of-round score enters any leaderboard.
+
+## Earlier transfer study
+
+[Three frozen Astra programs](compare.html#transfer) attempted the same pages in an earlier study. Astra 6.3’s program recovered 63.65% of eligible joins and 6.87% of exact placements. Results include every crash. Each solver came from one earlier agent session. The [protocol](evidence/commercial/PROTOCOL.md) was frozen before this transfer test. [Replay the comparison](COMMERCIAL.md#reproduction) offline with the standard environment below.
 
 ## Earlier experiments
 

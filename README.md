@@ -4,11 +4,13 @@ Benchmarks for measuring what an agent can recover from incomplete evidence.
 
 ## [Reamnesia](benchmarks/reamnesia/)
 
-How much of a shredded document can a model put back together? Three frozen Astra programs attempted four public pages at eight commercial cutter dimensions. Only 6 of 288 submissions placed every distinctive piece correctly. The best program recovered 63.65% of eligible joins on average, with 6.87% exact placement.
+How much of a shredded document can a model put back together? Reamnesia tests four public pages at eight commercial cutter dimensions, from 18 strips to 25,500 fragments. Each solver sees the same 96 shuffles.
 
-[Results and research disclosures](benchmarks/reamnesia/COMMERCIAL.md) · [Offline viewer](benchmarks/reamnesia/compare.html) · [Reproduction guide](benchmarks/reamnesia/README.md) · [Master plan](benchmarks/reamnesia/OPSEC-Bench.md)
+[Study and disclosures](benchmarks/reamnesia/GALLERY.md) · [Offline viewer](benchmarks/reamnesia/compare.html) · [Commercial cutter sources](benchmarks/reamnesia/COMMERCIAL.md) · [Reproduction guide](benchmarks/reamnesia/README.md) · [Master plan](benchmarks/reamnesia/OPSEC-Bench.md)
 
-Open `benchmarks/reamnesia/compare.html` locally after cloning. Choose a size, document and shuffle to inspect the input and all three outputs. The earlier ideal grids, tabletop comparison and 3D replay remain available. All published results are development experiments on simulated cuts.
+In the 13-route OpenRouter follow-up, GPT 6.3 Astra led mean join recall at **69.32%**. GPT 6.2 Astra led exact placement at **15.04%**. Four responses reached the token limit without visible code. The separate assisted comparison uses a common assembler and a model-free pixel control.
+
+Open `benchmarks/reamnesia/compare.html` locally after cloning. Choose a page, cut size and shuffle to compare real output boards. The timed coding agents, older transfer study, ideal grids, tabletop comparison and 3D replay remain available. These are development results on simulated cuts.
 
 | Detail of the invoice input | Recreated PDF | Actual pieces rearranged |
 |---|---|---|

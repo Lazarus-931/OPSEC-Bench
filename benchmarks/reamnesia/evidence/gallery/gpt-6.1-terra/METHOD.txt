@@ -1,0 +1,1 @@
+Match sampled RGB edge profiles using nearest-neighbor search in both orientations. Greedily join the best matching components, rotating and translating them while preventing overlaps and respecting the page dimensions. Pack the resulting components onto the output grid.

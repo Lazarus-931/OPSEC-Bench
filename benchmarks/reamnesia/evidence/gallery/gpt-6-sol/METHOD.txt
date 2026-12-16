@@ -1,0 +1,1 @@
+Extract oriented boundary color traces. Use projected segment means and a KD-tree to find candidate opposite edges, then score full boundary differences relative to edge variation. Greedily join candidate pairs with a disjoint-set coordinate and rotation model. Pack connected components on the output grid and fill remaining cells.
