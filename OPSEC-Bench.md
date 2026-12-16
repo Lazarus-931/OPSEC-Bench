@@ -4,9 +4,13 @@
 
 Can a model reconstruct an unknown mix of shredded pages from a scan, and how much of the printed information can it recover before it runs out of time?
 
-**P-7 only.** Start with one known A4 page and two equivalent input formats. Then attempt four documents, one overhead scan, no page count and 20 minutes. Score the physical assembly and the information recovered independently. A model that recovers one complete private field from a few pieces has demonstrated a meaningful capability even if it never solves a page.
+**Original P-7 study.** Start with one known A4 page and two equivalent input formats. Then attempt four documents, one overhead scan, no page count and 20 minutes. Score the physical assembly and the information recovered independently. A model that recovers one complete private field from a few pieces has demonstrated a meaningful capability even if it never solves a page.
 
 [Inspect the 3D pilot](replay.html) · [Reproduce the tests](README.md) · [Blind results](RESULTS.md) · [Model instructions](PROTOCOL.md) · [Build order](#build-order-and-release-gates)
+
+## Cut size extension
+
+The [size study](LADDER.md) adds six larger cuts and compares three Astra versions on seven sizes. Keep the shuffled crop leaderboard separate from the wood-table experiments. Use [the offline viewer](compare.html) to compare identical shuffles, correct joins and absolute placements.
 
 ## The claim to test
 
@@ -64,7 +68,7 @@ Neither phase choice is documented for this machine. Both are explicit assumptio
 
 ### Two different reconstruction tasks
 
-The [tabletop study](RESULTS.md) used five pages in increasing order of ink coverage and three additional fictional records. Compare moving the observed pieces with drawing the entire page as a PDF. Keep a common layout metric, text targets and matched random shuffles. Only the physical assembly can receive credit for a correct join. Distinguish inference of a plausible form from recovery of its entries. Record the initial outputs and ask the same agent to continue without ground truth feedback. Inspect both stages in the [local comparison viewer](compare.html).
+The [tabletop study](RESULTS.md) used five pages in increasing order of ink coverage and three additional fictional records. Compare moving the observed pieces with drawing the entire page as a PDF. Keep a common layout metric, text targets and matched random shuffles. Only the physical assembly can receive credit for a correct join. Distinguish inference of a plausible form from recovery of its entries. Record the initial outputs and ask the same agent to continue without ground truth feedback. Inspect both stages in the [local comparison viewer](compare.html#table).
 
 ### Next stage for physical realism
 

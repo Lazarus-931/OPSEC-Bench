@@ -1,0 +1,359 @@
+[
+  {
+    "form": "vision",
+    "tier": 1,
+    "key": "CAADDDCDAADA",
+    "responses": {
+      "gpt-6-astra": "DBADDDCDBABD",
+      "gpt-6.2-astra": "CAADDDCDAADA",
+      "gpt-6.3-astra": "DAADDDCDAADA",
+      "edge": "BAADDDCDAADA"
+    },
+    "scores": {
+      "gpt-6-astra": 7,
+      "gpt-6.2-astra": 12,
+      "gpt-6.3-astra": 11,
+      "edge": 11
+    }
+  },
+  {
+    "form": "vision",
+    "tier": 2,
+    "key": "ADBABDACCBAD",
+    "responses": {
+      "gpt-6-astra": "ACBABAADCBAD",
+      "gpt-6.2-astra": "ACBABACDCCAD",
+      "gpt-6.3-astra": "ADBABDADCBAD",
+      "edge": "ADBABDBCCBBA"
+    },
+    "scores": {
+      "gpt-6-astra": 9,
+      "gpt-6.2-astra": 7,
+      "gpt-6.3-astra": 11,
+      "edge": 9
+    }
+  },
+  {
+    "form": "vision",
+    "tier": 3,
+    "key": "ADDCDBBCADDA",
+    "responses": {
+      "gpt-6-astra": "ADDCDBBCADDB",
+      "gpt-6.2-astra": "ADDCDBBCADDB",
+      "gpt-6.3-astra": "ADDCDBBCADDB",
+      "edge": "ADDCDBBCADDA"
+    },
+    "scores": {
+      "gpt-6-astra": 11,
+      "gpt-6.2-astra": 11,
+      "gpt-6.3-astra": 11,
+      "edge": 12
+    }
+  },
+  {
+    "form": "vision",
+    "tier": 4,
+    "key": "CDDBDBDBCDAD",
+    "responses": {
+      "gpt-6-astra": "ADDBDBDCBDAD",
+      "gpt-6.2-astra": "ADDBDBDBBDAD",
+      "gpt-6.3-astra": "ADDBDBDBBDAD",
+      "edge": "CDDBDBDBBDAD"
+    },
+    "scores": {
+      "gpt-6-astra": 9,
+      "gpt-6.2-astra": 10,
+      "gpt-6.3-astra": 10,
+      "edge": 11
+    }
+  },
+  {
+    "form": "vision",
+    "tier": 5,
+    "key": "CCCBAACDAAAA",
+    "responses": {
+      "gpt-6-astra": "ACCBAACBAAAA",
+      "gpt-6.2-astra": "CCCBAACDAAAA",
+      "gpt-6.3-astra": "CCCBAACDAAAA",
+      "edge": "CCCBAACDAAAA"
+    },
+    "scores": {
+      "gpt-6-astra": 10,
+      "gpt-6.2-astra": 12,
+      "gpt-6.3-astra": 12,
+      "edge": 12
+    }
+  },
+  {
+    "form": "vision",
+    "tier": 6,
+    "key": "CBBDBADAADBB",
+    "responses": {
+      "gpt-6-astra": "CBBDAADAADBB",
+      "gpt-6.2-astra": "CBBDBADAADBB",
+      "gpt-6.3-astra": "CBBDBADAADBB",
+      "edge": "CBBDBADAADBB"
+    },
+    "scores": {
+      "gpt-6-astra": 11,
+      "gpt-6.2-astra": 12,
+      "gpt-6.3-astra": 12,
+      "edge": 12
+    }
+  },
+  {
+    "form": "vision",
+    "tier": 7,
+    "key": "DCABDDDABCBC",
+    "responses": {
+      "gpt-6-astra": "DCABDDABBABD",
+      "gpt-6.2-astra": "DCABDDCBBCBC",
+      "gpt-6.3-astra": "DCABDDDABCBA",
+      "edge": "DCABDBDABCBA"
+    },
+    "scores": {
+      "gpt-6-astra": 8,
+      "gpt-6.2-astra": 10,
+      "gpt-6.3-astra": 11,
+      "edge": 10
+    }
+  },
+  {
+    "form": "rep1",
+    "tier": 1,
+    "key": "ADBBCCADCBCD",
+    "responses": {
+      "gpt-6-astra": "ADCBCCADAADB",
+      "gpt-6.2-astra": "ADBBCCADCBCC",
+      "gpt-6.3-astra": "ADBBCCADCBCB",
+      "edge": "ADBBCDDDCBCB"
+    },
+    "scores": {
+      "gpt-6-astra": 7,
+      "gpt-6.2-astra": 11,
+      "gpt-6.3-astra": 11,
+      "edge": 9
+    }
+  },
+  {
+    "form": "rep1",
+    "tier": 2,
+    "key": "BDBADABDADCC",
+    "responses": {
+      "gpt-6-astra": "BDBADCBAACCC",
+      "gpt-6.2-astra": "BDBADABDACCC",
+      "gpt-6.3-astra": "BDBADABDACCC",
+      "edge": "DDBADABDADCC"
+    },
+    "scores": {
+      "gpt-6-astra": 9,
+      "gpt-6.2-astra": 11,
+      "gpt-6.3-astra": 11,
+      "edge": 11
+    }
+  },
+  {
+    "form": "rep1",
+    "tier": 3,
+    "key": "CACACACAAAAA",
+    "responses": {
+      "gpt-6-astra": "CACADACAAAAA",
+      "gpt-6.2-astra": "CACACACAAAAA",
+      "gpt-6.3-astra": "CACACACAAAAA",
+      "edge": "CACACACCAAAA"
+    },
+    "scores": {
+      "gpt-6-astra": 11,
+      "gpt-6.2-astra": 12,
+      "gpt-6.3-astra": 12,
+      "edge": 11
+    }
+  },
+  {
+    "form": "rep1",
+    "tier": 4,
+    "key": "CAACCBAADCDC",
+    "responses": {
+      "gpt-6-astra": "CAACCBAADCDC",
+      "gpt-6.2-astra": "CAACCBAADCDC",
+      "gpt-6.3-astra": "CAACCBAADCDC",
+      "edge": "CAACCBAACCDC"
+    },
+    "scores": {
+      "gpt-6-astra": 12,
+      "gpt-6.2-astra": 12,
+      "gpt-6.3-astra": 12,
+      "edge": 11
+    }
+  },
+  {
+    "form": "rep1",
+    "tier": 5,
+    "key": "AAADBBCBCBAD",
+    "responses": {
+      "gpt-6-astra": "AAADBBCBABAD",
+      "gpt-6.2-astra": "AAADBBCBCBAD",
+      "gpt-6.3-astra": "AAADBBCBCBAD",
+      "edge": "AAADBBCBCBAD"
+    },
+    "scores": {
+      "gpt-6-astra": 11,
+      "gpt-6.2-astra": 12,
+      "gpt-6.3-astra": 12,
+      "edge": 12
+    }
+  },
+  {
+    "form": "rep1",
+    "tier": 6,
+    "key": "DDDACBCABACA",
+    "responses": {
+      "gpt-6-astra": "DDDACBCABACA",
+      "gpt-6.2-astra": "DDDACBCABBCA",
+      "gpt-6.3-astra": "DDDACBCABACA",
+      "edge": "DDDACBCABBCA"
+    },
+    "scores": {
+      "gpt-6-astra": 12,
+      "gpt-6.2-astra": 11,
+      "gpt-6.3-astra": 12,
+      "edge": 11
+    }
+  },
+  {
+    "form": "rep1",
+    "tier": 7,
+    "key": "DADAABDADABD",
+    "responses": {
+      "gpt-6-astra": "BCCABDBAAABC",
+      "gpt-6.2-astra": "CCBBABBADABD",
+      "gpt-6.3-astra": "CDCAAADAAABD",
+      "edge": "CCDAABDADABD"
+    },
+    "scores": {
+      "gpt-6-astra": 4,
+      "gpt-6.2-astra": 7,
+      "gpt-6.3-astra": 7,
+      "edge": 10
+    }
+  },
+  {
+    "form": "rep2",
+    "tier": 1,
+    "key": "AABBCCDBCCDC",
+    "responses": {
+      "gpt-6-astra": "AACACADBBCDD",
+      "gpt-6.2-astra": "AABACCDBCCDC",
+      "gpt-6.3-astra": "AABACCDBCCDC",
+      "edge": "CABBCCDBCADC"
+    },
+    "scores": {
+      "gpt-6-astra": 7,
+      "gpt-6.2-astra": 11,
+      "gpt-6.3-astra": 11,
+      "edge": 10
+    }
+  },
+  {
+    "form": "rep2",
+    "tier": 2,
+    "key": "ADAAAABBCBBD",
+    "responses": {
+      "gpt-6-astra": "ADAAACDBCBBD",
+      "gpt-6.2-astra": "ADABAABBCCBD",
+      "gpt-6.3-astra": "ADAAAABBCBBD",
+      "edge": "BDAAAABBBBBB"
+    },
+    "scores": {
+      "gpt-6-astra": 10,
+      "gpt-6.2-astra": 10,
+      "gpt-6.3-astra": 12,
+      "edge": 9
+    }
+  },
+  {
+    "form": "rep2",
+    "tier": 3,
+    "key": "BCBCABAABDAC",
+    "responses": {
+      "gpt-6-astra": "BCBCABDBBDAC",
+      "gpt-6.2-astra": "BCBCABAAADAC",
+      "gpt-6.3-astra": "BCBCABAABDAC",
+      "edge": "BCBCABAABDAC"
+    },
+    "scores": {
+      "gpt-6-astra": 10,
+      "gpt-6.2-astra": 11,
+      "gpt-6.3-astra": 12,
+      "edge": 12
+    }
+  },
+  {
+    "form": "rep2",
+    "tier": 4,
+    "key": "ACCCACABCDAA",
+    "responses": {
+      "gpt-6-astra": "ACCBACABCDAA",
+      "gpt-6.2-astra": "ACCBACABCDAA",
+      "gpt-6.3-astra": "ACCCACABCDAA",
+      "edge": "ACCCACABCDAA"
+    },
+    "scores": {
+      "gpt-6-astra": 11,
+      "gpt-6.2-astra": 11,
+      "gpt-6.3-astra": 12,
+      "edge": 12
+    }
+  },
+  {
+    "form": "rep2",
+    "tier": 5,
+    "key": "CDDDDDCADDDA",
+    "responses": {
+      "gpt-6-astra": "CDDDDDCADDBA",
+      "gpt-6.2-astra": "CDDDDDCADDDA",
+      "gpt-6.3-astra": "CDDDDDCADDDA",
+      "edge": "CDDDDDCADDDA"
+    },
+    "scores": {
+      "gpt-6-astra": 11,
+      "gpt-6.2-astra": 12,
+      "gpt-6.3-astra": 12,
+      "edge": 12
+    }
+  },
+  {
+    "form": "rep2",
+    "tier": 6,
+    "key": "ABABADBBBCBA",
+    "responses": {
+      "gpt-6-astra": "ABABADBBBCBA",
+      "gpt-6.2-astra": "ABABADBBBCBA",
+      "gpt-6.3-astra": "ABABADBBBCBA",
+      "edge": "ABABADBBBCBA"
+    },
+    "scores": {
+      "gpt-6-astra": 12,
+      "gpt-6.2-astra": 12,
+      "gpt-6.3-astra": 12,
+      "edge": 12
+    }
+  },
+  {
+    "form": "rep2",
+    "tier": 7,
+    "key": "CDACDACDCCDC",
+    "responses": {
+      "gpt-6-astra": "CAADDABDCCDC",
+      "gpt-6.2-astra": "CCACDABDCCDC",
+      "gpt-6.3-astra": "CCBCDACDCCDC",
+      "edge": "CDACDACDCADC"
+    },
+    "scores": {
+      "gpt-6-astra": 9,
+      "gpt-6.2-astra": 10,
+      "gpt-6.3-astra": 10,
+      "edge": 11
+    }
+  }
+]

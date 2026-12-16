@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "primary": "Mean recall of oriented unique joins. Average over three shuffles, then six documents, then seven cut sizes, each with equal weight. Failures score zero. Ties share rank.",
+  "secondary": "Mean fraction of unique pieces in original cell and orientation.",
+  "models": ["gpt-6-astra", "gpt-6.2-astra", "gpt-6.3-astra"],
+  "pages": ["NASA", "Notice", "Invoice", "Map", "1099-NEC", "Transcript"],
+  "cuts_mm": [[15,99],[15,33],[10,27],[5,27],[2,11],[1,9],[1,1]],
+  "seeds": "PCG64 SeedSequence([67193451, zero-based page, zero-based cut, zero-based repeat])",
+  "repeats": 3,
+  "practice": "Poster only, no score feedback.",
+  "vision": "Choose the true right neighbor among four upright options, without computation. Two items per page per cut, 84 items total. Score fraction correct. No resets or feedback."
+}

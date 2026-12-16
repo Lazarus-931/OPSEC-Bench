@@ -1,0 +1,968 @@
+[
+  {
+    "tier": 1,
+    "sha256": "ed22f2f1a013b3533b9e52edc43c70f5b20c8c2f77174568f827f5cd2a62f709",
+    "cards": [
+      {
+        "page": "Invoice",
+        "anchor": 0,
+        "options": [
+          1,
+          25,
+          3,
+          20
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "Transcript",
+        "anchor": 1,
+        "options": [
+          2,
+          36,
+          6,
+          17
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "Notice",
+        "anchor": 15,
+        "options": [
+          24,
+          16,
+          26,
+          19
+        ],
+        "answer": "B"
+      },
+      {
+        "page": "Invoice",
+        "anchor": 28,
+        "options": [
+          37,
+          29,
+          16,
+          18
+        ],
+        "answer": "B"
+      },
+      {
+        "page": "Transcript",
+        "anchor": 4,
+        "options": [
+          32,
+          26,
+          5,
+          24
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "1099-NEC",
+        "anchor": 5,
+        "options": [
+          21,
+          1,
+          6,
+          19
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "NASA",
+        "anchor": 16,
+        "options": [
+          35,
+          24,
+          31,
+          17
+        ],
+        "answer": "D"
+      },
+      {
+        "page": "Map",
+        "anchor": 25,
+        "options": [
+          22,
+          26,
+          20,
+          2
+        ],
+        "answer": "B"
+      },
+      {
+        "page": "NASA",
+        "anchor": 20,
+        "options": [
+          2,
+          19,
+          21,
+          3
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "1099-NEC",
+        "anchor": 11,
+        "options": [
+          37,
+          4,
+          12,
+          17
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "Map",
+        "anchor": 3,
+        "options": [
+          13,
+          18,
+          7,
+          4
+        ],
+        "answer": "D"
+      },
+      {
+        "page": "Notice",
+        "anchor": 21,
+        "options": [
+          25,
+          18,
+          22,
+          20
+        ],
+        "answer": "C"
+      }
+    ]
+  },
+  {
+    "tier": 2,
+    "sha256": "831524bda9d475f7b26a91d08a88c2dec1dd14f4428790fa6851b84e25d0d7c7",
+    "cards": [
+      {
+        "page": "NASA",
+        "anchor": 21,
+        "options": [
+          22,
+          91,
+          36,
+          101
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "Invoice",
+        "anchor": 3,
+        "options": [
+          93,
+          67,
+          16,
+          4
+        ],
+        "answer": "D"
+      },
+      {
+        "page": "Map",
+        "anchor": 99,
+        "options": [
+          100,
+          44,
+          71,
+          66
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "NASA",
+        "anchor": 74,
+        "options": [
+          75,
+          30,
+          7,
+          3
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "1099-NEC",
+        "anchor": 6,
+        "options": [
+          7,
+          25,
+          24,
+          39
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "Notice",
+        "anchor": 60,
+        "options": [
+          61,
+          65,
+          66,
+          64
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "1099-NEC",
+        "anchor": 37,
+        "options": [
+          50,
+          38,
+          11,
+          36
+        ],
+        "answer": "B"
+      },
+      {
+        "page": "Transcript",
+        "anchor": 37,
+        "options": [
+          121,
+          38,
+          101,
+          95
+        ],
+        "answer": "B"
+      },
+      {
+        "page": "Map",
+        "anchor": 1,
+        "options": [
+          95,
+          113,
+          2,
+          22
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "Invoice",
+        "anchor": 112,
+        "options": [
+          35,
+          113,
+          73,
+          60
+        ],
+        "answer": "B"
+      },
+      {
+        "page": "Notice",
+        "anchor": 45,
+        "options": [
+          63,
+          46,
+          59,
+          49
+        ],
+        "answer": "B"
+      },
+      {
+        "page": "Transcript",
+        "anchor": 70,
+        "options": [
+          67,
+          110,
+          15,
+          71
+        ],
+        "answer": "D"
+      }
+    ]
+  },
+  {
+    "tier": 3,
+    "sha256": "d8797eaa14723f67f347da0caddd7770232fab071d30aab8db66dd5621ee5833",
+    "cards": [
+      {
+        "page": "Transcript",
+        "anchor": 99,
+        "options": [
+          162,
+          100,
+          5,
+          136
+        ],
+        "answer": "B"
+      },
+      {
+        "page": "1099-NEC",
+        "anchor": 56,
+        "options": [
+          34,
+          118,
+          57,
+          71
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "NASA",
+        "anchor": 150,
+        "options": [
+          149,
+          151,
+          145,
+          55
+        ],
+        "answer": "B"
+      },
+      {
+        "page": "Transcript",
+        "anchor": 3,
+        "options": [
+          16,
+          101,
+          4,
+          75
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "Invoice",
+        "anchor": 159,
+        "options": [
+          160,
+          208,
+          49,
+          131
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "NASA",
+        "anchor": 160,
+        "options": [
+          43,
+          161,
+          109,
+          138
+        ],
+        "answer": "B"
+      },
+      {
+        "page": "Map",
+        "anchor": 144,
+        "options": [
+          145,
+          116,
+          216,
+          50
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "Notice",
+        "anchor": 109,
+        "options": [
+          110,
+          122,
+          130,
+          111
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "Notice",
+        "anchor": 115,
+        "options": [
+          118,
+          116,
+          112,
+          87
+        ],
+        "answer": "B"
+      },
+      {
+        "page": "Map",
+        "anchor": 218,
+        "options": [
+          108,
+          6,
+          130,
+          219
+        ],
+        "answer": "D"
+      },
+      {
+        "page": "1099-NEC",
+        "anchor": 75,
+        "options": [
+          76,
+          53,
+          86,
+          11
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "Invoice",
+        "anchor": 133,
+        "options": [
+          206,
+          166,
+          134,
+          109
+        ],
+        "answer": "C"
+      }
+    ]
+  },
+  {
+    "tier": 4,
+    "sha256": "bcbdefa0584c1186e911bbff17a37b3fd29ac73613f0c9d233a3d13f1c319eac",
+    "cards": [
+      {
+        "page": "Transcript",
+        "anchor": 7,
+        "options": [
+          8,
+          73,
+          62,
+          164
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "Invoice",
+        "anchor": 408,
+        "options": [
+          266,
+          329,
+          409,
+          203
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "Map",
+        "anchor": 173,
+        "options": [
+          220,
+          331,
+          174,
+          297
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "NASA",
+        "anchor": 89,
+        "options": [
+          316,
+          345,
+          90,
+          370
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "Map",
+        "anchor": 75,
+        "options": [
+          76,
+          138,
+          370,
+          131
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "Notice",
+        "anchor": 234,
+        "options": [
+          189,
+          174,
+          235,
+          231
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "Invoice",
+        "anchor": 192,
+        "options": [
+          193,
+          359,
+          351,
+          302
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "1099-NEC",
+        "anchor": 112,
+        "options": [
+          153,
+          113,
+          49,
+          105
+        ],
+        "answer": "B"
+      },
+      {
+        "page": "Notice",
+        "anchor": 239,
+        "options": [
+          218,
+          232,
+          240,
+          191
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "NASA",
+        "anchor": 67,
+        "options": [
+          415,
+          134,
+          110,
+          68
+        ],
+        "answer": "D"
+      },
+      {
+        "page": "Transcript",
+        "anchor": 181,
+        "options": [
+          182,
+          110,
+          279,
+          317
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "1099-NEC",
+        "anchor": 94,
+        "options": [
+          95,
+          133,
+          197,
+          16
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "tier": 5,
+    "sha256": "bd6a170cddb42d5ea0a5aa49e58615a6c4062bfc1e11489ff58a673a726ab929",
+    "cards": [
+      {
+        "page": "1099-NEC",
+        "anchor": 1314,
+        "options": [
+          697,
+          565,
+          1315,
+          476
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "1099-NEC",
+        "anchor": 1000,
+        "options": [
+          518,
+          1082,
+          356,
+          1001
+        ],
+        "answer": "D"
+      },
+      {
+        "page": "NASA",
+        "anchor": 664,
+        "options": [
+          1900,
+          610,
+          1451,
+          665
+        ],
+        "answer": "D"
+      },
+      {
+        "page": "Transcript",
+        "anchor": 713,
+        "options": [
+          117,
+          2078,
+          449,
+          714
+        ],
+        "answer": "D"
+      },
+      {
+        "page": "Transcript",
+        "anchor": 236,
+        "options": [
+          505,
+          2028,
+          194,
+          237
+        ],
+        "answer": "D"
+      },
+      {
+        "page": "NASA",
+        "anchor": 983,
+        "options": [
+          1641,
+          2504,
+          643,
+          984
+        ],
+        "answer": "D"
+      },
+      {
+        "page": "Invoice",
+        "anchor": 744,
+        "options": [
+          2092,
+          976,
+          745,
+          2057
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "Map",
+        "anchor": 1024,
+        "options": [
+          1025,
+          2131,
+          2539,
+          621
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "Notice",
+        "anchor": 1412,
+        "options": [
+          1191,
+          1493,
+          1535,
+          1413
+        ],
+        "answer": "D"
+      },
+      {
+        "page": "Invoice",
+        "anchor": 1139,
+        "options": [
+          708,
+          892,
+          1950,
+          1140
+        ],
+        "answer": "D"
+      },
+      {
+        "page": "Notice",
+        "anchor": 1693,
+        "options": [
+          1206,
+          1695,
+          1273,
+          1694
+        ],
+        "answer": "D"
+      },
+      {
+        "page": "Map",
+        "anchor": 324,
+        "options": [
+          325,
+          1936,
+          2670,
+          2196
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "tier": 6,
+    "sha256": "ebd640286100bfbcbe0acbc559ebc004c3e8985cd1509773a5dc47c5dc11dec2",
+    "cards": [
+      {
+        "page": "NASA",
+        "anchor": 1534,
+        "options": [
+          1535,
+          2773,
+          3752,
+          3023
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "NASA",
+        "anchor": 5920,
+        "options": [
+          4360,
+          5921,
+          1928,
+          6268
+        ],
+        "answer": "B"
+      },
+      {
+        "page": "Notice",
+        "anchor": 3487,
+        "options": [
+          3488,
+          3679,
+          3019,
+          3689
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "Transcript",
+        "anchor": 5308,
+        "options": [
+          1917,
+          5309,
+          5647,
+          4264
+        ],
+        "answer": "B"
+      },
+      {
+        "page": "Transcript",
+        "anchor": 1140,
+        "options": [
+          1141,
+          5225,
+          1611,
+          6187
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "1099-NEC",
+        "anchor": 2434,
+        "options": [
+          2018,
+          3202,
+          1608,
+          2435
+        ],
+        "answer": "D"
+      },
+      {
+        "page": "1099-NEC",
+        "anchor": 2004,
+        "options": [
+          1457,
+          2005,
+          2407,
+          6774
+        ],
+        "answer": "B"
+      },
+      {
+        "page": "Map",
+        "anchor": 2459,
+        "options": [
+          4988,
+          2460,
+          6387,
+          5819
+        ],
+        "answer": "B"
+      },
+      {
+        "page": "Invoice",
+        "anchor": 5533,
+        "options": [
+          3200,
+          5534,
+          4061,
+          236
+        ],
+        "answer": "B"
+      },
+      {
+        "page": "Notice",
+        "anchor": 3211,
+        "options": [
+          3686,
+          3496,
+          3212,
+          2772
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "Invoice",
+        "anchor": 2248,
+        "options": [
+          1524,
+          2249,
+          5435,
+          1579
+        ],
+        "answer": "B"
+      },
+      {
+        "page": "Map",
+        "anchor": 4219,
+        "options": [
+          4220,
+          2588,
+          813,
+          1641
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "tier": 7,
+    "sha256": "3cdff42796de07fca189af331810d65edd5187f0f3621820c62625bd1a271288",
+    "cards": [
+      {
+        "page": "1099-NEC",
+        "anchor": 8589,
+        "options": [
+          25885,
+          7823,
+          8590,
+          27483
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "Invoice",
+        "anchor": 17358,
+        "options": [
+          22407,
+          19380,
+          53510,
+          17359
+        ],
+        "answer": "D"
+      },
+      {
+        "page": "Transcript",
+        "anchor": 28933,
+        "options": [
+          28934,
+          10733,
+          51211,
+          7855
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "Notice",
+        "anchor": 37002,
+        "options": [
+          31218,
+          29730,
+          37003,
+          24839
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "Map",
+        "anchor": 11303,
+        "options": [
+          38876,
+          22836,
+          22567,
+          11304
+        ],
+        "answer": "D"
+      },
+      {
+        "page": "NASA",
+        "anchor": 6821,
+        "options": [
+          6822,
+          10355,
+          11269,
+          19857
+        ],
+        "answer": "A"
+      },
+      {
+        "page": "Notice",
+        "anchor": 33110,
+        "options": [
+          36991,
+          33274,
+          33111,
+          33499
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "Invoice",
+        "anchor": 20865,
+        "options": [
+          26731,
+          43765,
+          28419,
+          20866
+        ],
+        "answer": "D"
+      },
+      {
+        "page": "1099-NEC",
+        "anchor": 20047,
+        "options": [
+          23651,
+          25943,
+          20048,
+          19828
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "Transcript",
+        "anchor": 47509,
+        "options": [
+          3735,
+          44025,
+          47510,
+          52865
+        ],
+        "answer": "C"
+      },
+      {
+        "page": "NASA",
+        "anchor": 29427,
+        "options": [
+          51084,
+          50327,
+          50552,
+          29428
+        ],
+        "answer": "D"
+      },
+      {
+        "page": "Map",
+        "anchor": 36197,
+        "options": [
+          47759,
+          36735,
+          36198,
+          14652
+        ],
+        "answer": "C"
+      }
+    ]
+  }
+]

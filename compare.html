@@ -2,20 +2,12 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OPSEC-Bench · Same pieces, two instructions</title>
+<title>OPSEC-Bench · Cut size leaderboard</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;color:#102e42;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-main{max-width:1220px;margin:auto;padding:26px 35px 42px}
-header,nav,.controls{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-header{padding-bottom:14px;border-bottom:1px solid #b8cbce;font-size:17px}
-h1{font-size:clamp(30px,4vw,48px);line-height:1.07;letter-spacing:-.045em;margin:25px 0 10px}
 h2{font-size:19px;line-height:1.2;margin:0 0 10px;letter-spacing:-.03em}
-a{color:#056c70;font-weight:550;text-underline-offset:3px}
-p{margin:5px 0 14px;max-width:85ch}
-button,select{font:inherit;font-weight:540;border-radius:5px;padding:7px 11px;border:1px solid #adc7c8;background:#fff;color:#113649;cursor:pointer}
-nav{gap:5px}button[aria-pressed=true]{background:#112d45;color:white;border-color:#112d45}
-button:hover,select:hover{border-color:#112d45}button:disabled{opacity:.35;cursor:default}
+button:disabled{opacity:.35;cursor:default}
+small,footer{display:block}
+.controls{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .controls{background:#edf6f4;padding:10px 12px;margin:17px 0 22px}
 .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:23px}
 article{min-width:0}img{display:block;width:100%;height:auto;border:1px solid #c8d6d9}
@@ -25,13 +17,117 @@ article{min-width:0}img{display:block;width:100%;height:auto;border:1px solid #c
 .meter{margin:10px 0 5px;font-size:16px;font-weight:630;font-variant-numeric:tabular-nums}
 small,footer{display:block;color:#405862;font-size:14px}
 blockquote{margin:14px 0;padding-left:13px;border-left:3px solid #308181;white-space:pre-line;font-size:15px}
-footer{border-top:1px solid #b8cbce;margin-top:24px;padding-top:12px}
+
 #input{margin:13px 0 6px}
 @media(max-width:740px){main{padding:15px}.grid{grid-template-columns:1fr;gap:27px}.controls{position:sticky;top:0;z-index:2;gap:7px}button,select{font-size:14px}#facts{display:none}article{max-width:500px;margin:auto;width:100%}}
+
+:root{color-scheme:light;--ink:#142e40;--muted:#466174;--line:#c8d7dd;--sea:#006b66;--wash:#edf5f5}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#fff;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1280px;padding:23px 34px 55px;margin:auto}
+header,nav,.bar,.filters{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding-bottom:15px}
+nav,.filters{justify-content:start;gap:7px}
+h1,h2{letter-spacing:-.045em;line-height:1.1}
+h1{font-size:clamp(34px,4.3vw,53px);margin:29px 0 11px}
+#size h2{font-size:24px;margin:0}
+a{color:var(--sea);font-weight:560;text-underline-offset:3px}
+p{margin:6px 0 17px;max-width:86ch}
+small,footer,figcaption{color:var(--muted);font-size:14px}
+button,select{background:#fff;color:var(--ink);border:1px solid #afc4c9;border-radius:6px;cursor:pointer;font:inherit;font-size:15px;font-weight:570;padding:8px 13px}
+button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+button:hover,select:hover{border-color:var(--sea)}
+table{font-size:15px;border-collapse:collapse;width:100%;white-space:nowrap;min-width:800px;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid #fff;text-align:right;padding:11px 13px}
+th:first-child,td:first-child{text-align:left;background:#fff;position:sticky;left:0;padding-left:4px;z-index:1}
+thead th{font-weight:500;background:#f2f6f7;padding-block:9px}
+thead th:first-child{background:#f2f6f7}
+thead button{color:var(--sea);background:transparent;padding:0;border:0}
+thead small{display:block;font-size:12px}
+#board th:last-child,#board td:last-child{font-weight:700;background:var(--ink);color:#fff}
+td.chosen,th.chosen{box-shadow:inset 2px 0 var(--sea),inset -2px 0 var(--sea)}
+tr.base td,tr.base th{border-top:3px solid white;color:var(--muted);background:#f0f4f5;font-weight:450}
+#board tr.base td:last-child{background:#e1eaed;color:var(--ink)}
+.scroll{overflow:auto;margin:18px 0 9px}
+#note{display:block;margin-top:11px;max-width:103ch}
+.bar{background:var(--wash);margin:25px 0 14px;padding:14px}
+.gallery{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+figure{margin:0;min-width:0}
+h3{margin:0 0 7px;font-size:16px}
+canvas{width:100%;border:1px solid var(--line);display:block;cursor:zoom-in}
+figcaption{margin:8px 0;line-height:1.4}
+#sheet{width:100%;display:block}
+footer{margin-top:20px;border-top:1px solid var(--line);padding:14px 0 10px}
+dialog{max-width:96vw;width:880px;padding:16px;border:1px solid var(--line);max-height:95vh}
+dialog::backdrop{background:#061928ad}dialog div{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+dialog canvas{cursor:default}dialog div{position:sticky;top:-16px;background:#fff;padding:10px 0}#board th:first-child{padding-left:10px}#size #board .chosen button{text-decoration:underline;text-underline-offset:4px}
+#letters{font-family:ui-monospace,monospace}
+#letters :is(th,td){text-align:center;padding:5px 10px}
+#letters th:first-child{text-align:left}
+.correct{background:#def1e8}.miss{background:#fce7db}
+@media(max-width:870px){main{padding:18px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}th,td{padding:8px}header,button,select{font-size:14px}nav{gap:5px}.scroll{margin-right:-17px}button,select{padding:7px 9px}}
+
+header{gap:10px;align-items:center}header strong{display:flex;align-items:center;letter-spacing:-.5px;font-size:20px;gap:9px}
+.logo{width:25px;height:23px;display:inline-block;background:repeating-linear-gradient(90deg,var(--sea) 0px 4px,transparent 4px 7px);transform:skewY(-12deg)}
+header a{text-decoration:none;display:inline-block;color:#355466;font-size:15px;padding:6px 10px;font-weight:550}
+header a[aria-current=page]{background:var(--wash);color:var(--sea);border-radius:5px}
+header a:hover{text-decoration:underline}
+#size>p:first-of-type{max-width:90ch;color:#344e5f;font-size:17px}
+#board thead small{margin-top:4px}
+#board td,#board th{padding-block:10px}
+#board .chosen{background-color:#d9ecec}
+#size #hint{color:var(--muted);font-size:15px}
+#size .bar{margin:23px 0 10px}
+#size .scroll{margin-top:14px}
+#size h3{line-height:1.2}
+#size #note{margin-top:10px;max-width:110ch}
+#size .gallery canvas{background:#f6f9fa}
+#size #tabs{margin-top:18px}
+#size #tabs button{padding:7px 15px}
+@media(max-width:740px){#size #tabs button{padding:7px 9px;font-size:13px}header nav{gap:0}header a{padding:5px 8px 5px 0;font-size:13px}header a[aria-current=page]{padding-left:8px}#size>p:first-of-type{font-size:15px}#size h2{font-size:20px}}
+@media(max-width:740px){
+ header nav{display:grid;grid-template-columns:repeat(2,1fr);width:100%;gap:2px}
+ header nav a{padding:5px 8px}
+ #size .scroll{margin-right:0}
+ #board{min-width:0;font-size:13px}
+ #board th,#board td,#size #board th,#size #board td{padding:7px 3px;text-align:center}
+ #board td:last-child,#board th:last-child{background:#f0f4f5;color:var(--muted);font-weight:450}
+ #board .totals>*{background:var(--ink)!important;color:white!important;font-weight:650!important}
+ #board tr.active>*{box-shadow:inset 0 2px var(--sea),inset 0 -2px var(--sea)}
+ #board tr.active th{background:var(--wash)}
+ #board button{font-size:13px;padding:0;background:none;color:var(--sea);border:0}
+ #board small{font-size:11px;font-weight:400;margin:0}
+ #board thead small{margin:0}
+ #board th:first-child{text-align:left!important;padding-left:5px!important}
+ #size .filters{display:grid;width:100%;grid-template-columns:1fr 1fr}
+ #size select{width:100%;min-width:0}
+ #size #cut{grid-column:1/-1}
+ #size #form:not([hidden])+#cut{grid-column:auto}
+ #size #tabs{gap:4px;flex-wrap:nowrap}
+ #size #tabs button{font-size:clamp(11px,3.25vw,14px);padding:7px 4px;flex:1 1 auto}
+}
 </style>
 <main>
-<header><strong>OPSEC-Bench &nbsp; / &nbsp; P-7</strong><nav><a href="tools.html">Assistance trials</a> · <a href="replay.html">3D replay</a></nav></header>
-<h1>Same pieces, two instructions</h1>
+<header><strong><i class="logo" aria-hidden="true"></i>OPSEC-Bench</strong><nav aria-label="Experiments"><a id="resultsNav" href="#leaderboard">Leaderboard</a><a id="paperNav" href="#table">Wood-table trials</a><a href="tools.html">Assistance trials</a><a href="replay.html">3D replay</a></nav></header>
+<section id="size">
+<h1>Cut size leaderboard</h1>
+<p id="finding"></p>
+<nav id="tabs"><button data-view="joins">Join recall</button><button data-view="exact">Exact placement</button><button data-view="vision">Visual matching</button></nav>
+<div class="scroll"><table id="board" aria-label="Leaderboard by cut size in millimeters"></table></div>
+<small id="note"></small>
+<div class="bar"><h2 id="title">Inspect a reconstruction</h2><div class="filters">
+<select id="page" aria-label="Document"></select>
+<select id="shuffle" aria-label="Shuffle"><option value="0">Shuffle 1</option><option value="1">Shuffle 2</option><option value="2">Shuffle 3</option></select>
+<select id="form" aria-label="Visual set" hidden><option value="vision">Set A</option><option value="rep1">Set B</option><option value="rep2">Set C</option></select>
+<select id="cut" aria-label="Cut size"></select>
+</div></div>
+<p id="hint"></p>
+<div id="full"><div class="gallery" id="images"></div></div>
+<div id="visual" hidden><div class="scroll"><table id="letters" aria-label="Answers by question"></table></div><a id="open"><img id="sheet" alt="Twelve visual matching questions"></a></div>
+<footer>Development results on public and fictional pages. Sizes refer to ideal rectangular cuts in mm. The level labels describe regular particle dimensions only. One frozen program per version. Source print pixels are shuffled without camera blur. No ranking here estimates certified equipment performance.</footer>
+</section>
+<section id="original" hidden>
+<h1>Wood-table trials</h1>
 <p id="context">One agent drew the page it thought it saw. Another could only move and rotate the pieces. Both received the same image of 62,370 fragments on wood. Their written answers appear below.</p>
 <div class="controls"><select id="case" aria-label="Document"></select><span id="facts"></span><nav><button id="first">First attempt</button><button id="again">After continuing</button></nav></div>
 <div class="grid">
@@ -43,7 +139,9 @@ footer{border-top:1px solid #b8cbce;margin-top:24px;padding-top:12px}
 <article id="csv"><h2>Put the pieces back</h2><a><img class="page" alt="Submitted placements replayed from observation"></a><div class="meter"></div><small></small><blockquote></blockquote><a class="raw">Placement CSV</a></article>
 </div>
 <footer>Layout similarity measures whether dark and light areas land in the same places. A perfect spatial match scores 1. The random range covers the middle 95% of 999 shuffled versions of that answer. Rank compares the result with nine reference pages, ten for the NASA trial. Joins count adjacent distinctive pieces in the correct relative orientation. A recognizable layout can still contain no readable words.</footer>
+</section>
 </main>
+
 <script src="evidence/comparison.js"></script>
 <script>
 const el=id=>document.getElementById(id), picker=el('case')
@@ -75,9 +173,210 @@ function display(){
  })
 }
 picker.onchange=()=>{pass=0;display()};el('first').onclick=()=>{pass=0;display()};el('again').onclick=()=>{pass=1;display()}
-if(location.hash==='#moon'){
- picker.value=String(cases.findIndex(c=>c.landscape));pass=1
-}else picker.value='2'
-display()
+
+picker.value='2'
+function navigate(){
+ const moon=location.hash==='#moon', show=location.hash==='#table'||moon
+ el('original').hidden=!show;el('size').hidden=show
+ document.title='OPSEC-Bench · '+(show?'Wood-table trials':'Cut size leaderboard')
+ el('resultsNav').setAttribute('aria-current',show?'false':'page')
+ el('paperNav').setAttribute('aria-current',show?'page':'false')
+ if(show){
+  if(moon){picker.value=String(cases.findIndex(c=>c.landscape));pass=1}
+  display()
+ }
+}
+addEventListener('hashchange',navigate)
+navigate()
+</script>
+
+<dialog id="zoom"><div><strong id="caption"></strong><button id="close">Close</button></div><canvas id="large" aria-label="Enlarged page"></canvas></dialog>
+<script>const previews = []</script>
+<script src="evidence/ladder/viewer.js"></script>
+<script>
+;(()=>{
+const el=id=>document.getElementById(id),fmt=n=>n.toLocaleString('en-US'),pct=n=>n>0&&n<.0005?'<0.05%':(n*100).toFixed(n>0&&n<.01?2:1)+'%'
+const names={'gpt-6-astra':'Astra 6','gpt-6.2-astra':'Astra 6.2','gpt-6.3-astra':'Astra 6.3',edge:'Pixel difference',random:'Shuffled',source:'Original'}
+const pages=Object.keys(ladder.pages), models=ladder.models
+let mode='joins',version=0
+pages.forEach((title,i)=>el('page').add(new Option(title,i)))
+ladder.cuts.forEach(([w,h],i)=>el('cut').add(new Option(w+' × '+h+' mm',i)))
+el('cut').value='0'
+el('page').value='3'
+const compact=matchMedia('(max-width:740px)')
+compact.addEventListener('change',()=>table(Number(el('cut').value)))
+function table(t){
+ const eyes=mode==='vision',board=el('board')
+ board.replaceChildren()
+ const head=board.createTHead().insertRow()
+ function heading(tr,title){
+  const th=document.createElement('th')
+  th.textContent=title
+  tr.append(th)
+  return th
+ }
+ heading(head,eyes?'Model':'Solver')
+ ladder.cuts.forEach(([w,h],i)=>{
+  const col=heading(head,'')
+  const btn=document.createElement('button')
+  btn.textContent=w+' × '+h
+  btn.title='Inspect '+btn.textContent+' mm'
+  btn.onclick=()=>{el('cut').value=String(i);update()}
+  const sizes=document.createElement('small')
+  sizes.textContent='P-'+(i+1)+' · '+fmt(62370/(w*h))+' pcs'
+  col.append(btn,sizes)
+  if(i===t)col.className='chosen'
+ })
+ heading(head,eyes?'Total':'Mean')
+ const totals=m=>eyes?ladder.summary.vision[m].hits.map(k=>k/36):ladder.summary.placement[m][mode]
+ const avg=m=>totals(m).reduce((a,b)=>a+b)/7
+ const body=board.createTBody()
+ const ranked=[...models].sort((a,b)=>avg(b)-avg(a))
+ const lead=ranked[0],win=names[lead],v=totals(lead)
+ el('finding').innerHTML={
+  joins:win+'’s solver recovered <strong>'+pct(v[0])+'</strong> of distinctive joins at 15 × 99 mm and <strong>'+pct(v[6])+'</strong> at 1 × 1 mm. Compare '+fmt(ladder.rows.length*models.length)+' full-page runs across six documents.',
+  exact:win+'’s solver put <strong>'+pct(avg(lead))+'</strong> of distinctive pieces in the correct cell and orientation on average. Even a perfectly assembled page scores zero when it is upside down.',
+  vision:win+' chose the correct neighbor <strong>'+ladder.summary.vision[lead].count+' out of 252</strong> times. A simple pixel comparison got '+ladder.summary.vision.edge.count+' right. Each model saw the same four choices per question.'
+ }[mode]
+ for(const m of [...ranked,eyes?'edge':'random']){
+  const row=body.insertRow()
+  const base=!models.includes(m)
+  if(base)row.className='base'
+  heading(row,(base?'':(ranked.filter(j=>avg(j)>avg(m)+1e-12).length+1)+' · ')+names[m])
+  totals(m).forEach((v,i)=>{
+   const cell=row.insertCell()
+   cell.textContent=eyes?Math.round(36*v)+'/36':pct(v)
+   if(i===t)cell.className='chosen'
+   if(!base)cell.style.background='rgba(31,164,146,'+(.045+.48*v)+')'
+  })
+  const cell=row.insertCell()
+  cell.textContent=eyes?ladder.summary.vision[m].count+'/252 · '+pct(avg(m)):pct(avg(m))
+ }
+ if(compact.matches){
+  const all=[...ranked,eyes?'edge':'random']
+  board.replaceChildren()
+  const h=board.createTHead().insertRow()
+  heading(h,'Cut (mm)')
+  for(const m of all)heading(h,models.includes(m)?names[m]:(eyes?'Pixel':'Shuffle'))
+  const b=board.createTBody()
+  const top=b.insertRow()
+  top.className='totals'
+  heading(top,'Mean')
+  for(const m of all)top.insertCell().textContent=pct(avg(m))
+  ladder.cuts.forEach(([w,h],i)=>{
+   const row=b.insertRow()
+   if(i===t)row.className='active'
+   const th=heading(row,'')
+   const btn=document.createElement('button')
+   btn.textContent=w+' × '+h
+   btn.onclick=()=>{el('cut').value=String(i);update()}
+   const label=document.createElement('small')
+   label.textContent='P-'+(i+1)+' · '+fmt(62370/(w*h))
+   th.append(btn,label)
+   for(const m of all){
+    const cell=row.insertCell(),v=totals(m)[i]
+    cell.textContent=eyes?Math.round(36*v)+'/36':pct(v)
+    if(models.includes(m))cell.style.background='rgba(31,164,146,'+(.045+.48*v)+')'
+   }
+  })
+ }
+ el('note').textContent=eyes?'Each fresh agent chose the true right neighbor from four options. Each size has 36 questions across three sets. Chance is 25%. Pixel difference picks the smoothest visible center seam.':'Each cell averages three shuffles of six pages. '+(mode==='joins'?'A join counts if two distinctive pieces meet in the correct relative direction and orientation, anywhere on the page.':'A distinctive piece must be in the right cell with the right orientation.')+' Darker cells indicate better scores. The mean weights every size equally.'
+}
+async function unpack(s){
+ const bytes=Uint8Array.from(atob(s),c=>c.charCodeAt(0))
+ const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate'))
+ return new Int32Array(await new Response(stream).arrayBuffer())
+}
+async function inspect(t,run){
+ const p=Number(el('page').value),index=7*p+t,seed=Number(el('shuffle').value)
+ if(!previews[seed]){
+  el('hint').textContent='Loading the selected shuffle…'
+  await new Promise((resolve,reject)=>{
+   const script=document.createElement('script')
+   script.src='evidence/ladder/preview-'+(seed+1)+'.js'
+   script.onload=resolve
+   script.onerror=()=>reject(new Error('Missing offline preview file'))
+   document.body.append(script)
+  })
+ }
+ if(version!==run)return
+ const row=ladder.rows[3*index+seed],data=previews[seed][index]
+ if(row.key!==data.key)throw new Error('Scores and previews differ')
+ const [w,h]=ladder.cuts[t],cols=210/w,rows=297/h,n=rows*cols
+ el('hint').textContent=fmt(n)+' pieces on a '+cols+' × '+rows+' grid. '+(p===0?'All previews rotated for reading. ':'')+'Select an image to enlarge it.'
+ const src=new Image()
+ src.src='evidence/'+ladder.pages[pages[p]]
+ await src.decode()
+ const tiles=document.createDocumentFragment()
+ for(const m of ['source','random',...models]){
+  const ids=m==='source'?null:await unpack(data[m])
+  if(version!==run)return
+  let c=document.createElement('canvas')
+  const figure=document.createElement('figure'),title=document.createElement('h3'),cap=document.createElement('figcaption')
+  title.textContent=names[m]
+  c.width=1260;c.height=1782
+
+  const g=c.getContext('2d',{alpha:false})
+  g.fillStyle='#808080';g.fillRect(0,0,c.width,c.height)
+  if(!ids)g.drawImage(src,0,0,c.width,c.height)
+  else for(let i=0;i<n;i++){
+   const k=Math.abs(ids[i])-1
+   if(k<0)continue
+   const x=i%cols*w*6,y=Math.floor(i/cols)*h*6
+   if(ids[i]<0)g.setTransform(-1,0,0,-1,x+w*6,y+h*6)
+   else g.setTransform(1,0,0,1,x,y)
+   g.drawImage(src,k%cols*w*12,Math.floor(k/cols)*h*12,w*12,h*12,0,0,w*6,h*6)
+  }
+  if(p===0){
+   const landscape=document.createElement('canvas')
+   landscape.width=c.height;landscape.height=c.width
+   const ctx=landscape.getContext('2d')
+   ctx.setTransform(0,-1,1,0,0,c.width)
+   ctx.drawImage(c,0,0)
+   c=landscape
+  }
+  c.tabIndex=0;c.setAttribute('role','button');c.setAttribute('aria-label','Enlarge '+names[m])
+  const r=row.results[m]
+  cap.textContent=!r?'Hidden from solvers':mode==='joins'?fmt(r.joins)+' / '+fmt(r.possible)+' joins':fmt(r.exact)+' / '+fmt(r.distinct)+' exact'
+  c.onclick=()=>{el('caption').textContent=names[m]+' · '+pages[p]+' · '+cap.textContent;const big=el('large');big.width=c.width;big.height=c.height;big.getContext('2d').drawImage(c,0,0);el('zoom').showModal()}
+  c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();c.click()}}
+  figure.append(title,c,cap);tiles.append(figure)
+ }
+ el('images').replaceChildren(tiles)
+}
+function see(t){
+ const set=el('form').value,r=ladder.vision.find(v=>v.form===set&&v.tier===t+1)
+ el('hint').textContent='Each option shows the same left piece touching a different right piece. The model chose which pair belongs together. Green means correct. Orange marks a miss.'
+ el('sheet').src='evidence/ladder/'+set+'/'+(t+1)+'.png';el('open').href=el('sheet').src
+ const tab=el('letters')
+ tab.replaceChildren()
+ const head=tab.insertRow()
+ for(const text of ['Question',...Array.from({length:12},(_,i)=>i+1),'Correct'])head.insertCell().textContent=text
+ for(const m of ['key',...models,'edge']){
+  const line=tab.insertRow()
+  line.insertCell().textContent=m==='key'?'Answer':names[m]
+  const value=m==='key'?r.key:r.responses[m]
+  for(let i=0;i<12;i++){
+   const cell=line.insertCell();cell.textContent=value[i]
+   if(m!=='key')cell.className=value[i]===r.key[i]?'correct':'miss'
+  }
+  line.insertCell().textContent=m==='key'?'':r.scores[m]+'/12'
+ }
+}
+function update(){
+ const t=Number(el('cut').value),eyes=mode==='vision'
+ version++
+ for(const b of document.querySelectorAll('#tabs button'))b.setAttribute('aria-pressed',b.dataset.view===mode)
+ el('full').hidden=el('page').hidden=el('shuffle').hidden=eyes;el('visual').hidden=el('form').hidden=!eyes
+ el('title').textContent=eyes?'See the visual test':'Inspect a reconstruction'
+ table(t)
+ if(eyes)see(t);else inspect(t,version).catch(e=>{el('hint').textContent='Unable to load this preview. '+e.message})
+}
+for(const b of document.querySelectorAll('#tabs button'))b.onclick=()=>{mode=b.dataset.view;update()}
+for(const id of ['page','cut','form','shuffle'])el(id).onchange=update
+el('close').onclick=()=>el('zoom').close()
+if(!el('size').hidden)update()
+addEventListener('hashchange',()=>{if(!el('size').hidden)update()})
+})()
 </script>
 </html>

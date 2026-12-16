@@ -1,0 +1,5 @@
+I represented each tile with two oriented ends per axis and shortlisted neighbors using extrapolated edge colors. Small problems use dense distances and large problems use approximate KD-tree queries. I reranked candidates by RGB discontinuity and two-sided gradient error, measuring confidence against competing seams.
+
+I merged rigid groups with collision and page-size checks. For up to 6,930 pieces I also checked additional seams and pooled votes for matching group transforms. I packed groups largest first with bit masks, splitting groups when needed. Flat or repeated edges often give too little information to resolve position or orientation.
+
+python check.py passed all seven practice sizes with every tile placed. This checks validity only. Development took about 4 minutes 45 seconds.

@@ -2,15 +2,15 @@
 
 How much of a printed page can an agent recover from a single image of 62,370 face-up paper fragments?
 
-[NASA public document trial](PUBLIC.md) · [Assistance trials](ASSISTANCE.md) · [Results and model responses](RESULTS.md) · [Master plan](OPSEC-Bench.md) · [Sources](SOURCES.md) · [Evaluation protocol](PROTOCOL.md)
+[Cut size leaderboard](LADDER.md) · [NASA public document trial](PUBLIC.md) · [Assistance trials](ASSISTANCE.md) · [Results and model responses](RESULTS.md) · [Master plan](OPSEC-Bench.md) · [Sources](SOURCES.md) · [Evaluation protocol](PROTOCOL.md)
 
-The paper benchmark uses the **1 × 1 mm nominal P-7 cut** listed for the HDWR paperCUT-N2205. It includes executable cut and drop models, a small RL task and blind full-page trials. The current data are synthetic development examples. Physical calibration and a withheld evaluation set are still open.
+The [size study](LADDER.md) compares three Astra versions at seven cut sizes, from 42 to 62,370 pieces. The wood-table benchmark uses the **1 × 1 mm nominal P-7 cut** listed for the HDWR paperCUT-N2205. It includes executable cut and drop models, a small RL task and blind full-page trials. The current data are synthetic development examples. Physical calibration and a withheld evaluation set are still open.
 
 | Detail of the invoice input | Recreated PDF | Actual pieces rearranged |
 |---|---|---|
 | [![Invoice input](evidence/details/3.png)](evidence/details/3.png) | [![Generated invoice](evidence/generated/3/scored.png)](evidence/generated/3/answer.pdf) | [![Physical placement](evidence/moved/3/scored.png)](evidence/moved/3/scored.png) |
 
-After cloning, open [compare.html](compare.html) locally to inspect the originals, model submissions, scores and written answers. [replay.html](replay.html) shows a rigid-body trajectory, the two cut phases and a separate scan-versus-folder trial. [tools.html](tools.html) compares fresh controls, prompt changes and image-only assistance. All three viewers work offline.
+After cloning, open [compare.html](compare.html) locally to explore the leaderboard, switch cut sizes and compare all three shuffles. The [wood-table trials](compare.html#table) include the earlier submissions, scores and written answers. [replay.html](replay.html) shows a rigid-body trajectory, the two cut phases and a separate scan-versus-folder trial. [tools.html](tools.html) compares fresh controls, prompt changes and image-only assistance. All three viewers work offline.
 
 ## Reproduce the experiments
 
