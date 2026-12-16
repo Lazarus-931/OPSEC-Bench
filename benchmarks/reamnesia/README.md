@@ -2,9 +2,11 @@
 
 [Live viewer](https://opsec-bench.pages.dev/) · [Offline viewer](compare.html) · [Study and limitations](STUDY.md) · [Data](evidence/collection/scores.csv) · [Prompt](evidence/edge/TASK.md) · [Original sources](COMMERCIAL.md#four-public-documents) · [Six additional sources](evidence/collection/sources.json)
 
-The release compares 14 model submissions and two controls on 240 shared inputs. Open `compare.html` locally. **Overall** weights each document, cut and draw equally. **This paper and cut** uses just the three trials contributing to one cell. The images always show draw one. Select either page to zoom.
+The release compares 14 model submissions and two controls on 240 shared inputs. Open `compare.html` locally. **Overall** weights each document, cut and draw equally. **This paper and cut** uses just the three trials contributing to one cell. Choose **Strips**, **Crosscuts** or **P-7 only** to compare rules on a group of cuts. Both P-7 sizes also count toward Crosscuts. The images always show draw one.
 
-Choose **Shreds** to see the first shuffle or **Original** to check the result against the scan. **What it saw** opens the text prompt and a replay of a pair of edges. In **Data**, pick a paper and score, then click a result to load that cut and model. The offline viewer needs no account, browser extension or external asset server.
+Choose **Shreds** to see the first shuffle or **Original** to check the result against the scan. **What it saw** opens the text prompt and a replay of a pair of edges. In **Data**, pick a paper and score, then click a result to load that cut and model. Select either image to zoom, then switch between shreds, the original and the reconstruction at the same magnification. On narrow screens, the arrows above the data table step through two cut sizes at a time.
+
+The viewer keeps selections in the current browser history entry. Refreshing restores them. Sharing the [clean site link](https://opsec-bench.pages.dev/) opens the default comparison. Older links still load their saved example. The offline viewer needs no account, browser extension or external asset server.
 
 ## Reproduce the ten-paper comparison
 

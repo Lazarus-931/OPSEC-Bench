@@ -31,6 +31,18 @@ Each row averages 240 trials. The first four development papers account for 96. 
 
 The first thirteen routes supplied their rules before this extension. We kept their four-page outputs and reran their frozen programs on the extra six. Opus 5.5 was added later with the same prompt and limits, then evaluated on all ten. The split is temporal for the original entrants. It is not a blinded holdout. Fable 5.2’s original working rule is included unchanged. DeepSeek V4 Pro reached 4,096 tokens with no visible code. Its single empty submission earns zero on all 240 trials. The other thirteen models and pixel control returned valid boards on every trial.
 
+### Strips and crosscuts
+
+The overall average hides a large difference between strips and crosscuts. These descriptive groups use the same saved trials. The P-7 rows are a subset of the crosscuts. Each percentage is mean join recall.
+
+| Cut group | Trials per rule | Gemini 4 Neon | Pixel difference |
+|---|---:|---:|---:|
+| Strips | 60 | 98.25% | 97.43% |
+| Crosscuts | 180 | 24.33% | 23.45% |
+| P-7 only | 60 | 7.60% | 7.00% |
+
+All perfect placements by model-written rules came from strips. Across 2,340 valid crosscut reconstructions (13 rules × 180 trials), none placed every distinctive piece in the correct cell and orientation. These trials reuse ten pages and one submission per model.
+
 ### By cut size
 
 Each cell averages 30 trials. The assembler only searches horizontally. Strips have a single row, so the drop at the first crosscut also reflects a change in which directions can receive credit.

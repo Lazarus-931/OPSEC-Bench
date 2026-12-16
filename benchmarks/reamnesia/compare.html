@@ -4,14 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>OpSec-Bench</title>
-  <meta name="description" content="Compare fourteen models on ten public documents, from eighteen paper strips to 25,500 fragments.">
+  <meta name="description" content="How much of a shredded page can you recover? Compare 14 model submissions and two controls on 10 documents and 8 simulated cut sizes.">
+  <meta property="og:title" content="OpSec-Bench">
+  <meta property="og:description" content="From 18 strips to 25,500 shreds. Explore what the matching rules recovered, piece by piece.">
+  <meta property="og:image" content="https://opsec-bench.pages.dev/opsec-bench.jpg">
+  <meta property="og:image:alt" content="Opsec Bench">
+  <link rel="canonical" href="https://opsec-bench.pages.dev/">
   <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="collection.css">
 </head>
 <body>
   <a class="skip" href="#viewer">Skip to paper</a>
   <header>
-    <h1><a href="https://github.com/Lazarus-931/OPSEC-Bench" aria-label="OpSec-Bench on GitHub"><img src="opsec-bench.jpg" width="312" height="78" alt="Opsec Bench"></a></h1>
+    <h1><a href="https://github.com/Lazarus-931/OPSEC-Bench" aria-label="OpSec-Bench project and GitHub access" aria-haspopup="dialog"><img src="opsec-bench.jpg" width="312" height="78" alt="Opsec Bench"></a></h1>
   </header>
   <main>
     <div class="exhibit">
@@ -20,13 +25,16 @@
           <h2>Leaderboard</h2>
           <select id="scope" aria-label="Scores to compare">
             <option value="all">Overall</option>
+            <option value="strips">Strips</option>
+            <option value="crosscuts">Crosscuts</option>
+            <option value="p7">P-7 only</option>
             <option value="page">This document</option>
             <option value="cut">This cut size</option>
             <option value="cell">This paper and cut</option>
           </select>
         </div>
         <table id="scores">
-          <thead><tr><th aria-label="Rank">#</th><th>Model</th><th title="Correct neighboring pieces">Joins</th><th title="Correct position and orientation">Exact</th></tr></thead>
+          <thead><tr><th aria-label="Rank">#</th><th>Model</th><th aria-sort="descending" title="Correct neighboring pieces">Joins</th><th title="Correct position and orientation">Exact</th></tr></thead>
           <tbody></tbody>
           <tbody id="controls"></tbody>
         </table>
@@ -58,7 +66,7 @@
             <figcaption class="artist"><img id="family" width="18" height="18" alt=""><select id="artist" aria-label="Matching rule"></select></figcaption>
           </figure>
         </div>
-        <p id="notice" role="alert" hidden></p>
+        <p id="notice" role="alert" hidden>Couldn’t load this paper. <button id="retry">Try again</button></p>
         <div class="control">
           <label for="cut">Cut size</label><select id="cut"></select>
           <span id="pieces"></span>
@@ -78,7 +86,14 @@
         <select id="slice" aria-label="Filter cut scores by document"><option value="all">All documents</option></select>
         <select id="metric" aria-label="Score metric"><option value="joins">Join recall</option><option value="exact">Exact placement</option></select>
       </div>
-      <p id="matrixNote"></p>
+      <div class="matrix-intro">
+        <p id="matrixNote"></p>
+        <div class="cut-pages browse" role="group" aria-label="Shown cut sizes">
+          <button id="backCuts" aria-label="Previous two cuts">‹</button>
+          <span id="range" aria-live="polite"></span>
+          <button id="moreCuts" aria-label="Next two cuts">›</button>
+        </div>
+      </div>
       <div class="wide" tabindex="0" role="region" aria-label="Score matrix"><table id="matrix"></table></div>
     </section>
     <section id="details" aria-labelledby="detailHeading">
@@ -94,45 +109,76 @@
         </div>
         <section aria-labelledby="inputsTitle">
           <h3 id="inputsTitle">What did the function see?</h3>
-          <p id="inputDescription"></p>
-          <div class="sample">
-            <div class="pair"><canvas id="leftEdge" width="2" height="50"></canvas><canvas id="rightEdge" width="2" height="50"></canvas></div>
-            <div class="samples">
-              <div class="readout"><span>Left piece</span><span>Right piece</span></div>
-              <div id="darkness" aria-live="polite"></div>
-              <label for="line" id="scanline"></label>
-              <input type="range" min="1" max="50" value="1" id="line">
-              <p>Each number is one pixel. Zero is white and one is black. Drag to inspect another row.</p>
+          <p id="edgeStatus">Loading edge pixels…</p>
+          <div id="exampleEdges" hidden>
+            <p id="inputDescription"></p>
+            <div class="sample">
+              <div class="pair"><canvas id="leftEdge" width="2" height="50"></canvas><canvas id="rightEdge" width="2" height="50"></canvas></div>
+              <div class="samples">
+                <div class="readout"><span>Left piece</span><span>Right piece</span></div>
+                <div id="darkness" aria-live="polite"></div>
+                <label for="line" id="scanline"></label>
+                <input type="range" min="1" max="50" value="1" id="line">
+                <p>Each number is one pixel. Zero is white and one is black. Drag to inspect another row.</p>
+              </div>
             </div>
+            <p id="sampleContext"></p>
+            <p id="inputMeta"></p>
           </div>
-          <p id="sampleContext"></p>
-          <p id="inputMeta"></p>
         </section>
       </div>
       <div class="notes">
         <section>
-          <h3>How close did it get?</h3>
+          <h3 id="scoring">How close did it get?</h3>
           <p><strong>Joins</strong> counts the share of original neighbors that still fit together, both across and down. <strong>Exact</strong> counts the share of pieces in the right spot, right side up. Rebuild a whole page upside down and you get 100% on joins and 0% on exact placement.</p>
           <p>We skip pieces that look identical, even after a half turn. Leave a distinctive piece out and its joins still count against you.</p>
-          <p>We checked each shuffle against its saved hash and counted every score twice, once from the finished layout and once by looking up where each piece went.</p>
+          <h3>Did anyone put a whole page back together?</h3>
+          <p>Yes, with strips. Across <strong>2,340 valid crosscut reconstructions</strong> from 13 model-written rules, none placed every distinctive piece correctly. The program only searches for neighbors left to right. Crosscuts also need the right neighbors above and below.</p>
         </section>
         <section>
           <h3>How did we keep it fair?</h3>
-          <p>We shuffled each paper three times at each cut size. Every rule got those same 240 inputs. We always show the first shuffle. All three count equally, and we rank by joins before rounding.</p>
+          <p>We used the same three shuffles for each paper and cut size. The viewer always shows the first. The leaderboard averages all three, weights each paper and cut equally, and ranks by joins before rounding.</p>
           <p id="failures"></p>
-          <p>The sizes come from real cutters. We simulated clean cuts with white padding at the page edges. We didn’t test bent, torn or overlapping scraps.</p>
+          <p>Each model wrote one answer. The 240 trials measure how that answer performed. Small gaps could change if we asked the models again.</p>
+          <p>The dimensions come from cutter manuals. We simulated straight cuts with white padding at page boundaries, which can give away edges. Results apply to these digital cuts. We haven’t validated them against physical shreds.</p>
         </section>
       </div>
       <footer class="links">
         <a href="evidence/collection/scores.csv" download>All scores ↓</a>
         <a href="https://uk.hsm.eu/en/content/download/5452/file/UK_HSM-Product%20overview_OT_2026_W22392_view.pdf#page=44">HSM catalog ↗</a>
         <a href="https://www.lion-jimuki.co.jp/ja/support/s_product/manual-dl/S3a-1/main/0/teaserItems1/0/tableContents/00/multiFileUpload20/link/220704_kiwamiF6_F16-guide.pdf#page=15">Lion manual ↗</a>
-        <a href="https://github.com/Lazarus-931/OPSEC-Bench">GitHub ↗</a>
+        <a href="https://github.com/Lazarus-931/OPSEC-Bench" aria-haspopup="dialog">Project &amp; GitHub</a>
       </footer>
     </section>
   </main>
+  <dialog id="access" aria-labelledby="accessTitle">
+    <form method="dialog"><h2 id="accessTitle"></h2><button>Close</button></form>
+    <section id="ruleInfo">
+      <p>Take the two facing columns. Subtract the darkness values in each row, square the difference, then average over all rows. A lower value means a closer match.</p>
+      <pre>mean((left_edge − right_edge)²)</pre>
+      <p id="exampleCost"></p>
+    </section>
+    <section id="studyInfo">
+      <p>Each model wrote one matching rule. We ran those rules and two controls on the same shuffled pieces. The public data includes the input hashes and counts behind every score.</p>
+      <p>To check a score, divide correct joins by eligible joins for each trial, then average those fractions. For exact placement, divide correctly placed pieces by distinctive pieces.</p>
+    </section>
+    <p>The GitHub repository is private. You can inspect the scores here without signing in.</p>
+    <footer class="links">
+      <a href="evidence/collection/scores.csv" download>Download scores ↓</a>
+      <a id="repositoryLink" target="_blank" rel="noopener noreferrer">GitHub (private) ↗</a>
+    </footer>
+  </dialog>
   <dialog id="zoom" aria-labelledby="title">
-    <div><span id="title"></span><button id="pixels">Actual pixels</button><button id="close">Close</button></div>
+    <div>
+      <span id="title"></span>
+      <select id="zoomMode" aria-label="Enlarged view">
+        <option value="shreds">Shreds</option>
+        <option value="original">Original</option>
+        <option value="recovered">Reconstruction</option>
+      </select>
+      <button id="pixels">Actual pixels</button>
+      <button id="close">Close</button>
+    </div>
     <canvas id="large"></canvas>
   </dialog>
   <noscript>Enable JavaScript to inspect the archived layouts or download the CSV above.</noscript>

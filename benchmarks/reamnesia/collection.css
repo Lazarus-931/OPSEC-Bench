@@ -37,14 +37,13 @@ select:hover, .browse button:hover {border-color: #9aaeca; color: var(--blue)}
 :focus-visible {outline: 2px solid var(--blue); outline-offset: 2px}
 .skip {position: fixed; top: -100px; padding: 10px; background: white; z-index: 10}
 .skip:focus {top: 8px}
-header, .heading, .toolbar, .browse, .control, .caption, .links, .detail-tools, dialog div {display: flex; align-items: center; gap: 14px}
+header, .heading, .toolbar, .browse, .control, .caption, .links, .detail-tools, #zoom div {display: flex; align-items: center; gap: 14px}
 header {justify-content: center; padding: 9px 0 14px}
 h1 {line-height: 0}
 h1 a, h1 img {display: block}
 h1 img {max-width: 100%; height: auto; filter: contrast(1.04)}
 .exhibit {display: grid; grid-template-columns: minmax(390px,1fr) minmax(0,1.36fr); gap: var(--space)}
-.toolbar,.heading {min-height: 37px; justify-content: space-between}
-.toolbar,.heading {margin-bottom: 16px}
+.toolbar,.heading {min-height: 37px; justify-content: space-between; margin-bottom: 16px}
 .actions {display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; color: var(--quiet); font-size: 13px; margin-top: 12px}
 .actions > a {display: inline-flex; align-items: center; gap: 6px; margin-left: auto; font-weight: 600}
 .credit a {margin-left: 6px; white-space: nowrap}
@@ -80,14 +79,20 @@ h1 img {max-width: 100%; height: auto; filter: contrast(1.04)}
   padding: 4.4% 4% 2.2%; border: 1px solid #dae1eb; border-radius: 14px;
   background: radial-gradient(#cbd4df 0.7px,transparent 0.9px) center/13px 13px #edf1f6;
 }
-.view {width: 100%; display: block; cursor: zoom-in}
+.view {position: relative; width: 100%; display: block; cursor: zoom-in}
 .view canvas {
-  display: block; margin: auto; width: min(85%,17.65vw,258px); height: auto;
+  display: block; margin: auto; width: min(85%,17.65vw,258px); height: auto; aspect-ratio: var(--sheet);
   box-shadow: 0 0 0 1px #25395113,0 1px 2px #23344c1a,0 5px 14px -4px #2f426a38;
   background: white; transition: box-shadow .18s;
 }
 .view:hover canvas {box-shadow: 0 0 0 1px #7698d1,0 6px 17px -2px #24375833}
-.stage[aria-busy=true] canvas {visibility: hidden}
+.stage[aria-busy=true] .view, .unavailable .view {cursor: default}
+.stage[aria-busy=true].new-sheet .view::after, .unavailable .view::after {
+  position: absolute; inset: 0; display: grid; place-items: center;
+  background: #fff; color: var(--quiet); font-size: 13px; content: "Loading…";
+}
+.unavailable .view::after {content: "Unavailable"}
+.stage[aria-busy=true]:not(.new-sheet) #recovered {opacity: .45}
 figcaption {display: flex; align-items: center; justify-content: center; margin-top: 15px; min-height: 34px; font-size: 13px}
 .modes {width: fit-content; margin-inline: auto; padding: 3px; border-radius: 9px; background: #dce4ee}
 .modes button {padding: 4px 13px; border-radius: 6px; color: #47586f; font-weight: 620}
@@ -99,7 +104,8 @@ figcaption {display: flex; align-items: center; justify-content: center; margin-
 }
 #artist {font-size: 14px; font-weight: 680; max-width: calc(100% - 24px); text-align: center; text-align-last: center}
 .artist img,#scores img {flex: none}
-#notice {color: #802720; padding: 12px}
+#notice {color: #802720; padding-block: 12px}
+#retry {color: var(--blue); font-weight: 650; margin-left: 6px}
 .control {margin-top: 16px; gap: 10px; font-size: 15px; font-weight: 680}
 #cut {font-size: inherit; color: var(--blue); font-weight: 660}
 #pieces {margin-left: auto; font-size: 14px}
@@ -150,6 +156,7 @@ tbody th {font-weight: 560}
 .notes + .notes {border-top: 1px solid var(--line); padding-top: 24px}
 .notes p {max-width: 68ch}
 .notes p + p {margin-top: 10px}
+.notes p + h3 {margin-top: 20px}
 .notes strong {color: var(--ink)}
 .prompt {margin: 10px 0 22px}
 summary {cursor: pointer; display: inline-block; font-weight: 550; color: var(--blue); font-size: 14px}
@@ -168,20 +175,33 @@ pre {white-space: pre-wrap; overflow-wrap: anywhere; background: #edf1f7; color:
 #line {display: block; width: 100%; margin: 3px 0 6px; accent-color: var(--blue); cursor: pointer}
 .detail-tools {flex-wrap: wrap; margin-bottom: 10px}
 .detail-tools h2 {margin: 0 auto 0 0}
-#matrixNote {font-size: 14px; color: var(--quiet); margin-bottom: 14px}
+.matrix-intro {display: flex; align-items: center; gap: 10px; justify-content: space-between; margin-bottom: 14px}
+#matrixNote {font-size: 14px; color: var(--quiet)}
+.cut-pages {display: none}
+.cut-pages button {font-size: 23px; line-height: 1; padding-bottom: 3px}
+.cut-pages button:disabled {opacity: .38; cursor: default}
+#matrix thead th {font-weight: 650; color: var(--ink); vertical-align: bottom}
+#matrix thead span {display: block; font-weight: 490; font-size: 12px; color: var(--quiet); margin-bottom: 2px}
 footer.links {margin-top: 32px}
 #matrix img {vertical-align: middle; margin-right: 7px}
 .wide {overflow: auto; border-radius: 9px; border: 1px solid var(--line)}
-#matrix {min-width: 930px}
+#matrix {min-width: 900px}
 #matrix td:not(:has(button)) {padding: 9px 10px}
 #matrix tr>*:first-child {position: sticky; left: 0; background: white; z-index: 1}
-#matrix td {padding: 0}
-#matrix button {width: 100%; padding: 10px; text-align: right; background: rgba(46,84,169,var(--density))}
+#matrix td {padding: 0; height: 1px}
+#matrix button {display: block; width: 100%; height: 100%; padding: 10px; text-align: right; background: rgba(46,84,169,var(--density))}
 #matrix button:hover {box-shadow: inset 0 0 0 1px var(--blue)}
 #matrix button[aria-current=true] {background: var(--blue); color: white}
-dialog {background: #e9edf2; color: var(--ink); width: 90vw; max-width: 1100px; padding: 0 16px 16px; border: 0; overflow: auto}
+body:has(dialog[open]) {overflow: hidden}
+dialog {border-radius: 12px; background: #e9edf2; color: var(--ink); width: 90vw; max-width: 1100px; padding: 0 16px 16px; border: 0; overflow: auto}
 dialog::backdrop {background: #0a1732ad}
-dialog div {position: sticky; left: 0; top: 0; padding: 12px 0; flex-wrap: wrap; background: #e9edf2}
+#access {max-width: 480px; background: white; padding: 24px}
+#access form {display: flex; align-items: center; justify-content: space-between; gap: 12px}
+#access p {margin-top: 14px; color: var(--quiet); font-size: 14px}
+#access pre {margin: 14px 0; border-radius: 7px}
+#access footer {justify-content: space-between; border-top: 1px solid var(--line); margin-top: 20px; padding-top: 16px}
+#zoomMode {max-width: 45%}
+#zoom div {position: sticky; left: 0; top: 0; padding: 12px 0; flex-wrap: wrap; background: #e9edf2}
 dialog button {color: var(--blue); font-weight: 550}
 #title {margin-right: auto; font-weight: 600}
 #large {display: block; width: 100%}
@@ -227,6 +247,26 @@ dialog.native #large {width: auto; max-width: none}
   .notes p {max-width: none}
   .ticks button {font-size: 12px}
 }
+@media(min-width:741px) and (max-width:1040px) {
+  #matrix {min-width: 0; font-size: 12px}
+  #matrix tr>*:first-child {white-space: normal; width: 22%}
+  #matrix th,#matrix td:not(:has(button)),#matrix button {padding-inline: 4px}
+  #matrix thead th {font-size: 11px}
+}
+@media(max-width:740px) {
+  .cut-pages {display: flex; gap: 7px; font-size: 12px}
+  #matrixNote {font-size: 12px}
+  #matrix {min-width: 0; table-layout: fixed; font-size: 13px}
+  #matrix tr>*:first-child {width: 51%; white-space: normal; padding: 10px 8px}
+  #matrix td:not(:has(button)), #matrix th, #matrix button {padding-inline: 7px}
+  #matrix button {padding-block: 12px}
+  #matrix td {background: #f7f9fc}
+  #matrix img {width: 15px; height: 15px; margin-right: 5px}
+  #matrix thead th {font-size: 12px; white-space: normal}
+  #zoom div {gap: 10px; font-size: 13px; justify-content: space-between}
+  #title {width: 100%}
+  #zoomMode {max-width: calc(100% - 136px); padding-inline: 5px 19px; background-position: right 3px center; font-size: 12px}
+}
 @media(max-width:600px) {
   body {padding: 0 16px 32px; font-size: 14px}
   header {padding: 9px 0 15px}
@@ -265,13 +305,14 @@ dialog.native #large {width: auto; max-width: none}
   #scores tr>* {padding: 9px 4px}
   #scores tr>*:first-child {width: 24px}
   #scores thead th {font-size: 12px}
-  #matrix {font-size: 13px}
-  #matrix tr>*:first-child {max-width: 120px; white-space: normal}
   .detail-tools {gap: 9px}
   .detail-tools h2 {width: 100%}
   .detail-tools select {max-width: 100%}
 }
 @media(max-width:360px) {
   .heading select {max-width: 45%}
-  #scores {font-size: 12px}
+  #scores,#matrix {font-size: 12px}
+  #matrix tr>*:first-child {padding-inline: 5px}
+  #matrix thead th {padding-inline: 4px; font-size: 11px}
+  #access {padding: 16px}
 }

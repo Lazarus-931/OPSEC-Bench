@@ -74,6 +74,21 @@ class CollectionTest(unittest.TestCase):
             },
         )
 
+    def test_perfect_reconstructions_by_cut_type(self):
+        cuts = {cut.sku: cut for cut in cutters.CUTS}
+        participants = set(MODELS) - {"mse"}
+        with (ROOT / "scores.csv").open() as stream:
+            trials = [
+                r for r in csv.DictReader(stream)
+                if r["solver"] in participants and r["status"] == "valid"
+            ]
+        crosscuts = [r for r in trials if cuts[r["sku"]].pitch is not None]
+        self.assertEqual(len({r["solver"] for r in crosscuts}), 13)
+        self.assertEqual(len(crosscuts), 2340)
+        perfect = [r for r in trials if int(r["exact"]) == int(r["distinct"])]
+        self.assertTrue(perfect)
+        self.assertTrue(all(cuts[r["sku"]].pitch is None for r in perfect))
+
     def test_published_images_are_first_draws(self):
         with ExitStack() as stack:
             _, archives = combine(stack)
@@ -124,6 +139,7 @@ class CollectionTest(unittest.TestCase):
         html = (BASE / "compare.html").read_text()
         self.assertIn("<title>OpSec-Bench</title>", html)
         self.assertIn('href="https://github.com/Lazarus-931/OPSEC-Bench"', html)
+        self.assertIn('rel="canonical" href="https://opsec-bench.pages.dev/"', html)
         self.assertIn('id="shreds"', html)
         self.assertLess(html.index('id="leaderboard"'), html.index('id="viewer"'))
         self.assertLess(html.index('id="data"'), html.index('id="details"'))
