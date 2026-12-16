@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reamnesia · Assistance trials</title>
+<style>
+:root{--navy:#102e42;--teal:#066a69;--wash:#ebf5f3;--border:#c7d9d8;--quiet:#425d6b}
+*{box-sizing:border-box}
+body{font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--navy);margin:0}
+main{max-width:1190px;padding:24px 32px 66px;margin:auto}
+header,nav,.control{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+header{border-bottom:1px solid var(--border);padding-bottom:15px}nav{gap:6px;justify-content:flex-start}
+h1{letter-spacing:-.05em;line-height:1.03;font-size:clamp(32px,4vw,50px);margin:28px 0 14px}h2{font-size:24px;letter-spacing:-.03em;margin:0}
+p{margin:6px 0 14px;max-width:85ch}a{font-weight:550;color:var(--teal);text-underline-offset:3px}
+button,select{border:1px solid #acc8c6;padding:7px 11px;border-radius:5px;font:inherit;font-size:15px;font-weight:550;color:var(--navy);background:white;cursor:pointer;max-width:100%}
+button:hover,select:hover{border-color:var(--navy)}button[aria-pressed=true]{background:var(--navy);color:white}
+.control{margin:16px 0 18px;background:var(--wash);padding:12px}
+small,footer{color:var(--quiet);font-size:14px;display:block}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+th,td{padding:7px 10px;border-bottom:1px solid #dce7e6}th:first-child,td:first-child{text-align:left;padding-left:2px}
+thead th{font-size:14px;color:var(--quiet);font-weight:500}th{font-weight:540}
+td:last-child{width:18%;padding-right:1px}.track{background:#eff4f5;height:8px;width:100%;display:block}.track b{display:block;background:var(--teal);height:100%}
+tr.ref td,tr.ref th{background:#f0f6f6}
+tr.machine th{font-weight:430;color:#405e6b}tr.machine b{background:#8aa6b0}
+.foot{margin:12px 0 24px}
+.figures{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}figure{margin:0;min-width:0}
+figcaption{height:47px;display:flex;align-items:center}img{border:1px solid var(--border);display:block;aspect-ratio:210 / 297;width:100%;object-fit:contain}
+.stats{font-size:15px;font-variant-numeric:tabular-nums;margin:12px 0 5px;font-weight:600}
+blockquote{margin:12px 0;padding-left:13px;border-left:3px solid #308181;white-space:pre-line;font-size:15px}
+footer{margin-top:30px;padding-top:12px;border-top:1px solid var(--border)}
+@media(max-width:760px){main{padding:16px}td,th{font-size:14px;padding:6px}
+.figures{grid-template-columns:1fr;gap:8px}figure{width:100%;max-width:465px;margin:auto}button,select{font-size:14px}
+.control{gap:6px}.scroll{margin-right:-16px}header{font-size:14px}.track{min-width:85px}
+tr>*:first-child{position:sticky;left:0;background:white;box-shadow:1px 0 #dce7e6}tr.ref th{background:#f0f6f6}}
+</style>
+<main>
+<header><strong>Reamnesia &nbsp; / &nbsp; P-7</strong><nav><a href="compare.html#moon">NASA trial</a> · <a href="compare.html">Leaderboard</a> · <a href="compare.html#table">Wood-table trials</a> · <a href="replay.html">3D replay</a></nav></header>
+<h1>What helps a model reassemble paper?</h1>
+<p>Every agent received the same scattered pieces for a given page. The tools estimated angles, compared edges or counted colors from the images. Only the evaluator saw the originals.</p>
+<nav><button id="main">Five documents</button><button id="records">Three records</button><button id="pdf">Redrawn PDFs</button></nav>
+<div class="control"><h2 id="metric"></h2><span id="denominator"></span></div>
+<div class="scroll"><table><thead></thead><tbody></tbody></table></div>
+<small class="foot" id="note"></small>
+<div class="control"><h2>Inspect the attempts</h2><select aria-label="Document" id="paper"></select></div>
+<div class="figures">
+<figure><figcaption><strong>Hidden original</strong></figcaption><a id="original"><img alt="Original document"></a><div class="stats" id="possible"></div><a id="crop">View input detail</a></figure>
+<figure id="left"><figcaption><select aria-label="Left arm"></select></figcaption><a><img alt="First reconstruction"></a><div class="stats"></div><blockquote></blockquote><a class="file"></a></figure>
+<figure id="right"><figcaption><select aria-label="Right arm"></select></figcaption><a><img alt="Second reconstruction"></a><div class="stats"></div><blockquote></blockquote><a class="file"></a></figure>
+</div>
+<footer>All times are requested agent budgets. Preprocessing is additional. One attempt per condition, no estimate of model variance. Gray areas in an assembly are unplaced cells. Some agents packed disconnected fragments into rows to inspect local fits. These positions are speculative. PDF answers may contain guesses.</footer>
+</main>
+<script src="evidence/tools/scores.js"></script>
+<script>
+const el=id=>document.getElementById(id),q=s=>document.querySelector(s),fmt=n=>n.toLocaleString('en-US')
+let group,rows,labels,isPdf
+function change(active){
+ group=active;isPdf=active==='pdf'
+ for(const id of ['main','records','pdf'])el(id).setAttribute('aria-pressed',active===id)
+ const data=active==='records'?experiments.records:experiments.main
+ labels=data[0].points.map(p=>p.page)
+ rows=isPdf?experiments.pdf.map((points,i)=>({method:i?'Crops + color inventory':'Original Astra',points,total:points.reduce((a,p)=>a+p.similarity,0)/points.length})):data
+ const max=Math.max(...rows.map(r=>r.total))
+ el('metric').textContent=isPdf?'Layout similarity':'Correct distinctive joins'
+ el('denominator').textContent=isPdf?'Mean across five documents':fmt(rows[0].possible)+' possible joins'
+ const header=q('thead'),body=q('tbody')
+ header.replaceChildren();body.replaceChildren()
+ const tr=header.insertRow()
+ for(const label of ['Method',...labels,isPdf?'Mean':'Total',isPdf?'Fields':'Recall',...(isPdf?[]:['vs fresh control']),'Relative to best']){
+  const cell=document.createElement('th');cell.textContent=label;tr.append(cell)
+ }
+ rows.forEach((arm,i)=>{
+  const tr=body.insertRow()
+  tr.className=i===0?'ref':arm.points[0].base?'':'machine'
+  const head=document.createElement('th');head.textContent=arm.method;tr.append(head)
+  for(const p of arm.points)tr.insertCell().textContent=isPdf?p.similarity.toFixed(3):fmt(p.joins)
+  tr.insertCell().textContent=isPdf?arm.total.toFixed(3):fmt(arm.total)
+  tr.insertCell().textContent=isPdf?arm.points.reduce((s,p)=>s+p.hits,0)+'/15':(100*arm.total/arm.possible).toFixed(2)+'%'
+  if(!isPdf)tr.insertCell().textContent=(arm.total/rows[1].total).toFixed(2)+'×'
+  const bar=document.createElement('span');bar.className='track'
+  const width=document.createElement('b');width.style.width=(100*arm.total/max)+'%';bar.append(width);tr.insertCell().append(bar)
+ })
+ el('note').textContent=isPdf?'Similarity compares the position of printed areas. A score of 1 means the centered ink maps agree perfectly. A recognizable layout can contain incorrect text.':'Teal bars represent agents. Gray bars represent the tools running alone. A pair counts when both pieces are unique under rotation and meet with the correct relative orientation. '+(group==='main'?'* The deskew agent reported a possible brief CPU limit overrun.':'† The original agent had a second attempt at center detection.')
+ const picker=el('paper')
+ picker.replaceChildren(...labels.map((l,i)=>new Option(l,i)))
+ picker.value=group==='records'?'1':'4'
+ picker.onchange=render
+ for(const [j,id] of ['left','right'].entries()){
+  const sel=q('#'+id+' select')
+  sel.replaceChildren(...rows.flatMap((a,i)=>a.points[0].base?[new Option(a.method,i)]:[]))
+  sel.selectedIndex=isPdf?j:j?(group==='main'?4:2):1
+  sel.onchange=render
+ }
+ render()
+}
+function render(){
+ const k=Number(el('paper').value),record=group==='records'
+ el('original').href='evidence/'+(record?'records':'tabletop')+'/prints/'+(k+1)+'.png'
+ q('#original img').src=el('original').href
+ el('crop').href='evidence/details/'+(k+1+(record?5:0))+'.png'
+ el('possible').textContent=isPdf?'3 target fields':fmt(rows[0].points[k].possible)+' possible joins'
+ for(let id of ['left','right']){
+  const part=s=>q('#'+id+' '+s)
+  const obj=rows[Number(part('select').value)].points[k]
+  part('a').href=obj.base+'/scored.png';part('img').src=part('a').href
+  part('.stats').textContent=isPdf?'Similarity '+obj.similarity.toFixed(3)+' · Rank '+obj.rank+'/9 · '+obj.hits+'/3 fields':fmt(obj.joins)+' joins · '+fmt(obj.largest)+' in largest group · '+obj.fields+'/3 fields'
+  if(!isPdf)part('.stats').textContent+=' · '+fmt(obj.exact)+' exact placements of unique pieces'
+  part('blockquote').textContent=obj.text
+  part('.file').textContent=isPdf?'Generated PDF':'Placement CSV'
+  part('.file').href=obj.base+(isPdf?'/answer.pdf':'/answer.csv')
+ }
+}
+for(let id of ['main','records','pdf'])el(id).onclick=()=>change(id)
+change('main')
+</script>
+</html>

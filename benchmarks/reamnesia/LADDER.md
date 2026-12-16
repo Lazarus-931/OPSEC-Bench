@@ -1,8 +1,10 @@
-# OPSEC-Bench · Cut size leaderboard
+# Reamnesia · Ideal grid controls
+
+These controls use dimensions that divide A4 exactly. The [commercial comparison](COMMERCIAL.md) uses product specifications and accounts for edge fragments.
 
 **Astra 6.3’s program led at all seven cut sizes.** It recovered 82.3% of distinctive joins at 15 × 99 mm, 59.9% at 5 × 27 mm and 9.1% at 1 × 1 mm. Its average exact placement rate was 2.83%. A solver can put neighboring pieces together and still have the entire document upside down.
 
-[Offline viewer](compare.html) · [Protocol](evidence/ladder/protocol.json) · [Full results](evidence/ladder/summary.json) · [Per-run scores](evidence/ladder/trials/scores.json) · [Visual responses](evidence/ladder/visual.json)
+[Offline viewer](compare.html#ideal) · [Protocol](evidence/ladder/protocol.json) · [Full results](evidence/ladder/summary.json) · [Per-run scores](evidence/ladder/trials/scores.json) · [Visual responses](evidence/ladder/visual.json)
 
 ## Full-page assembly
 

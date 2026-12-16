@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reamnesia · P-7 test bench</title>
+<style>
+:root{color-scheme:light;--ink:#112d45;--teal:#046d71;--rule:#bfd1d0;--sky:#eaf4f2;--sun:#ff8755}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 "Avenir Next",Avenir,system-ui,sans-serif}main{max-width:1140px;margin:auto;padding:35px 36px 72px}
+header,nav,.line,.controls{display:flex;align-items:center;justify-content:space-between;gap:16px}header{padding-bottom:20px;border-bottom:1px solid var(--rule)}
+h1{font-size:24px;letter-spacing:-1px;margin:0}h1 span{font-weight:400;color:var(--teal)}h2{font-size:clamp(29px,4vw,46px);font-weight:620;letter-spacing:-1.8px;line-height:1.1;margin:38px 0 11px}
+p{margin:0 0 18px;max-width:74ch}a{color:var(--teal);font-weight:600}button{background:#fff;border:1px solid var(--rule);color:var(--ink);font:600 15px/1.2 inherit;font-family:inherit;font-size:15px;padding:9px 15px;cursor:pointer;border-radius:6px}
+button[aria-pressed="true"],button:hover,#play{background:var(--ink);border-color:var(--ink);color:white}button:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.controls{margin:17px 0 10px}.controls input{flex:1;min-width:0;accent-color:var(--teal)}output{min-width:65px;text-align:right;font-variant-numeric:tabular-nums}
+.stage{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:white}.stage figure{background:var(--sky);position:relative}.stage canvas{display:block;width:100%;height:auto}
+figure{margin:0}figcaption{font-size:14px}figure>figcaption{padding:12px 15px;color:#24485a}.note{color:#3b5766;font-size:14px}
+#play{min-width:95px}nav{justify-content:flex-start;gap:7px;flex-wrap:wrap}.prints{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}.prints img{display:block;width:100%;height:auto;border:1px solid var(--rule)}.prints figcaption{padding:8px 0}
+canvas{max-width:100%}section+section{margin-top:40px;border-top:1px solid var(--rule)}#cuts{display:block;background:var(--sky);margin-top:12px;width:100%}
+@media(max-width:680px){main{padding:18px 15px}h1{font-size:19px}header a{font-size:13px}.stage,.prints{grid-template-columns:1fr 1fr}.stage{grid-template-columns:1fr}.line{display:block}nav{margin-top:8px}.controls{gap:8px}button{font-size:14px;padding:8px 11px}h2{margin-top:25px}#play{min-width:75px}}
+</style>
+<main>
+<header><h1>Reamnesia <span>/ P-7</span></h1><nav><a href="compare.html">Leaderboard</a><a href="compare.html#table">Table trials</a><a href="OPSEC-Bench.md">Master plan</a></nav></header>
+<section>
+<h2>One square millimeter in free fall</h2>
+<p>Follow a single simulated fragment as it tumbles onto a flat tray. The left camera follows its center. The height trace shows when it lands.</p>
+<div class="stage">
+<figure><canvas id="drop" width="900" height="480" aria-label="Rotating paper chip in an orthographic camera"></canvas><figcaption>Magnified 3D pose · front in orange, reverse in ivory</figcaption></figure>
+<figure><canvas id="plot" width="900" height="480" aria-label="Height above the tray versus simulated time"></canvas><figcaption>Center height in millimeters · sampled every 4 ms</figcaption></figure>
+</div>
+<div class="controls"><button id="play">Play</button><input type="range" id="time" min="0" max="150" value="12" aria-label="Simulation frame"><output id="stamp"></output></div>
+<p class="note">MuJoCo rigid body · 1 × 1 × 0.12 mm · slow motion. Thickness and release are modeling choices. The particle moves independently in this test.</p>
+</section>
+<section>
+<h2>Where the cutter leaves a seam</h2>
+<div class="line"><p>Same 24 × 5 mm area of the synthetic print. Shift the neighboring lane’s first cut to see how it changes the matching problem.</p>
+<nav><button id="straight" aria-pressed="true">Aligned</button><button id="offset" aria-pressed="false">Staggered</button></nav></div>
+<canvas id="cuts" width="1440" height="300" aria-label="Close-up of 1 millimeter lanes and transverse cuts"></canvas>
+<p class="note" id="count" aria-live="polite"></p>
+</section>
+<section>
+<h2>One page, two blind attempts</h2>
+<p>Both agents saw the same shuffled pixels. Open any panel at full resolution to compare submitted layouts with the source.</p>
+<div class="prints">
+<figure><a href="evidence/challenge/original.png"><img src="evidence/challenge/original.png" alt="Source artwork"></a><figcaption>Source PDF</figcaption></figure>
+<figure><a href="evidence/challenge/scan.png"><img src="evidence/challenge/scan.png" alt="Shuffled tray"></a><figcaption>62,370 fragments</figcaption></figure>
+<figure><a href="evidence/scan/scored.png"><img src="evidence/scan/scored.png" alt="Reconstructed layout from one image"></a><figcaption>Astra · scan · 9.3% of distinctive joins</figcaption></figure>
+<figure><a href="evidence/tiles/scored.png"><img src="evidence/tiles/scored.png" alt="Reconstructed layout from individual images"></a><figcaption>Astra · folder · 34.9% of distinctive joins</figcaption></figure>
+</div>
+</section>
+</main>
+<script src="evidence/frames.js"></script>
+<script>
+const by=id=>document.getElementById(id), time=by('time'),play=by('play'),drop=by('drop').getContext('2d'),plot=by('plot').getContext('2d')
+let playing=false, start=0, stagger=false
+function path(c, points,fill,stroke,width=1){
+ c.beginPath();points.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y))
+ if(fill){c.closePath();c.fillStyle=fill;c.fill()}
+ if(stroke){c.strokeStyle=stroke;c.lineWidth=width;c.stroke()}
+}
+function draw(){
+ let n=Number(time.value),f=trajectory[n];by('stamp').value=n*4+' ms'
+ const project=([x,y,z])=>[450+279*(.8*x-.6*y),230-279*(.36*x+.48*y+.8*z),.48*x+.64*y-.6*z]
+ let pts=[]
+ for(let z of [-.06,.06])for(let [x,y] of [[-.5,-.5],[.5,-.5],[.5,.5],[-.5,.5]]){
+   pts.push(project([3,6,9].map(i=>x*f[i]+y*f[i+1]+z*f[i+2])))
+ }
+ drop.fillStyle='#112d45'; drop.fillRect(0,0,900,480)
+ for(let j=-6;j<=6;j++){path(drop,[[0,45*j+245],[900,45*j+245]],null,'#22425b');path(drop,[[450+j*86,0],[450+j*86,480]],null,'#22425b')}
+ let faces=[[0,1,2,3,'#fff4d6'],[4,5,6,7,'#ff8755'],[0,1,5,4,'#ddb790'],[1,2,6,5,'#e1c8ac'],[2,3,7,6,'#ceb695'],[3,0,4,7,'#a89781']]
+ let depth=a=>a.slice(0,4).reduce((s,i)=>s+pts[i][2],0)
+ faces.sort((a,b)=>depth(b)-depth(a)).forEach(a=>path(drop,a.slice(0,4).map(i=>pts[i]),a[4],'#112d45',2))
+ plot.clearRect(0,0,900,480);plot.font='23px Avenir, sans-serif';plot.fillStyle='#26475e'
+ let x=i=>92+i*4.9,y=v=>398-7.3*v
+ for(let j=0;j<=50;j+=10){path(plot,[[92,y(j)],[827,y(j)]],null,'#b6d1d1',1);plot.fillText(j,42,y(j)+7)}
+ for(let j=0;j<=150;j+=25)plot.fillText(j*4,x(j)-13,441)
+ path(plot,trajectory.map((r,i)=>[x(i),y(r[2])]),null,'#067772',5)
+ path(plot,[[x(n),30],[x(n),406]],null,'#112d45',2)
+ plot.beginPath();plot.arc(x(n),y(f[2]),10,0,2*Math.PI);plot.fillStyle='#cf5224';plot.fill()
+ plot.fillStyle='#112d45';plot.font='bold 36px Avenir,sans-serif';plot.fillText(f[2].toFixed(2)+' mm',606,86)
+}
+function pause(){playing=false;play.textContent=Number(time.value)===150?'Replay':'Play'}
+function tick(t){if(!playing)return;time.value=Math.floor((t-start)/34);draw();if(+time.value<150)requestAnimationFrame(tick);else pause()}
+play.onclick=()=>{if(playing){pause();return}if(+time.value===150)time.value=0;playing=true;start=performance.now()-34*Number(time.value);play.textContent='Pause';requestAnimationFrame(tick)}
+time.oninput=()=>{pause();draw()}
+const original=new Image()
+function cuts(){
+ let ctx=by('cuts').getContext('2d')
+ ctx.imageSmoothingEnabled=false;ctx.drawImage(original,1140,1790,288,60,0,0,1440,300)
+ for(let j=0;j<24;j++)for(let row=-1;row<5;row++){
+   let t=row*60+(stagger?(j%5)*12:0)
+   ctx.lineWidth=3;ctx.strokeStyle='#112d45';ctx.strokeRect(j*60,t,60,60)
+   ctx.lineWidth=1;ctx.strokeStyle='#fff';ctx.strokeRect(j*60,t,60,60)
+ }
+ by('count').textContent=stagger?'0.2 mm phase advance per lane · 62,538 pieces per A4 sheet including clipped ends.':'Zero phase advance · 62,370 pieces per A4 sheet.'
+ by('straight').setAttribute('aria-pressed',!stagger);by('offset').setAttribute('aria-pressed',stagger)
+}
+by('straight').onclick=()=>{stagger=false;cuts()};by('offset').onclick=()=>{stagger=true;cuts()}
+original.onload=cuts;original.src='evidence/challenge/original.png';draw()
+</script>
+</html>
