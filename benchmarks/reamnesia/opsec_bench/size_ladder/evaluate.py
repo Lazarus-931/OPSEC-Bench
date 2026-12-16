@@ -89,7 +89,11 @@ def run(program, tiles, shape):
             return None, {
                 "status": "process_error",
                 "code": result.returncode,
-                "detail": log[-1][:250] if log else "",
+                "detail": log[-1]
+                .replace(str(folder.resolve()) + "/", "")
+                .replace(str(folder) + "/", "")[:250]
+                if log
+                else "",
             }
         cpu, peak = log[-1].split()
         board = np.frombuffer(result.stdout, dtype="<i4").reshape(shape)

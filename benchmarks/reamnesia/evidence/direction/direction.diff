@@ -1,0 +1,26 @@
+--- original
++++ reversed
+@@ -39,7 +39,7 @@
+     if len(ids) < 2:
+         return None
+     f = _features(e)
+-    tree = cKDTree(f[ids], leafsize=20)
++    tree = cKDTree(_features(e[:, ::-1])[ids], leafsize=20)
+     k = min(len(ids), 24 if n < 3000 else (12 if n < 18000 else 8))
+     best = np.full(n, np.inf, np.float32)
+     second = best.copy()
+@@ -50,11 +50,11 @@
+         s = ids[st:st+batch]
+         _, ind = tree.query(f[s], k=k, eps=.8 if n > 16000 else .35)
+         t = ids[ind] ^ 1
+-        d = e[s, None] - e[t ^ 1]
+-        grad = g[s, None] - g[t ^ 1]
++        d = e[s, None] - e[t ^ 1, ::-1]
++        grad = g[s, None] - g[t ^ 1, ::-1]
+         err = np.mean(np.abs(d), axis=(2, 3))
+         # The two inward derivatives have opposite signs on a smooth join.
+-        bend = np.mean(np.abs(g[s, None] + g[t ^ 1]), axis=(2, 3))
++        bend = np.mean(np.abs(g[s, None] + g[t ^ 1, ::-1]), axis=(2, 3))
+         rough = np.mean(np.abs(grad), axis=(2, 3))
+         err = (err + .19*bend) / (2.7 + .49*(ink[s, None]+ink[t ^ 1]) + .10*rough)
+         err[(s[:, None]//2) == (t//2)] = np.inf
