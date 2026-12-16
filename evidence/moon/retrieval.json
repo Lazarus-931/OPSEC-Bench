@@ -1,0 +1,21 @@
+[
+  {
+    "type": "Earth's Moon",
+    "centers": 62370,
+    "exact_centers": 62370,
+    "max_angle_error": 9.589225,
+    "p95_angle_error": 3.909224,
+    "possible": 26272,
+    "queries": 58164,
+    "raw": {
+      "1": 1175,
+      "4": 2270,
+      "16": 3889
+    },
+    "learned": {
+      "1": 1719,
+      "4": 2926,
+      "16": 3889
+    }
+  }
+]

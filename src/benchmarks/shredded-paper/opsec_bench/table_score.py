@@ -12,7 +12,7 @@ from scipy.spatial import cKDTree
 
 from .challenge import HEIGHT, PX, WIDTH, N, layout
 from .score import adjacency, field_hits, unique_mask
-from .tabletop import SUITES, scatter
+from .tabletop import PRINT_FOLDERS, SUITES, scatter
 
 MAX_CENTER_ERROR = 2
 ANGLE_LIMITS = (5, 10, 15)
@@ -99,11 +99,7 @@ def evaluate(page, record, scene, submissions, suite="series"):
     degrees = np.degrees(rng.uniform(-np.pi, np.pi, N))
     source = scene / "prints" / f"{page}.png"
     if not source.is_file():
-        source = (
-            Path("evidence")
-            / ("tabletop" if suite == "series" else "records")
-            / "prints"
-        ) / f"{page}.png"
+        source = (Path("evidence") / PRINT_FOLDERS[suite] / "prints") / f"{page}.png"
     original = np.asarray(Image.open(source).convert("RGB"))
     if hashlib.sha256(original.tobytes()).hexdigest() != record["source_rgb_sha256"]:
         raise ValueError("Source print changed")

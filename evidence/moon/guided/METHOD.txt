@@ -1,0 +1,9 @@
+Started at approximately 00:26:31 UTC by the local clock. Used only the supplied observation and its derived arrays. No ground truth.
+
+net.py learns a two-hidden-layer neural classifier on horizontal and vertical cuts through the centers of observed tiles. Negatives are nearby alternatives in extrapolated edge intensity. cycle2.py combines the new scores with the supplied raw and learned scores, checks reciprocal preferences and boosts compatible four-edge cycles. solve.py greedily merges proposed pairs with quarter-turn rotations, rejecting overlaps and high-error incidental seams.
+
+details.py makes a contact sheet of repeated ink patterns. I estimated the reading orientation of selected shapes by eye. final.py uses nearest-template distances and stroke-direction statistics to vote on the orientation of each group, then rotates into the clockwise portrait feed frame. It uses groups of at most six to limit cascading errors. The 5,457 groups are packed centrally for submission. Absolute positions and adjacency across groups are arbitrary. Blank and unmatched tiles are omitted. The 20,203 placements are hypotheses, not a measured recovery count.
+
+review.py renders a more selective set for inspection and checks the CSV header, uniqueness of both coordinate pairs, destination bounds and degree ranges. fragment.png enlarges one tentative fragment, with gray marking missing pieces. All checks passed.
+
+Finished at 00:30:03 UTC. Elapsed approximately 212 seconds.

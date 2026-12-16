@@ -8,7 +8,7 @@ import numpy as np
 from PIL import Image
 
 from .challenge import HEIGHT, PX, WIDTH, N
-from .tabletop import SUITES
+from .tabletop import PRINT_FOLDERS, SUITES
 
 ROOT = Path("evidence")
 SEED = 49903
@@ -32,10 +32,12 @@ def read(path):
         return descriptor(np.asarray(image.convert("RGB")))
 
 
-def gallery():
+def gallery(*, include_moon=False):
     sources = {"Poster": read(ROOT / "challenge/original.png")}
     for suite, spec in SUITES.items():
-        folder = "tabletop" if suite == "series" else "records"
+        if suite == "moon" and not include_moon:
+            continue
+        folder = PRINT_FOLDERS[suite]
         for i, (name, _) in enumerate(spec.PAGES, 1):
             sources[name] = read(ROOT / folder / "prints" / f"{i}.png")
     return sources
@@ -64,19 +66,27 @@ def search(query, target, sources, draws=DRAWS):
     }
 
 
-def compare(roots):
-    sources = gallery()
+def compare(roots, suite=None):
+    sources = gallery(include_moon=suite == "moon")
     result = {"seed": SEED, "permutations_per_query": DRAWS, "cells": N, "runs": {}}
     for root in roots:
         if root.name in result["runs"]:
             raise ValueError("Each submission needs a unique directory name")
-        if (root / "scored.png").exists():
+        if suite is None and (root / "scored.png").exists():
             tasks = [("Poster", root)]
         else:
             folders = sorted(
                 p for p in root.iterdir() if p.is_dir() and p.name.isdigit()
             )
-            spec = next(s for s in SUITES.values() if len(s.PAGES) == len(folders))
+            options = [suite] if suite else ["series", "records"]
+            matches = [
+                SUITES[k] for k in options if len(SUITES[k].PAGES) == len(folders)
+            ]
+            if len(matches) != 1:
+                raise ValueError(
+                    "Unknown submission suite. Set --suite for single-page trials."
+                )
+            spec = matches[0]
             tasks = [(row[0], root / str(i)) for i, row in enumerate(spec.PAGES, 1)]
         result["runs"][root.name] = [
             search(read(folder / "scored.png"), name, sources) for name, folder in tasks
@@ -87,5 +97,6 @@ def compare(roots):
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("submissions", nargs="+", type=Path)
+    cli.add_argument("--suite", choices=SUITES)
     args = cli.parse_args()
-    print(json.dumps(compare(args.submissions), indent=2))
+    print(json.dumps(compare(args.submissions, args.suite), indent=2))

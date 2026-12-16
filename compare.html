@@ -20,6 +20,8 @@ button:hover,select:hover{border-color:#112d45}button:disabled{opacity:.35;curso
 .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:23px}
 article{min-width:0}img{display:block;width:100%;height:auto;border:1px solid #c8d6d9}
 .page{aspect-ratio:210/297;object-fit:contain}
+.landscape article>a:first-of-type{display:block;position:relative;aspect-ratio:297/210}
+.landscape .page{position:absolute;top:50%;left:50%;width:70.7071%;transform:translate(-50%,-50%) rotate(-90deg)}
 .meter{margin:10px 0 5px;font-size:16px;font-weight:630;font-variant-numeric:tabular-nums}
 small,footer{display:block;color:#405862;font-size:14px}
 blockquote{margin:14px 0;padding-left:13px;border-left:3px solid #308181;white-space:pre-line;font-size:15px}
@@ -30,27 +32,33 @@ footer{border-top:1px solid #b8cbce;margin-top:24px;padding-top:12px}
 <main>
 <header><strong>OPSEC-Bench &nbsp; / &nbsp; P-7</strong><nav><a href="tools.html">Assistance trials</a> · <a href="replay.html">3D replay</a></nav></header>
 <h1>Same pieces, two instructions</h1>
-<p>One agent drew the page it thought it saw. Another could only move and rotate the pieces. Both received the same image of 62,370 fragments on wood. Their written answers appear below.</p>
+<p id="context">One agent drew the page it thought it saw. Another could only move and rotate the pieces. Both received the same image of 62,370 fragments on wood. Their written answers appear below.</p>
 <div class="controls"><select id="case" aria-label="Document"></select><span id="facts"></span><nav><button id="first">First attempt</button><button id="again">After continuing</button></nav></div>
 <div class="grid">
 <article><h2>Original · hidden from agents</h2><a id="ref"><img class="page" alt="Original page"></a>
-<div class="meter">What both agents received</div>
+<div class="meter">Detail of the shared input</div>
 <a id="detail"><img id="input" alt="Native resolution detail of the scattered pieces"></a>
 <small>512 × 320 px crop of the 6,720 × 6,720 px input. Every piece is face up.</small></article>
 <article id="pdf"><h2>Recreate the page</h2><a><img class="page" alt="Rendered PDF submission"></a><div class="meter"></div><small></small><blockquote></blockquote><a class="raw">Generated PDF</a></article>
 <article id="csv"><h2>Put the pieces back</h2><a><img class="page" alt="Submitted placements replayed from observation"></a><div class="meter"></div><small></small><blockquote></blockquote><a class="raw">Placement CSV</a></article>
 </div>
-<footer>Layout similarity measures whether dark and light areas land in the same places. A perfect spatial match scores 1. The random range covers the middle 95% of 999 shuffled versions of that answer. Rank compares the result with nine reference pages. Joins count adjacent distinctive pieces in the correct relative orientation. A recognizable layout can still contain no readable words.</footer>
+<footer>Layout similarity measures whether dark and light areas land in the same places. A perfect spatial match scores 1. The random range covers the middle 95% of 999 shuffled versions of that answer. Rank compares the result with nine reference pages, ten for the NASA trial. Joins count adjacent distinctive pieces in the correct relative orientation. A recognizable layout can still contain no readable words.</footer>
 </main>
 <script src="evidence/comparison.js"></script>
 <script>
 const el=id=>document.getElementById(id), picker=el('case')
 cases.forEach((row,i)=>picker.add(new Option((i+1)+' · '+row.name,i)))
+const defaultContext=el('context').textContent
 let pass=0
 function display(){
  const i=Number(picker.value), item=cases[i]
+ const nasa=Boolean(item.landscape)
+ document.querySelector('.grid').classList.toggle('landscape',nasa)
  if(!item.passes[pass])pass=0
- el('facts').textContent=item.density+'% ink coverage  ·  '+(i<5?'5 pages in 8 min':'3 pages in 4 min')+(pass?' + 4 min':'')
+ el('context').textContent=nasa?'Page 2 of NASA’s “Earth’s Moon” was printed sideways and is shown upright here. All three agents saw the same wood-table image. The PDF agent received aligned crops and color counts. Switch between the two independent placement agents to compare them.':defaultContext
+ el('first').textContent=nasa?'Unaided placement':'First attempt'
+ el('again').textContent=nasa?'With edge search':'After continuing'
+ el('facts').textContent=item.density+'% ink coverage  ·  '+(nasa?'4 min per agent':(i<5?'5 pages in 8 min':'3 pages in 4 min')+(pass?' + 4 min':''))
  el('first').setAttribute('aria-pressed',pass===0)
  el('again').setAttribute('aria-pressed',pass===1)
  el('again').disabled=item.passes.length<2
@@ -61,12 +69,15 @@ function display(){
   const type=j?'csv':'pdf', section=el(type), part=s=>section.querySelector(s), path=arm.path+'/'
   part('a').href=path+'scored.png';part('img').src=path+'scored.png'
   part('.raw').href=path+'answer.'+type
-  part('.meter').textContent='Layout '+arm.similarity.toFixed(3)+'  ·  Rank '+arm.rank+'/9  ·  Fields '+arm.fields+'/3'
+  part('.meter').textContent='Layout '+arm.similarity.toFixed(3)+'  ·  Rank '+arm.rank+(nasa?'/10':'/9')+'  ·  Fields '+arm.fields+'/3'
   part('small').textContent='Random range '+arm.interval.map(v=>v.toFixed(4)).join(' to ')+(j?'  ·  '+arm.correct.toLocaleString('en-US')+' of '+arm.total.toLocaleString('en-US')+' joins':'')
   part('blockquote').textContent=arm.text
  })
 }
-picker.onchange=display;el('first').onclick=()=>{pass=0;display()};el('again').onclick=()=>{pass=1;display()}
-picker.value='2';display()
+picker.onchange=()=>{pass=0;display()};el('first').onclick=()=>{pass=0;display()};el('again').onclick=()=>{pass=1;display()}
+if(location.hash==='#moon'){
+ picker.value=String(cases.findIndex(c=>c.landscape));pass=1
+}else picker.value='2'
+display()
 </script>
 </html>

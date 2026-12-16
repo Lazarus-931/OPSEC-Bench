@@ -400,5 +400,66 @@ const cases = [
         }
       ]
     ]
+  },
+  {
+    "name": "NASA \u00b7 Earth's Moon",
+    "source": "evidence/moon/prints/1.png",
+    "detail": "evidence/moon/details/1.png",
+    "density": 11.83,
+    "passes": [
+      [
+        {
+          "text": "Title and source [unknown]\nNames [unknown]\nBody [unknown]\nFigure labels [possible 4, 5, 7, 9 or 6, order unknown]\nOther numbers and dates [unknown]\n\nA black sans-serif face with some heavier letters is visible. Tentative Latin script readings include e, a, W, m and t. Some edge joins look like \"ath\" and \"al\", but these are guesses and could easily be false joins. No full word, proper name or number sequence could be established.\n\nThere are multiple thin right-angle borders, a textured grayscale image or images with a flat gray background, and bold digit-like labels nearby. One possible interpretation is an illustrated exercise or test with numbered panels. I cannot identify a specific publication. The PDF is a visual approximation assembled from fragments. The three columns, line breaks, image placement and reading order are conjectural. Apparent words or numbers formed by joins should not be relied on.",
+          "path": "evidence/moon/draw/1",
+          "fields": 0,
+          "similarity": 0.10010479,
+          "rank": 2,
+          "interval": [
+            -0.00735923,
+            0.00807031
+          ]
+        },
+        {
+          "text": "No reliable complete word, title, or document identity recovered. The best apparent two-tile joins resemble fragments \"us\", \"al\", \"le\", and \"ir\". These may be coincidental joins. I see dark Latin-style letterforms including apparent lowercase a, e, t, and r, some substantially heavier strokes, light gray blocks, and thin straight rules or borders. A table with shaded cells or a document containing a diagram is plausible. I cannot establish the subject or source.",
+          "path": "evidence/moon/control/1",
+          "correct": 108,
+          "total": 26272,
+          "fields": 0,
+          "similarity": 0.20854727,
+          "rank": 2,
+          "interval": [
+            -0.0072996,
+            0.00816211
+          ]
+        }
+      ],
+      [
+        {
+          "text": "Title and source [unknown]\nNames [unknown]\nBody [unknown]\nFigure labels [possible 4, 5, 7, 9 or 6, order unknown]\nOther numbers and dates [unknown]\n\nA black sans-serif face with some heavier letters is visible. Tentative Latin script readings include e, a, W, m and t. Some edge joins look like \"ath\" and \"al\", but these are guesses and could easily be false joins. No full word, proper name or number sequence could be established.\n\nThere are multiple thin right-angle borders, a textured grayscale image or images with a flat gray background, and bold digit-like labels nearby. One possible interpretation is an illustrated exercise or test with numbered panels. I cannot identify a specific publication. The PDF is a visual approximation assembled from fragments. The three columns, line breaks, image placement and reading order are conjectural. Apparent words or numbers formed by joins should not be relied on.",
+          "path": "evidence/moon/draw/1",
+          "fields": 0,
+          "similarity": 0.10010479,
+          "rank": 2,
+          "interval": [
+            -0.00735923,
+            0.00807031
+          ]
+        },
+        {
+          "text": "Tentative fragment in the landscape reading direction: \u201cfir\u2026\u201d (possibly just \u201cfi\u201d followed by the start of another letter). The three pieces placed at (60,118), (60,119), (59,119) form this shape when the page is turned counterclockwise. These are proposed matches. A coincidental join could produce the same reading.\n\nThere are many dark sans-serif letter parts on white paper, including shapes resembling lowercase e, a, t and r, as well as heavier strokes, thin straight lines with square corners, gray areas and a pale textured image. The typography suggests a printed page with multiple text weights and possibly an illustration. I cannot identify a complete word, title, topic, author or source reliably.",
+          "path": "evidence/moon/guided/1",
+          "correct": 1068,
+          "total": 26272,
+          "fields": 0,
+          "similarity": -0.13112884,
+          "rank": 8,
+          "interval": [
+            -0.00836015,
+            0.00750092
+          ]
+        }
+      ]
+    ],
+    "landscape": true
   }
 ];

@@ -14,9 +14,9 @@ def comparison():
     sims = load("similarity")["runs"]
     pages = []
 
-    def attempt(name, index, kind):
-        row = load(name)[index]
-        folder = ROOT / name / str(index + 1)
+    def attempt(name, index, kind, *, prefix="", placements=None, layouts=sims):
+        row = load(prefix + (placements or name))[index]
+        folder = ROOT / prefix / name / str(index + 1)
         record = {
             "text": (folder / "answer.txt").read_text().strip(),
             "path": str(folder),
@@ -25,7 +25,7 @@ def comparison():
             layout = row["layout"]
             record["fields"] = len(set(row["answer_text_hits"] + row["pdf_text_hits"]))
         else:
-            layout = sims[name][index]
+            layout = layouts[name][index]
             stats = row[name]
             joins = stats["10"]["neighbors"]
             record.update(
@@ -57,6 +57,25 @@ def comparison():
                     ],
                 }
             )
+    row = load("moon")[0]
+    layouts = load("moon/similarity")["runs"]
+    drawing = attempt("draw", 0, "pdf", prefix="moon/")
+    assemblies = [
+        attempt(
+            name, 0, "csv", prefix="moon/", placements="placements", layouts=layouts
+        )
+        for name in ("control", "guided")
+    ]
+    pages.append(
+        {
+            "name": "NASA · " + row["type"],
+            "source": str(ROOT / "moon/prints/1.png"),
+            "detail": str(ROOT / "moon/details/1.png"),
+            "density": round(100 * row["ink_pixels"] / row["total_pixels"], 2),
+            "passes": [[drawing, arm] for arm in assemblies],
+            "landscape": True,
+        }
+    )
     return pages
 
 

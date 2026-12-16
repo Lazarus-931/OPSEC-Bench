@@ -73,10 +73,11 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("lenses", type=Path)
     cli.add_argument("--edges", type=Path)
-    cli.add_argument("--suite", choices=("wood", "docwood"), default="wood")
+    cli.add_argument("--suite", choices=("wood", "docwood", "moon"), default="wood")
     args = cli.parse_args()
-    prints = "records" if args.suite == "docwood" else "tabletop"
-    rows = json.loads(Path(f"evidence/{args.suite}.json").read_text())
+    prints = {"wood": "tabletop", "docwood": "records", "moon": "moon"}[args.suite]
+    manifest = "moon/wood" if args.suite == "moon" else args.suite
+    rows = json.loads(Path(f"evidence/{manifest}.json").read_text())
     results = []
     for i, row in enumerate(rows, 1):
         with np.load(args.lenses / f"{i}.npz") as observations:

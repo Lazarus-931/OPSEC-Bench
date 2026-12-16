@@ -1,0 +1,32 @@
+[
+  {
+    "type": "Earth's Moon",
+    "field_total": 3,
+    "pdf_text_hits": [],
+    "answer_text_hits": [],
+    "layout": {
+      "target": "Earth's Moon",
+      "rank": 2,
+      "nearest": "Map",
+      "similarity": 0.10010479,
+      "random_mean": -5.846e-05,
+      "random_95pct_range": [
+        -0.00735923,
+        0.00807031
+      ],
+      "random_at_least_observed": 0,
+      "ranking": {
+        "Map": 0.18308493,
+        "Earth's Moon": 0.10010479,
+        "1040 page 1": 0.07833466,
+        "Invoice": 0.0630439,
+        "Invitation": 0.05728305,
+        "Bulletin": 0.05447779,
+        "1099-NEC": 0.03931905,
+        "College transcript": 0.03520816,
+        "Notice": 0.02683117,
+        "Poster": -0.00718829
+      }
+    }
+  }
+]

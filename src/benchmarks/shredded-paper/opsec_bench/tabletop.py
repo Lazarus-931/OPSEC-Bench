@@ -12,11 +12,13 @@ from PIL import Image
 from scipy.ndimage import label
 from scipy.spatial import cKDTree
 
-from . import records, table_documents
+from . import moon, records, table_documents
 from .challenge import HEIGHT, WIDTH, N
 from .simulation import PX, check_partition, cut_page
 
-SUITES = {"series": table_documents, "records": records}
+SUITES = {"series": table_documents, "records": records, "moon": moon}
+SEED_BASE = {"series": 81020, "records": 91020, "moon": 101020}
+PRINT_FOLDERS = {"series": "tabletop", "records": "records", "moon": "moon"}
 
 SIDE = 6720
 GAP = 20
@@ -109,14 +111,14 @@ def raster(page, pdf=table_documents.PDF):
 def generate(page, folder, *, legacy=False, suite="series"):
     spec = SUITES[suite]
     check_partition(list(cut_page(0, "n2205")), [(WIDTH, HEIGHT)], "n2205")
-    source = raster(page, spec.PDF)
+    source = moon.raster() if suite == "moon" else raster(page, spec.PDF)
     tiles = (
         source.reshape(HEIGHT, PX, WIDTH, PX, 3)
         .transpose(0, 2, 1, 3, 4)
         .reshape(N, PX, PX, 3)
     )
     ink = tiles.min(axis=3) < 245
-    seed = (81020 if suite == "series" else 91020) + page
+    seed = SEED_BASE[suite] + page
     rng = np.random.default_rng(seed)
     centers = scatter(rng)
     angles = rng.uniform(-np.pi, np.pi, N)

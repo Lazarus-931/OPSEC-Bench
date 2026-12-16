@@ -1,0 +1,16 @@
+[
+  {
+    "type": "Earth's Moon",
+    "seed": 101021,
+    "sampler": "bilinear",
+    "source_rgb_sha256": "fb4c7ee1fca7b4e6ea63a33c0d9b43e893e734dc6c016fedb3429b322e3f0b45",
+    "sha256": "df2193143c17417fa027520fc18ebec124fe84633128d622da301c357be92be1",
+    "pieces": 62370,
+    "ink_pixels": 1062732,
+    "total_pixels": 8981280,
+    "ink_tiles": 23036,
+    "components": 62370,
+    "minimum_center_distance_px": 20.0,
+    "visible_pixels": 8992238
+  }
+]

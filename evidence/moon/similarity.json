@@ -1,0 +1,59 @@
+{
+  "seed": 49903,
+  "permutations_per_query": 999,
+  "cells": 62370,
+  "runs": {
+    "control": [
+      {
+        "target": "Earth's Moon",
+        "rank": 2,
+        "nearest": "Map",
+        "similarity": 0.20854727,
+        "random_mean": 0.00027862,
+        "random_95pct_range": [
+          -0.0072996,
+          0.00816211
+        ],
+        "random_at_least_observed": 0,
+        "ranking": {
+          "Map": 0.22020262,
+          "Earth's Moon": 0.20854727,
+          "Invoice": 0.18996148,
+          "1099-NEC": 0.14895216,
+          "Invitation": 0.14363906,
+          "1040 page 1": 0.08615114,
+          "Notice": 0.03641434,
+          "Bulletin": 0.01613251,
+          "College transcript": 3.611e-05,
+          "Poster": -0.21048223
+        }
+      }
+    ],
+    "guided": [
+      {
+        "target": "Earth's Moon",
+        "rank": 8,
+        "nearest": "Invoice",
+        "similarity": -0.13112884,
+        "random_mean": -0.00012531,
+        "random_95pct_range": [
+          -0.00836015,
+          0.00750092
+        ],
+        "random_at_least_observed": 999,
+        "ranking": {
+          "Invoice": 0.06264929,
+          "1099-NEC": 0.02964734,
+          "Bulletin": 0.02589115,
+          "College transcript": -0.01440617,
+          "Invitation": -0.0271205,
+          "Notice": -0.0928571,
+          "Poster": -0.12796199,
+          "Earth's Moon": -0.13112884,
+          "1040 page 1": -0.13853116,
+          "Map": -0.44307095
+        }
+      }
+    ]
+  }
+}

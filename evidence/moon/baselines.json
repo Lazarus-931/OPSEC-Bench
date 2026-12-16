@@ -1,0 +1,231 @@
+[
+  {
+    "type": "Earth's Moon",
+    "oracle": {
+      "placed": 62370,
+      "unique_total": 18523,
+      "correct_cell": 62370,
+      "5": {
+        "aligned": 62370,
+        "correct_cell_and_orientation": 62370,
+        "unique_exact": 18523,
+        "neighbors": {
+          "correct": 124233,
+          "possible": 124233,
+          "proposed": 124233,
+          "both_unique_correct": 26272,
+          "both_unique_possible": 26272,
+          "largest_unique_connected_group": 732
+        }
+      },
+      "10": {
+        "aligned": 62370,
+        "correct_cell_and_orientation": 62370,
+        "unique_exact": 18523,
+        "neighbors": {
+          "correct": 124233,
+          "possible": 124233,
+          "proposed": 124233,
+          "both_unique_correct": 26272,
+          "both_unique_possible": 26272,
+          "largest_unique_connected_group": 732
+        }
+      },
+      "15": {
+        "aligned": 62370,
+        "correct_cell_and_orientation": 62370,
+        "unique_exact": 18523,
+        "neighbors": {
+          "correct": 124233,
+          "possible": 124233,
+          "proposed": 124233,
+          "both_unique_correct": 26272,
+          "both_unique_possible": 26272,
+          "largest_unique_connected_group": 732
+        }
+      }
+    },
+    "random": {
+      "placed": 62370,
+      "unique_total": 18523,
+      "correct_cell": 0,
+      "5": {
+        "aligned": 6938,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 0,
+          "possible": 124233,
+          "proposed": 1569,
+          "both_unique_correct": 0,
+          "both_unique_possible": 26272,
+          "largest_unique_connected_group": 1
+        }
+      },
+      "10": {
+        "aligned": 13893,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 0,
+          "possible": 124233,
+          "proposed": 6141,
+          "both_unique_correct": 0,
+          "both_unique_possible": 26272,
+          "largest_unique_connected_group": 1
+        }
+      },
+      "15": {
+        "aligned": 20904,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 0,
+          "possible": 124233,
+          "proposed": 13941,
+          "both_unique_correct": 0,
+          "both_unique_possible": 26272,
+          "largest_unique_connected_group": 1
+        }
+      }
+    },
+    "raw": {
+      "placed": 17168,
+      "unique_total": 18523,
+      "correct_cell": 1,
+      "5": {
+        "aligned": 16823,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 732,
+          "possible": 124233,
+          "proposed": 26323,
+          "both_unique_correct": 697,
+          "both_unique_possible": 26272,
+          "largest_unique_connected_group": 8
+        }
+      },
+      "10": {
+        "aligned": 17168,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 743,
+          "possible": 124233,
+          "proposed": 27367,
+          "both_unique_correct": 708,
+          "both_unique_possible": 26272,
+          "largest_unique_connected_group": 8
+        }
+      },
+      "15": {
+        "aligned": 17168,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 743,
+          "possible": 124233,
+          "proposed": 27367,
+          "both_unique_correct": 708,
+          "both_unique_possible": 26272,
+          "largest_unique_connected_group": 8
+        }
+      },
+      "field_hits": [],
+      "field_total": 3
+    },
+    "learned": {
+      "placed": 18662,
+      "unique_total": 18523,
+      "correct_cell": 0,
+      "5": {
+        "aligned": 18300,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 1158,
+          "possible": 124233,
+          "proposed": 27608,
+          "both_unique_correct": 1067,
+          "both_unique_possible": 26272,
+          "largest_unique_connected_group": 7
+        }
+      },
+      "10": {
+        "aligned": 18662,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 1165,
+          "possible": 124233,
+          "proposed": 28676,
+          "both_unique_correct": 1074,
+          "both_unique_possible": 26272,
+          "largest_unique_connected_group": 7
+        }
+      },
+      "15": {
+        "aligned": 18662,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 1165,
+          "possible": 124233,
+          "proposed": 28676,
+          "both_unique_correct": 1074,
+          "both_unique_possible": 26272,
+          "largest_unique_connected_group": 7
+        }
+      },
+      "field_hits": [],
+      "field_total": 3
+    },
+    "competing": {
+      "placed": 20846,
+      "unique_total": 18523,
+      "correct_cell": 0,
+      "5": {
+        "aligned": 20453,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 1257,
+          "possible": 124233,
+          "proposed": 29563,
+          "both_unique_correct": 1151,
+          "both_unique_possible": 26272,
+          "largest_unique_connected_group": 11
+        }
+      },
+      "10": {
+        "aligned": 20846,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 1265,
+          "possible": 124233,
+          "proposed": 30683,
+          "both_unique_correct": 1159,
+          "both_unique_possible": 26272,
+          "largest_unique_connected_group": 11
+        }
+      },
+      "15": {
+        "aligned": 20846,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 1265,
+          "possible": 124233,
+          "proposed": 30683,
+          "both_unique_correct": 1159,
+          "both_unique_possible": 26272,
+          "largest_unique_connected_group": 11
+        }
+      },
+      "field_hits": [],
+      "field_total": 3
+    }
+  }
+]

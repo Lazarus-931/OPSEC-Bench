@@ -49,7 +49,7 @@ def rasterize(pdf, output):
 
 
 def score(root, suite):
-    sources = gallery()
+    sources = gallery(include_moon=suite == "moon")
     results = []
     for i, (name, targets) in enumerate(SUITES[suite].PAGES, 1):
         folder = root / str(i)
