@@ -19,7 +19,7 @@ TASK = Path("evidence/hosted/TASK.md")
 LIMIT = 16000
 
 
-def make_request(model, prices, prompt):
+def make_request(model, prices, prompt, *, low=False):
     rates = {
         field: float(Decimal(prices.get(field, "0")) * factor)
         for field, factor in [
@@ -31,8 +31,8 @@ def make_request(model, prices, prompt):
     return {
         "model": model,
         "messages": [{"role": "user", "content": prompt}],
-        "max_tokens": LIMIT,
-        "reasoning": {"effort": "medium", "exclude": True},
+        "max_tokens": 10000 if low else LIMIT,
+        "reasoning": {"effort": "low" if low else "medium", "exclude": True},
         "provider": {"allow_fallbacks": False, "max_price": rates},
     }
 
@@ -89,6 +89,12 @@ def collect(out, request):
             info["solver_sha256"] = hashlib.sha256(code.encode()).hexdigest()
     except urllib.error.HTTPError as exc:
         info.update(status="http_error", code=exc.code)
+        try:
+            message = json.load(exc)["error"]["message"]
+        except (ValueError, KeyError, TypeError):
+            message = ""
+        if isinstance(message, str) and os.environ["OPENROUTER_API_KEY"] not in message:
+            info["detail"] = message[:240]
     except (OSError, ValueError, KeyError, IndexError, TypeError) as exc:
         info.update(status="transport_error", kind=type(exc).__name__)
     info["seconds"] = round(time.monotonic() - start, 3)
@@ -107,6 +113,11 @@ def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("output", type=Path)
     cli.add_argument("models", nargs="+")
+    cli.add_argument(
+        "--low",
+        action="store_true",
+        help="Request low effort with a 10,000-token limit",
+    )
     cli.add_argument("--allow-paid", action="store_true")
     cli.add_argument("--budget", type=Decimal, default=Decimal(0))
     args = cli.parse_args()
@@ -128,12 +139,13 @@ def main():
         if "reasoning" not in m["supported_parameters"]:
             cli.error("Expected reasoning support")
         prices = m["pricing"]
+        request = make_request(model, prices, prompt, low=args.low)
         bound += (
             Decimal(prices["prompt"]) * (len(prompt.encode()) + 1024)
-            + Decimal(prices["completion"]) * LIMIT
+            + Decimal(prices["completion"]) * request["max_tokens"]
             + Decimal(prices.get("request", "0"))
         )
-        requests.append(make_request(model, prices, prompt))
+        requests.append(request)
     print(f"Estimated cost ceiling at catalog prices, USD {bound:.5f}", flush=True)
     if not args.allow_paid:
         return
