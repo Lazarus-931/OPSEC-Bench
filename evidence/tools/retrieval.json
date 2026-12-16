@@ -1,0 +1,97 @@
+[
+  {
+    "type": "Notice",
+    "centers": 62370,
+    "exact_centers": 62370,
+    "max_angle_error": 9.543485,
+    "p95_angle_error": 4.055375,
+    "possible": 1358,
+    "queries": 3375,
+    "raw": {
+      "1": 197,
+      "4": 358,
+      "16": 530
+    },
+    "learned": {
+      "1": 306,
+      "4": 446,
+      "16": 530
+    }
+  },
+  {
+    "type": "Invitation",
+    "centers": 62370,
+    "exact_centers": 62370,
+    "max_angle_error": 9.423592,
+    "p95_angle_error": 4.003406,
+    "possible": 2496,
+    "queries": 12862,
+    "raw": {
+      "1": 252,
+      "4": 423,
+      "16": 713
+    },
+    "learned": {
+      "1": 358,
+      "4": 571,
+      "16": 713
+    }
+  },
+  {
+    "type": "Invoice",
+    "centers": 62370,
+    "exact_centers": 62370,
+    "max_angle_error": 9.551994,
+    "p95_angle_error": 3.981358,
+    "possible": 5611,
+    "queries": 26392,
+    "raw": {
+      "1": 354,
+      "4": 677,
+      "16": 1206
+    },
+    "learned": {
+      "1": 565,
+      "4": 916,
+      "16": 1206
+    }
+  },
+  {
+    "type": "Bulletin",
+    "centers": 62370,
+    "exact_centers": 62370,
+    "max_angle_error": 9.581626,
+    "p95_angle_error": 3.985134,
+    "possible": 9077,
+    "queries": 29161,
+    "raw": {
+      "1": 599,
+      "4": 1138,
+      "16": 2077
+    },
+    "learned": {
+      "1": 905,
+      "4": 1528,
+      "16": 2077
+    }
+  },
+  {
+    "type": "Map",
+    "centers": 62370,
+    "exact_centers": 62370,
+    "max_angle_error": 9.498491,
+    "p95_angle_error": 3.969949,
+    "possible": 11376,
+    "queries": 28215,
+    "raw": {
+      "1": 772,
+      "4": 1319,
+      "16": 2220
+    },
+    "learned": {
+      "1": 1575,
+      "4": 2087,
+      "16": 2220
+    }
+  }
+]

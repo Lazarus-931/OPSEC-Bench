@@ -1,0 +1,59 @@
+[
+  {
+    "type": "1099-NEC",
+    "centers": 62370,
+    "exact_centers": 62370,
+    "max_angle_error": 9.557996,
+    "p95_angle_error": 4.001223,
+    "possible": 6020,
+    "queries": 17987,
+    "raw": {
+      "1": 732,
+      "4": 1290,
+      "16": 1975
+    },
+    "learned": {
+      "1": 996,
+      "4": 1546,
+      "16": 1975
+    }
+  },
+  {
+    "type": "1040 page 1",
+    "centers": 62370,
+    "exact_centers": 62370,
+    "max_angle_error": 9.591531,
+    "p95_angle_error": 3.857043,
+    "possible": 24346,
+    "queries": 62466,
+    "raw": {
+      "1": 1955,
+      "4": 3209,
+      "16": 4962
+    },
+    "learned": {
+      "1": 2704,
+      "4": 4016,
+      "16": 4962
+    }
+  },
+  {
+    "type": "College transcript",
+    "centers": 62370,
+    "exact_centers": 62370,
+    "max_angle_error": 9.393662,
+    "p95_angle_error": 4.013312,
+    "possible": 6921,
+    "queries": 20538,
+    "raw": {
+      "1": 683,
+      "4": 1219,
+      "16": 1932
+    },
+    "learned": {
+      "1": 979,
+      "4": 1554,
+      "16": 1932
+    }
+  }
+]
