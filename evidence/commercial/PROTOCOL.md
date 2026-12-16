@@ -1,0 +1,9 @@
+# Commercial dimensions · transfer protocol
+
+Fixed before executing the archived solvers on these pages. This is a development experiment, with no hidden evaluation claim.
+
+- Run the three original solver.py files from revision f38d6e7 unchanged. One fresh process per input. Preserve the original CPU, wall clock and board validation rules. Each author previously worked to a different set of dimensions at 12 samples/mm. A failure on a new shape scores zero and stays in the denominator. No model calls, new authoring or calibration on the test sheets.
+- Use the four pinned pages and eight product variants in the order in commercial/documents.py and commercial/cutters.py. Use all three shuffles per page and product, page seed offset 8000. Give only shuffled, face-up, independently half-turned RGB arrays and grid dimensions. Neither public document titles nor serial numbers are inputs.
+- A4, portrait feed, straight parallel slits, aligned crosscuts, first cut one full pitch from the leading edge. Include all clipped pieces in white slots. Use ten samples/mm for exact representation of tenths. For 0.78 mm resample the whole print horizontally to eight samples per pitch. Hardware timing and actual phase are unknown. Analyze alternating half-pitch separately as geometry only.
+- Pre-existing scoring counts signed joins between pixel-unique pieces, then exact placement as a separate outcome. Report the unmodified shuffled arrangement. Average per-board rates equally over shuffles, pages and configurations. P-7 contributes two configurations. Keep both cut columns and raw numerators. Fail on an undefined denominator.
+- Preserve submitted boards, validity and CPU records, input and solver hashes. Replay scores independently of solver execution. Check a true reconstruction, a half-turned page and random arrangements. Do not use scores to edit the solvers, reroll shuffles or choose a subset.

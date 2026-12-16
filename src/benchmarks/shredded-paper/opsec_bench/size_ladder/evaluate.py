@@ -12,17 +12,14 @@ from pathlib import Path
 
 import numpy as np
 
+from . import core
 from .core import (
-    CUTS,
     MODELS,
-    PRINTS,
     REPEATS,
     ROOT,
     deal,
     distinct,
     score,
-    sheet,
-    split,
 )
 
 DRIVER = """
@@ -114,7 +111,7 @@ def dump(path, obj):
     path.write_text(json.dumps(obj, indent=2) + "\n")
 
 
-def evaluate(destination, models, workers, replay, program_file=None):
+def evaluate(destination, models, workers, replay, program_file=None, *, suite=core):
     destination.mkdir(parents=True, exist_ok=True)
     if not replay and any(destination.iterdir()):
         raise FileExistsError("Select a fresh output folder")
@@ -131,14 +128,14 @@ def evaluate(destination, models, workers, replay, program_file=None):
     hashes = {m: hashlib.sha256(buf).hexdigest() for m, buf in programs.items()}
     cases = []
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        for p, name in enumerate(PRINTS):
-            image = sheet(name)
-            for t, cut in enumerate(CUTS):
-                tiles, shape = split(image, cut)
+        for p, name in enumerate(suite.PRINTS):
+            image = suite.sheet(name)
+            for t, cut in enumerate(suite.CUTS):
+                tiles, shape = suite.split(image, cut)
                 unique = distinct(tiles)
                 trials = []
                 for repeat in range(REPEATS):
-                    observed, source = deal(tiles, p, t, repeat)
+                    observed, source = deal(tiles, p + suite.SEED_OFFSET, t, repeat)
                     key = f"p{p}_c{t}_r{repeat}"
                     item = {
                         "key": key,
@@ -199,6 +196,11 @@ if __name__ == "__main__":
         action="store_true",
         help="Execute the reviewed programs. Default only replays data.",
     )
+    cli.add_argument(
+        "--commercial",
+        action="store_true",
+        help="Use commercial dimensions and federal documents",
+    )
     cli.add_argument("--workers", type=int, default=1)
     inputs = cli.add_mutually_exclusive_group()
     inputs.add_argument("--models", nargs="+", choices=MODELS, default=MODELS)
@@ -206,8 +208,16 @@ if __name__ == "__main__":
         "--program", type=Path, help="One additional reviewed solver.py file"
     )
     args = cli.parse_args()
+    suite = core
+    if args.commercial:
+        from ..commercial import cutters as suite
     result = evaluate(
-        args.directory, args.models, args.workers, not args.run, args.program
+        args.directory,
+        args.models,
+        args.workers,
+        not args.run,
+        args.program,
+        suite=suite,
     )
     for model in result["solvers"]:
         scores = [case["results"][model] for case in result["cases"]]

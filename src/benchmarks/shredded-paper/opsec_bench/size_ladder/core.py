@@ -22,6 +22,7 @@ PRINTS = {
 REPEATS = 3
 MODELS = ("gpt-6-astra", "gpt-6.2-astra", "gpt-6.3-astra")
 BASE = 67193451
+SEED_OFFSET = 0
 
 
 def sheet(name):
