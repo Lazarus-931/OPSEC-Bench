@@ -19,33 +19,47 @@ def assets():
             "collection.css",
             "collection.js",
             "mark.svg",
-            "opsec-bench.svg",
-            "STUDY.md",
-            "COMMERCIAL.md",
+            "fonts/OFL.txt",
+            "fonts/dm-sans-latin-wght-normal.woff2",
+            "opsec-bench.jpg",
+            "icons/README.md",
+            "icons/LICENSE",
+            "icons/claude-color.svg",
+            "icons/deepseek-color.svg",
+            "icons/gemini-color.svg",
+            "icons/openai.svg",
             "evidence/commercial/documents/void.pdf",
-            "evidence/edge/TASK.md",
-            "evidence/edge/control.py",
         )
     }
     files.update(
         ROOT / p
         for p in (
             "index.js",
-            "PROTOCOL.md",
             "scores.csv",
-            "sources.json",
-            "summary.json",
         )
     )
     data = metadata()
     for i, doc in enumerate(data["papers"]):
         files.update((Path(doc["file"]), Path(doc["resampled"]), ROOT / f"page-{i}.js"))
-    for entry in data["models"].values():
-        if not entry["control"]:
-            files.update(
-                Path(entry["path"]) / p for p in ("receipt.json", "response.txt")
-            )
     return sorted(files)
+
+
+def website(destination):
+    """Write a fresh static site without the private research archive."""
+    destination.mkdir(parents=True, exist_ok=False)
+    for path in assets():
+        target = destination / ("index.html" if path.name == "compare.html" else path)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes((BASE / path).read_bytes())
+    (destination / "404.html").write_text(
+        '<!doctype html><title>Page unavailable</title><a href="/">Back to OpSec-Bench</a>\n'
+    )
+    (destination / "_headers").write_text(
+        "/*\n"
+        "  X-Content-Type-Options: nosniff\n"
+        "  Referrer-Policy: no-referrer\n"
+        "  Content-Security-Policy: default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'none'\n"
+    )
 
 
 def package(destination):
@@ -65,11 +79,18 @@ def package(destination):
         write("SHA256SUMS", ("\n".join(manifest) + "\n").encode())
         write(
             "README.txt",
-            b"Extract the entire folder and open compare.html in a modern browser. The viewer works offline. External references and links in research notes may require the full repository or a network connection.\n",
+            b"Extract the entire folder and open compare.html in a modern browser. The viewer works offline. Links to original sources require a network connection.\n",
         )
 
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("output", type=Path)
-    package(cli.parse_args().output)
+    cli.add_argument(
+        "--site", action="store_true", help="Write a directory for Cloudflare Pages"
+    )
+    args = cli.parse_args()
+    if args.site:
+        website(args.output)
+    else:
+        package(args.output)

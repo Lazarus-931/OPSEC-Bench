@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 24 596 101" width="236" height="40" role="img" aria-label="Opsec Bench">
-  <title>Opsec Bench</title>
-  <g fill="none" stroke="#2041aa" stroke-width="13">
-    <circle cx="40" cy="65" r="30.5"/>
-    <path d="M63 88 79 104" stroke-linecap="round"/>
-  </g>
-  <text x="86" y="100" fill="#111d37" font-family="Arial, Helvetica, sans-serif" font-size="100" font-weight="700" letter-spacing="-4" textLength="506" lengthAdjust="spacingAndGlyphs">psec Bench</text>
-</svg>

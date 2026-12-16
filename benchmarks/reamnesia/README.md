@@ -1,8 +1,10 @@
 # OpSec-Bench · Paper reconstruction
 
-[Viewer](compare.html) · [Study and limitations](STUDY.md) · [Data](evidence/collection/scores.csv) · [Prompt](evidence/edge/TASK.md) · [Original sources](COMMERCIAL.md#four-public-documents) · [Six additional sources](evidence/collection/sources.json)
+[Live viewer](https://opsec-bench.pages.dev/) · [Offline viewer](compare.html) · [Study and limitations](STUDY.md) · [Data](evidence/collection/scores.csv) · [Prompt](evidence/edge/TASK.md) · [Original sources](COMMERCIAL.md#four-public-documents) · [Six additional sources](evidence/collection/sources.json)
 
 The release compares 14 model submissions and two controls on 240 shared inputs. Open `compare.html` locally. **Overall** weights each document, cut and draw equally. **This paper and cut** uses just the three trials contributing to one cell. The images always show draw one. Select either page to zoom.
+
+Choose **Shreds** to see the first shuffle or **Original** to check the result against the scan. **What it saw** opens the text prompt and a replay of a pair of edges. In **Data**, pick a paper and score, then click a result to load that cut and model. The offline viewer needs no account, browser extension or external asset server.
 
 ## Reproduce the ten-paper comparison
 
@@ -21,6 +23,19 @@ python -m opsec_bench.collection.bundle dist/OpSec-Bench.zip
 **Evaluate** replays the original controls and submissions, the Opus addition and the six extra pages. **Publish** locally regenerates the evidence and viewer files from placements, including a second count using inverse positions. It makes no network calls. The bundle command creates a new ZIP with a SHA-256 manifest and refuses to overwrite an existing file. Extract the entire directory and open `compare.html`.
 
 The [extension manifest](evidence/collection/sources.json) pins the online PDFs, page numbers and hashes. To render the additional prints again with Poppler, use `python -m opsec_bench.collection.pages scratch/reprints`. Only the selected page of the USGS report is part of the released evidence. The corresponding [four-page instructions](COMMERCIAL.md#reproduction) describe how the first prints were created.
+
+### Public viewer
+
+The website and ZIP share an explicit file list. They include the prompt, scores, page images and first-draw placements. The repository also holds the private verification archive. Keep that archive out of the deployment. Anyone can recover the original images and layouts from the public viewer. Run blind tests on fresh pages in a separate environment.
+
+From the repository root, generate a new directory with the static site. The command refuses to reuse a directory. Review the output before deploying to the existing [Cloudflare Pages project](https://opsec-bench.pages.dev/) with an authorized Wrangler login.
+
+```sh
+python -m opsec_bench.collection.bundle --site dist/site
+wrangler pages deploy dist/site --project-name opsec-bench --branch main
+```
+
+See [Cloudflare’s direct upload guide](https://developers.cloudflare.com/pages/get-started/direct-upload/) for account setup. Only the contents of the generated site directory are needed.
 
 ### Evidence map
 

@@ -1,15 +1,17 @@
 import base64
 import csv
+import hashlib
 import json
 import unittest
 import zlib
 from contextlib import ExitStack
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import numpy as np
 
 from opsec_bench.collection import pages
-from opsec_bench.collection.bundle import BASE, assets
+from opsec_bench.collection.bundle import BASE, assets, website
 from opsec_bench.collection.evaluate import MODELS, ROOT, verify_programs
 from opsec_bench.collection.publish import (
     ENTRIES,
@@ -20,7 +22,7 @@ from opsec_bench.collection.publish import (
     metadata,
 )
 from opsec_bench.commercial import cutters
-from opsec_bench.size_ladder.core import REPEATS, decode
+from opsec_bench.size_ladder.core import REPEATS, deal, decode
 
 
 class CollectionTest(unittest.TestCase):
@@ -64,7 +66,12 @@ class CollectionTest(unittest.TestCase):
             .removesuffix(";\n")
         )
         self.assertEqual(
-            payload, {**json.loads(json.dumps(metadata())), "summary": summary}
+            payload,
+            {
+                **json.loads(json.dumps(metadata())),
+                "summary": summary,
+                "prompt": Path("evidence/edge/TASK.md").read_text(),
+            },
         )
 
     def test_published_images_are_first_draws(self):
@@ -75,9 +82,17 @@ class CollectionTest(unittest.TestCase):
                 cells = json.loads(
                     code.removeprefix(f"placements[{p}]=").removesuffix(";\n")
                 )
+                sheet = pages.sheet(PAPERS[p])
                 for c, cut in enumerate(cutters.CUTS):
                     rows, cols = cut.grid[::-1]
-                    order = pages_order(p, c, rows * cols)
+                    tiles, _ = pages.split(sheet, cut)
+                    observed, order = deal(tiles, p + pages.SEED_OFFSET, c, 0)
+                    self.assertEqual(
+                        hashlib.sha256(observed).hexdigest(), cells[c]["sha256"]
+                    )
+                    received = zlib.decompress(base64.b64decode(cells[c]["random"]))
+                    np.testing.assert_array_equal(np.frombuffer(received, "<i2"), order)
+                    self.check_candidate(cells[c]["pair"], observed)
                     for m in MODELS:
                         answer = archives[p >= pages.FIRST_PAGE, m][f"p{p}_c{c}_r0"]
                         encoded = zlib.decompress(base64.b64decode(cells[c][m]))
@@ -88,6 +103,20 @@ class CollectionTest(unittest.TestCase):
                             preview, decode(answer, order, (rows, cols))
                         )
 
+    def check_candidate(self, pair, observed):
+        height = observed.shape[1]
+        values = np.frombuffer(base64.b64decode(pair["pixels"]), "<f4").reshape(
+            height, 4
+        )
+        self.assertGreater(pair["batch"], 0)
+        oriented = np.concatenate((observed[:, :, -2:], observed[:, ::-1, 1::-1]))
+        edges = 1 - oriented.mean(axis=-1, dtype=np.float32) / 255
+        active = edges[edges.max(axis=(1, 2)) > 0]
+        np.testing.assert_array_equal(values[:, :2], active[0])
+        self.assertTrue(
+            np.any(np.all(active[:, ::-1, ::-1] == values[:, 2:], axis=(1, 2)))
+        )
+
     def test_bundle_files(self):
         for f in assets():
             self.assertFalse(f.is_absolute() or ".." in f.parts)
@@ -95,13 +124,51 @@ class CollectionTest(unittest.TestCase):
         html = (BASE / "compare.html").read_text()
         self.assertIn("<title>OpSec-Bench</title>", html)
         self.assertIn('href="https://github.com/Lazarus-931/OPSEC-Bench"', html)
-        for link in ("replay.html", "#table", 'id="turn"', 'id="mixed"'):
+        self.assertIn('id="shreds"', html)
+        self.assertLess(html.index('id="leaderboard"'), html.index('id="viewer"'))
+        self.assertLess(html.index('id="data"'), html.index('id="details"'))
+        self.assertIn("<summary>Prompt</summary>", html)
+        for link in (
+            "Copy link",
+            'id="basis"',
+            "Model response",
+            "API receipt",
+            ">Valid</th>",
+            "replay.html",
+            "#table",
+            'id="turn"',
+            'id="mixed"',
+        ):
             self.assertNotIn(link, html)
 
-
-def pages_order(page, cut, size):
-    from opsec_bench.size_ladder.core import deal
-
-    return deal(
-        np.empty((size, 1, 1, 1), dtype=np.uint8), page + pages.SEED_OFFSET, cut, 0
-    )[1]
+    def test_site_export_is_public_only(self):
+        for item in metadata()["models"].values():
+            self.assertLessEqual(set(item), {"name", "control", "empty", "family"})
+        with TemporaryDirectory() as root:
+            target = Path(root) / "site"
+            website(target)
+            with self.assertRaises(FileExistsError):
+                website(target)
+            self.assertEqual(
+                (target / "index.html").read_bytes(),
+                (BASE / "compare.html").read_bytes(),
+            )
+            self.assertTrue((target / "404.html").is_file())
+            for path in target.rglob("*"):
+                if path.is_file():
+                    self.assertFalse(
+                        {"edge", "submissions", "trials", ".git", ".wrangler"}
+                        & set(path.relative_to(target).parts)
+                    )
+                    self.assertNotIn(path.suffix, {".json", ".py", ".npz"})
+            for name in ("index.html", "collection.js", "evidence/collection/index.js"):
+                data = (target / name).read_text()
+                for private in (
+                    "receipt.json",
+                    "response.txt",
+                    "requests.json",
+                    "/submissions/",
+                    "prompt_tokens",
+                    "completion_tokens",
+                ):
+                    self.assertNotIn(private, data)

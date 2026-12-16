@@ -10,7 +10,7 @@ const placements = []
   const pct = x => x > 0 && x < 0.00005 ? '<0.01%' : (x * 100).toFixed(2) + '%'
   const size = cut => cut.pitch ? cut.width + ' × ' + cut.pitch + ' mm' : cut.width + ' mm strip'
   const count = cut => cut.grid[0] * cut.grid[1]
-  const state = { page: 0, cut: 3, model: null }
+  const state = { page: 0, cut: 3, model: null, mode: 'shreds' }
   const pages = new Map()
   const stage = document.querySelector('.stage')
   let revision = 0
@@ -31,13 +31,28 @@ const placements = []
     return cell
   }
 
+  const marks = {
+    anthropic: 'claude-color', openai: 'openai', google: 'gemini-color', deepseek: 'deepseek-color'
+  }
+  function mark(model) {
+    if (model.control) return null
+    return 'icons/' + marks[model.family] + '.svg'
+  }
+
+  function addMark(parent, model) {
+    if (model.control) return
+    const icon = new Image(17, 17)
+    icon.alt = ''
+    icon.src = mark(model)
+    parent.prepend(icon)
+  }
+
   function averages(model, page, cut) {
     const values = summary[model].cells.filter((_, i) =>
       (page === null || Math.floor(i / cuts.length) === page) &&
       (cut === null || i % cuts.length === cut))
     const sum = field => values.reduce((n, x) => n + x[field], 0)
-    return { joins: sum('joins') / values.length, exact: sum('exact') / values.length,
-      valid: sum('valid'), trials: values.length * 3 }
+    return { joins: sum('joins') / values.length, exact: sum('exact') / values.length }
   }
 
   function ranking(page, cut, metric = 'joins') {
@@ -51,15 +66,12 @@ const placements = []
     const page = ['page', 'cell'].includes(scope) ? state.page : null
     const cut = ['cut', 'cell'].includes(scope) ? state.cut : null
     const { results, ordered } = ranking(page, cut)
-    const total = results.mse.trials
-    const subject = [page === null ? 'All papers' : papers[page].title, cut === null ? 'all cuts' : size(cuts[cut])]
-    $('basis').textContent = subject.join(' · ') + ' · ' + total + ' trials per rule'
     const delta = 100 * (results[state.model].joins - results.mse.joins)
     const margin = Math.abs(delta) < .005 ? 'within 0.005' : Math.abs(delta).toFixed(2)
     const direction = Math.abs(delta) < .005 ? 'of' : delta > 0 ? 'above' : 'below'
     $('difference').textContent = state.model === 'mse' ? 'The control uses the same assembler with a fixed pixel rule.'
-      : models[state.model].empty ? 'No visible code. One empty response accounts for all failed runs.'
-      : models[state.model].name + ' is ' + margin + ' percentage points ' + direction + ' the pixel control on joins.'
+      : models[state.model].empty ? 'The model returned no code, so all its trials scored zero.'
+      : models[state.model].name + ' is ' + margin + ' percentage points ' + direction + ' the pixel baseline.'
     const [list, base] = $('scores').tBodies
     list.replaceChildren()
     base.replaceChildren()
@@ -76,9 +88,10 @@ const placements = []
         title.replaceChildren()
         const select = () => chooseModel(id)
         const b = button(title, model.name, select)
+        addMark(b, model)
         b.setAttribute('aria-pressed', state.model === id)
         row.classList.toggle('selected', state.model === id)
-        row.onclick = event => { if (event.target !== b) select() }
+        row.onclick = event => { if (!b.contains(event.target)) select() }
       } else {
         row.className = 'static'
       }
@@ -87,7 +100,6 @@ const placements = []
       recall.textContent = model.empty ? 'No code' : pct(value.joins)
       recall.title = (value.joins * 100).toFixed(5) + '%'
       row.insertCell().textContent = model.empty ? '—' : pct(value.exact)
-      row.insertCell().textContent = value.valid + '/' + total
     }
   }
 
@@ -97,14 +109,14 @@ const placements = []
     const metric = $('metric').value
     const page = $('slice').value === 'all' ? null : Number($('slice').value)
     const { ordered } = ranking(page, null, metric)
-    $('matrixNote').textContent = (page === null ? 30 : 3) + ' trials per cell. Select a score to inspect its first example.'
+    $('matrixNote').textContent = (page === null ? 30 : 3) + ' trials per score. Select a score to see a reconstruction.'
     const row = table.createTHead().insertRow()
     header(row, 'Cut in mm')
     for (const cut of cuts) header(row, size(cut).replace(' mm', ''))
     const body = table.createTBody()
     for (const id of [...ordered, ...controls]) {
       const r = body.insertRow()
-      header(r, models[id].name)
+      addMark(header(r, models[id].name), models[id])
       if (models[id].empty) {
         const cell = r.insertCell()
         cell.colSpan = cuts.length
@@ -162,11 +174,10 @@ const placements = []
     return ctx
   }
 
-  function draw(image, cut, layout, status) {
+  function draw(canvas, cut, layout, status) {
     const [w, h] = cut.pixels, [cols, rows] = cut.grid
     const original = $('original')
-    surface(original, w * cols, h * rows).drawImage(image, 0, 0)
-    const ctx = surface($('recovered'), original.width, original.height)
+    const ctx = surface(canvas, w * cols, h * rows)
     ctx.fillStyle = '#b9c6d4'
     ctx.fillRect(0, 0, original.width, original.height)
     if (status !== 'valid') {
@@ -188,13 +199,65 @@ const placements = []
     ctx.resetTransform()
   }
 
+  function inspectEdges(pair, product, paper) {
+    const pixels = new Float32Array(Uint8Array.from(atob(pair.pixels), c => c.charCodeAt(0)).buffer)
+    const height = product.pixels[1]
+    if (pixels.length !== height * 4) throw new Error('Unexpected edge length.')
+    $('inputDescription').textContent = paper.title + ' · ' + size(product) +
+      '. We replayed the first batch of ' + fmt(pair.batch) + ' possible matches. Here’s the very first pair, two columns of pixels from each piece.'
+    $('sampleContext').textContent = 'The two middle columns face each other. The outer columns sit one pixel inside each piece. The program still has to decide whether they fit.'
+    $('inputMeta').textContent = 'Each array holds ' + fmt(pair.batch) + ' pairs × ' +
+      fmt(height) + ' rows × 2 columns. We rounded the 32-bit values here for readability.'
+    for (const [side, name] of ['leftEdge', 'rightEdge'].entries()) {
+      const ctx = surface($(name), 2, height)
+      for (let i = 0; i < height * 2; i++) {
+        const shade = Math.round(255 * (1 - pixels[Math.floor(i / 2) * 4 + side * 2 + i % 2]))
+        ctx.fillStyle = 'rgb(' + [shade, shade, shade].join(',') + ')'
+        ctx.fillRect(i % 2, Math.floor(i / 2), 1, 1)
+      }
+    }
+    const slider = $('line')
+    function read() {
+      const i = Number(slider.value) - 1
+      const y = (i + 0.5) / height * 100
+      document.querySelector('.pair').style.setProperty('--position', y + '%')
+      $('scanline').textContent = 'Row ' + fmt(i + 1) + ' of ' + fmt(height)
+      $('darkness').replaceChildren()
+      for (const v of pixels.slice(i * 4, i * 4 + 4)) {
+        const tile = document.createElement('span')
+        const shade = Math.round(255 * (1 - v))
+        tile.style.backgroundColor = 'rgb(' + [shade, shade, shade].join(',') + ')'
+        tile.style.color = v > .55 ? 'white' : '#101625'
+        tile.textContent = v.toFixed(3)
+        $('darkness').append(tile)
+      }
+    }
+    slider.max = height
+    slider.value = 1 + Math.floor(pixels.indexOf(Math.max(...pixels)) / 4)
+    slider.oninput = read
+    read()
+  }
+
+  function setMode(mode) {
+    state.mode = mode
+    for (const b of document.querySelectorAll('[data-mode]')) {
+      const active = b.dataset.mode === mode
+      b.setAttribute('aria-pressed', active)
+      $(b.dataset.mode).hidden = !active
+    }
+    $('inputView').setAttribute('aria-label', 'Enlarge ' + mode)
+  }
+
   async function render() {
     const serial = ++revision
     const {page, cut, model} = state
     const paper = papers[page], product = cuts[cut], entry = models[model]
     const data = summary[model].cells[page * cuts.length + cut]
-    $('paper').value = page
+    $('paper').textContent = paper.title
+    $('paperOptions').querySelectorAll('[role=option]').forEach((option, i) => option.setAttribute('aria-selected', i === page))
     $('artist').value = model
+    $('family').hidden = !!entry.control
+    if (!entry.control) $('family').src = mark(entry)
     $('cut').value = cut
     $('folio').textContent = (page + 1) + ' / ' + papers.length
     $('pieces').textContent = fmt(count(product)) + ' pieces'
@@ -203,18 +266,12 @@ const placements = []
     $('credit').textContent = paper.publisher + ' · ' + paper.description
     $('attribution').hidden = paper.slug !== 'quake'
     $('source').href = paper.slug === 'f1099nec' ? 'evidence/commercial/documents/void.pdf' : paper.url + '#page=' + paper.page
-    $('receipt').hidden = !!entry.control
-    $('receipt').href = entry.control ? 'evidence/edge/control.py' : entry.path + '/receipt.json'
-    $('response').href = entry.control ? 'evidence/edge/control.py' : entry.path + '/response.txt'
-    $('response').textContent = entry.control ? 'Control rule' : 'Model response'
-    $('permalink').href = location.href
-    $('permalink').textContent = 'Copy link'
     Array.from($('ticks').children).forEach((b, i) => b.setAttribute('aria-pressed', cut === i))
     const [j, n, e, d] = data.example
     const lead = document.createElement('strong')
-    lead.textContent = 'First example · '
-    const result = data.status === 'valid' ? fmt(j) + ' of ' + fmt(n) + ' joins, ' + fmt(e) + ' of ' + fmt(d) + ' exact placements.'
-      : entry.empty ? 'The response ended at the token limit with no visible code.' : 'No valid board was returned.'
+    lead.textContent = 'First shuffle '
+    const result = data.status === 'valid' ? fmt(j) + ' of ' + fmt(n) + ' joins  ·  ' + fmt(e) + ' of ' + fmt(d) + ' exact placements'
+      : entry.empty ? 'The model reached the token limit without returning code.' : 'No valid board was returned.'
     $('outcome').replaceChildren(lead, result)
     stage.setAttribute('aria-busy', 'true')
     $('notice').hidden = true
@@ -222,9 +279,14 @@ const placements = []
       const image = new Image()
       image.src = Math.round(product.width * 1000) !== product.pixels[0] * 100 ? paper.resampled : paper.file
       const [boards] = await Promise.all([layouts(page), image.decode()])
-      const layout = await unpack(boards[cut][model])
+      const example = boards[cut]
+      const [layout, received] = await Promise.all([unpack(example[model]), unpack(example.random)])
       if (serial !== revision) return
-      draw(image, product, layout, data.status)
+      const [w, h] = product.pixels, [cols, rows] = product.grid
+      surface($('original'), w * cols, h * rows).drawImage(image, 0, 0)
+      draw($('shreds'), product, received, 'valid')
+      draw($('recovered'), product, layout, data.status)
+      inspectEdges(example.pair, product, paper)
       stage.setAttribute('aria-busy', 'false')
     } catch (error) {
       if (serial !== revision) return
@@ -233,9 +295,14 @@ const placements = []
     }
   }
 
-  function refresh() {
-    const query = new URLSearchParams({ paper: papers[state.page].slug, cut: cuts[state.cut].sku, model: state.model })
+  function updateHash() {
+    const query = new URLSearchParams({ paper: papers[state.page].slug, cut: cuts[state.cut].sku, model: state.model, view: state.mode })
+    if ($('scope').value !== 'all') query.set('scope', $('scope').value)
     history.replaceState(null, '', '#' + query)
+  }
+
+  function refresh() {
+    updateHash()
     leaderboard()
     matrix()
     render()
@@ -244,7 +311,8 @@ const placements = []
   function chooseModel(model) {
     state.model = model
     refresh()
-    if (stage.getBoundingClientRect().bottom < 180) document.querySelector('.demo').scrollIntoView()
+    const bounds = stage.getBoundingClientRect()
+    if (bounds.bottom < 180 || bounds.top > innerHeight * 0.55) $('viewer').scrollIntoView()
   }
 
   function choosePage(page) {
@@ -258,58 +326,153 @@ const placements = []
     const page = papers.findIndex(p => p.slug === params.get('paper'))
     const cut = cuts.findIndex(c => c.sku === params.get('cut'))
     const model = params.get('model')
+    $('scope').value = ['cell', 'page', 'cut'].includes(params.get('scope')) ? params.get('scope') : 'all'
+    setMode(params.get('view') === 'original' ? 'original' : 'shreds')
     state.page = page < 0 ? 0 : page
     state.cut = cut < 0 ? 3 : cut
     state.model = model !== 'random' && entries.includes(model) ? model : ranking(null, null).ordered[0]
     refresh()
   }
 
-  papers.forEach((p, i) => {
-    $('paper').add(new Option(p.title, i))
-    $('slice').add(new Option(p.title, i))
-  })
+  function cutPattern(cut) {
+    const ns = 'http://www.w3.org/2000/svg'
+    const swatch = document.createElementNS(ns, 'svg')
+    swatch.setAttribute('aria-hidden', 'true')
+    swatch.setAttribute('viewBox', '-9 -12 18 24')
+    const grid = document.createElementNS(ns, 'path')
+    let path = ''
+    for (let x = -(9 - 9 % cut.width); x < 9; x += cut.width) path += 'M' + x + ' -12v24'
+    if (cut.pitch) {
+      for (let y = -(12 - 12 % cut.pitch); y < 12; y += cut.pitch) path += 'M-9 ' + y + 'h18'
+    }
+    grid.setAttribute('d', path)
+    swatch.append(grid)
+    return swatch
+  }
+
+  function paperPicker() {
+    const trigger = $('paper')
+    const menu = $('paperOptions')
+    let active = 0, prefix = '', lastKey = 0
+
+    function highlight(index, scroll = true) {
+      active = Math.max(0, Math.min(papers.length - 1, index))
+      const option = menu.children[active]
+      menu.querySelector('.active')?.classList.remove('active')
+      option.classList.add('active')
+      trigger.setAttribute('aria-activedescendant', option.id)
+      if (scroll) option.scrollIntoView({ block: 'nearest' })
+    }
+
+    function close() {
+      menu.hidden = true
+      prefix = ''
+      trigger.setAttribute('aria-expanded', 'false')
+      trigger.removeAttribute('aria-activedescendant')
+    }
+
+    function open() {
+      menu.hidden = false
+      trigger.focus({ preventScroll: true })
+      trigger.setAttribute('aria-expanded', 'true')
+      highlight(state.page)
+      menu.scrollIntoView({ block: 'nearest' })
+    }
+
+    function pick(index) {
+      close()
+      choosePage(index)
+      trigger.focus({ preventScroll: true })
+    }
+
+    papers.forEach((paper, i) => {
+      const option = document.createElement('div')
+      option.setAttribute('role', 'option')
+      option.id = 'paper-' + i
+      option.textContent = paper.title
+      option.onmousemove = () => highlight(i, false)
+      option.onclick = () => pick(i)
+      menu.append(option)
+      $('slice').add(new Option(paper.title, i))
+    })
+    trigger.onclick = () => menu.hidden ? open() : close()
+    trigger.onkeydown = event => {
+      if (event.metaKey || event.ctrlKey || event.altKey) return
+      const key = event.key
+      if (key === 'Tab') return close()
+      if (key === 'Escape') return close()
+      if (key === ' ' || key === 'Enter') {
+        event.preventDefault()
+        return menu.hidden ? open() : pick(active)
+      }
+      const destinations = { ArrowDown: active + 1, ArrowUp: active - 1, Home: 0, End: papers.length - 1 }
+      if (!Object.hasOwn(destinations, key) && key.length !== 1) return
+      event.preventDefault()
+      if (menu.hidden) {
+        open()
+        if (key === 'ArrowDown' || key === 'ArrowUp') return
+      }
+      if (Object.hasOwn(destinations, key)) return highlight(destinations[key])
+      prefix = (event.timeStamp - lastKey < 700 ? prefix : '') + key.toLowerCase()
+      lastKey = event.timeStamp
+      const match = papers.findIndex(p => p.title.toLowerCase().startsWith(prefix))
+      if (match !== -1) highlight(match)
+    }
+    document.addEventListener('pointerdown', event => {
+      if (!menu.hidden && !trigger.parentNode.contains(event.target)) close()
+    })
+    trigger.parentNode.addEventListener('focusout', event => {
+      if (event.relatedTarget && !trigger.parentNode.contains(event.relatedTarget)) close()
+    })
+  }
+
+  paperPicker()
   cuts.forEach((c, i) => {
     $('cut').add(new Option(size(c), i))
-    const b = button($('ticks'), fmt(count(c)), () => { state.cut = i; refresh() })
-    b.title = size(c)
+    const label = c.pitch ? c.width + ' × ' + c.pitch : c.width + ' strip'
+    const b = button($('ticks'), label, () => { state.cut = i; refresh() })
+    b.prepend(cutPattern(c))
+    b.title = size(c) + ' · ' + fmt(count(c)) + ' pieces · 18 × 24 mm detail'
     b.setAttribute('aria-label', size(c) + ', ' + fmt(count(c)) + ' pieces')
   })
   for (const m of [...ranking(null, null).ordered, 'mse']) $('artist').add(new Option(models[m].name, m))
   $('prev').onclick = () => choosePage(state.page - 1)
   $('next').onclick = () => choosePage(state.page + 1)
-  $('paper').onchange = e => choosePage(Number(e.target.value))
   $('cut').onchange = e => { state.cut = Number(e.target.value); refresh() }
   $('artist').onchange = e => chooseModel(e.target.value)
-  $('scope').onchange = leaderboard
+  $('scope').onchange = () => {
+    leaderboard()
+    updateHash()
+  }
   $('slice').onchange = matrix
   $('metric').onchange = matrix
-  document.querySelectorAll('nav a[href^="#"]').forEach(link => {
+  const complete = participants.filter(m => summary[m].valid === summary[m].cells.length * 3).length
+  $('failures').textContent = complete + ' of ' + participants.length + ' models supplied working rules. DeepSeek V4 Pro hit the token cap without returning code. Its one empty answer scored zero on all 240 trials.'
+  $('prompt').textContent = study.prompt
+  $('baseline').textContent = pct(summary.mse.joins)
+  document.querySelectorAll('[data-mode]').forEach(b => {
+    b.onclick = () => {
+      setMode(b.dataset.mode)
+      updateHash()
+    }
+  })
+  document.querySelectorAll('a[href="#inputs"], a[href="#details"], .skip').forEach(link => {
     link.onclick = event => {
       event.preventDefault()
-      const section = document.querySelector(link.hash)
-      section.querySelector('details').open = true
-      section.scrollIntoView()
+      if (link.hash === '#inputs') document.querySelector('.prompt').open = true
+      document.querySelector(link.hash).scrollIntoView()
     }
   })
   document.querySelectorAll('.view').forEach(b => {
     b.onclick = () => {
-      const src = b.querySelector('canvas')
-      $('title').textContent = papers[state.page].title + ' · ' + (src.id === 'original' ? 'Original' : models[state.model].name)
+      if (stage.getAttribute('aria-busy') === 'true') return
+      const src = b.querySelector('canvas:not([hidden])')
+      $('title').textContent = papers[state.page].title + ' · ' + (src.id === 'original' ? 'Original' : src.id === 'shreds' ? 'Shreds in input order' : models[state.model].name)
       surface($('large'), src.width, src.height).drawImage(src, 0, 0)
       $('zoom').showModal()
       $('zoom').scrollTop = $('zoom').scrollLeft = 0
     }
   })
-  $('permalink').onclick = async event => {
-    event.preventDefault()
-    const link = $('permalink')
-    try {
-      await navigator.clipboard.writeText(link.href)
-      link.textContent = 'Copied'
-    } catch {
-      link.textContent = 'Right-click to copy link'
-    }
-  }
   $('close').onclick = () => $('zoom').close()
   $('pixels').onclick = () => {
     $('pixels').textContent = $('zoom').classList.toggle('native') ? 'Fit width' : 'Actual pixels'

@@ -10,24 +10,24 @@ Each model supplied one small NumPy function. The harness supplied the candidate
 
 Each row averages 240 trials. The first four development papers account for 96. The six new papers account for 144. The split columns show join recall. Delta is the difference from the pixel control in percentage points. Exact measures absolute cell and rotation. Perfect counts trials placing every distinctive piece correctly.
 
-| Model or control | First four | New six | All joins | Delta | Exact | Perfect | Valid |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| [Gemini 4 Neon](evidence/edge/submissions/gemini-4-neon/response.txt) | 44.49% | 41.70% | 42.81% | +0.87 | 5.29% | 12 | 240 |
-| [GPT 6.3 Astra](evidence/edge/submissions/gpt-6.3-astra/response.txt) | 44.32% | 41.37% | 42.55% | +0.61 | 5.29% | 12 | 240 |
-| [Claude Opus 5.5](evidence/collection/edge/submissions/claude-opus-5.5/response.txt) | 44.38% | 41.25% | 42.50% | +0.56 | 5.31% | 12 | 240 |
-| [GPT 6.1 Sol](evidence/edge/submissions/gpt-6.1-sol/response.txt) | 44.33% | 41.25% | 42.48% | +0.54 | 6.34% | 13 | 240 |
-| [GPT 6 Astra](evidence/edge/submissions/gpt-6-astra/response.txt) | 44.33% | 41.25% | 42.48% | +0.54 | 6.34% | 13 | 240 |
-| [DeepSeek V4.1 Flash 1214](evidence/edge/submissions/deepseek-v4.1-flash-1214/response.txt) | 44.33% | 41.25% | 42.48% | +0.54 | 6.34% | 13 | 240 |
-| [Claude Fable 5.2](evidence/edge/submissions/claude-fable-5.2/response.txt) | 44.26% | 41.22% | 42.44% | +0.49 | 3.91% | 9 | 240 |
-| [GPT 6.2 Sol](evidence/edge/submissions/gpt-6.2-sol/response.txt) | 44.26% | 41.18% | 42.41% | +0.47 | 4.43% | 9 | 240 |
-| [GPT 6.2 Astra](evidence/edge/submissions/gpt-6.2-astra/response.txt) | 44.26% | 41.05% | 42.34% | +0.39 | 5.07% | 10 | 240 |
-| [GPT 6.1 Terra](evidence/edge/submissions/gpt-6.1-terra/response.txt) | 43.06% | 39.78% | 41.09% | -0.85 | 4.13% | 9 | 240 |
-| [GPT 6 Sol](evidence/edge/submissions/gpt-6-sol/response.txt) | 42.71% | 39.67% | 40.88% | -1.06 | 4.48% | 9 | 240 |
-| [GPT 6 Luna](evidence/edge/submissions/gpt-6-luna/response.txt) | 39.32% | 34.11% | 36.20% | -5.75 | 4.04% | 9 | 240 |
-| [GPT 5.6 Luna](evidence/edge/submissions/gpt-5.6-luna/response.txt) | 39.32% | 34.11% | 36.20% | -5.75 | 4.04% | 9 | 240 |
-| [DeepSeek V4 Pro 0813](evidence/edge/submissions/deepseek-v4-pro-0813/receipt.json) · empty | 0.00% | 0.00% | 0.00% | -41.94 | 0.00% | 0 | 0 |
-| Pixel difference | 43.92% | 40.62% | 41.94% | +0.00 | 5.06% | 10 | 240 |
-| Received order | 0.55% | 0.60% | 0.58% | -41.36 | 0.61% | 0 | 240 |
+| Model or control | First four | New six | All joins | Delta | Exact | Perfect |
+|---|---:|---:|---:|---:|---:|---:|
+| Gemini 4 Neon | 44.49% | 41.70% | 42.81% | +0.87 | 5.29% | 12 |
+| GPT 6.3 Astra | 44.32% | 41.37% | 42.55% | +0.61 | 5.29% | 12 |
+| Claude Opus 5.5 | 44.38% | 41.25% | 42.50% | +0.56 | 5.31% | 12 |
+| GPT 6.1 Sol | 44.33% | 41.25% | 42.48% | +0.54 | 6.34% | 13 |
+| GPT 6 Astra | 44.33% | 41.25% | 42.48% | +0.54 | 6.34% | 13 |
+| DeepSeek V4.1 Flash 1214 | 44.33% | 41.25% | 42.48% | +0.54 | 6.34% | 13 |
+| Claude Fable 5.2 | 44.26% | 41.22% | 42.44% | +0.49 | 3.91% | 9 |
+| GPT 6.2 Sol | 44.26% | 41.18% | 42.41% | +0.47 | 4.43% | 9 |
+| GPT 6.2 Astra | 44.26% | 41.05% | 42.34% | +0.39 | 5.07% | 10 |
+| GPT 6.1 Terra | 43.06% | 39.78% | 41.09% | -0.85 | 4.13% | 9 |
+| GPT 6 Sol | 42.71% | 39.67% | 40.88% | -1.06 | 4.48% | 9 |
+| GPT 6 Luna | 39.32% | 34.11% | 36.20% | -5.75 | 4.04% | 9 |
+| GPT 5.6 Luna | 39.32% | 34.11% | 36.20% | -5.75 | 4.04% | 9 |
+| DeepSeek V4 Pro 0813 · empty | 0.00% | 0.00% | 0.00% | -41.94 | 0.00% | 0 |
+| Pixel difference | 43.92% | 40.62% | 41.94% | +0.00 | 5.06% | 10 |
+| Received order | 0.55% | 0.60% | 0.58% | -41.36 | 0.61% | 0 |
 
 The first thirteen routes supplied their rules before this extension. We kept their four-page outputs and reran their frozen programs on the extra six. Opus 5.5 was added later with the same prompt and limits, then evaluated on all ten. The split is temporal for the original entrants. It is not a blinded holdout. Fable 5.2’s original working rule is included unchanged. DeepSeek V4 Pro reached 4,096 tokens with no visible code. Its single empty submission earns zero on all 240 trials. The other thirteen models and pixel control returned valid boards on every trial.
 
@@ -48,7 +48,7 @@ Each cell averages 30 trials. The assembler only searches horizontally. Strips h
 
 ### By document
 
-Each page contributes 24 trials. Select **By cut size** in the viewer, choose one paper, and select a cell to inspect the first draw. The [complete matrix](evidence/collection/summary.json) and CSV cover every model.
+Each page contributes 24 trials. Under **Data** in the viewer, choose one paper and select a score to inspect the first draw. The [complete matrix](evidence/collection/summary.json) and CSV cover every model.
 
 | Source page | Gemini 4 Neon | GPT 6.3 Astra | Opus 5.5 | Fable 5.2 | Pixel control |
 |---|---:|---:|---:|---:|---:|
@@ -71,6 +71,17 @@ Each page contributes 24 trials. Select **By cut size** in the viewer, choose on
 4. **Aggregation.** Average per-board ratios, then weight all documents, cut sizes and draws equally. Repeats share content. The viewer always displays draw one. There is one program per model, with no independent reruns of model generation. Rankings use unrounded recall. GPT 6 Astra and GPT 6.1 Sol tied to numerical precision. Near-identical formulas can yield almost identical results. There are too few independent samples to infer general superiority.
 5. **Verification.** Execution limits were 12 CPU seconds including imports, 30 seconds elapsed and one thread per process. The memory target was advisory. The verifier checks prompt, response, extracted rule, assembler and program hashes. It regenerates inputs, verifies pairings and recomputes scores directly and through inverse positions. Each stored preview is checked against its signed first-draw placement. Failing submissions remain explicit. No edited or repaired solver enters these results. The previous [scan-direction intervention](GALLERY.md#unranked-scan-direction-check) remains outside the ranking.
 
+## What the pictures show
+
+Try Form 1099-NEC at 3.9 × 40 mm. On the first shuffle, Gemini 4 Neon’s rule got 120 of 283 eligible joins right. Switch to **Pixel difference**. It got 121 on those same pieces. The only thing that changed was how the program scored each seam.
+
+- **Shreds** lays out the first draw in input order, left to right and top to bottom. The assembler received an array of RGB tiles. We use the saved permutation and half-turns to display those tiles as one image. The signed tile IDs and original page are available to the viewer and scorer only.
+- **What it saw** shows the exact text prompt and replays the first candidate pair in the first batch for this paper and cut. The model wrote code from text. Its function received arrays of edge darkness. We show the left piece’s two columns in reading order so the facing pixels sit in the middle. The values come from rerunning candidate selection on the verified input. The empty submission never evaluated a pair.
+- **Original** uses the source pixels with the same resampling and boundary padding as the cut. The eight small diagrams show 18 × 24 mm windows centered on a cut. The full paper grid and piece count appear alongside the controls.
+- **Verification** regenerates all 240 input hashes and checks all 3,840 rows. For the 80 displayed shuffles we also checked the RGB bytes read back from the Chromium canvas, tile by tile, against the recorded SHA-256 hashes. This checks the rendered inputs independently of the page's rank calculations.
+
+The explanation of inputs and scoring follows the concrete task descriptions in [Gymnasium](https://gymnasium.farama.org/environments/classic_control/cart_pole/). The [PokéAgent leaderboard](https://pokeagent.github.io/leaderboard.html) informed the separation of overall scores from detailed results.
+
 ## Sources and scope
 
 The [four original pages](COMMERCIAL.md#four-public-documents) include a void IRS form with fictional entries and an official fictional Social Security statement. Six further pages come from the U.S. Census Bureau, NIST, the U.S. Government Manual, USGS, the Federal Register and IRS. See the [source hashes and page numbers](evidence/collection/sources.json). The NIST illustration is from the [SI Measurement System Chart](https://www.nist.gov/pml/owm/si-measurement-system-chart). We preserved page content and fit each page to A4.
@@ -78,3 +89,5 @@ The [four original pages](COMMERCIAL.md#four-public-documents) include a void IR
 The USGS page credits Natural Earth, **[© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)** and USGS. OpenStreetMap data is available under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). Only the first page of the USGS report is included. Third-party photos from other pages are excluded. See [NIST’s reuse policy](https://www.nist.gov/copyrights-disclaimers), [GovInfo’s policies](https://www.govinfo.gov/about/policies) and [17 USC §105](https://uscode.house.gov/quicksearch/get.plx?title=17&section=105). Agency marks appear in their documentary context. No affiliation or endorsement is implied. No blanket license over third-party materials is granted.
 
 The pages are public and could have appeared in training. Clean scans, white padding and known grid geometry make this easier than recovering bent or overlapping scraps. No test used real private records or measured a physical shredder’s security.
+
+The viewer bundles [DM Sans](https://fontsource.org/fonts/dm-sans) from @fontsource-variable/dm-sans 5.3.1 under the [SIL Open Font License](fonts/OFL.txt) and [Lobe Icons](icons/README.md). [Nano Banana 3](https://openrouter.ai/google/gemini-nano-banana-3) generated the wordmark. The separate $0.0388 artwork charge is excluded from benchmark inference costs.

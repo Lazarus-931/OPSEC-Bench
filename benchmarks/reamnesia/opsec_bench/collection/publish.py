@@ -1,5 +1,6 @@
 """Recount the frozen ten-sheet trial and export a static viewer and flat data."""
 
+import base64
 import hashlib
 import json
 from contextlib import ExitStack
@@ -12,6 +13,7 @@ from PIL import Image
 from ..commercial import cutters
 from ..commercial.report import recount
 from ..gallery.api_study import audit
+from ..gallery.assembler import _propose
 from ..gallery.export import export
 from ..gallery.report import encode
 from ..size_ladder.core import REPEATS, deal, decode, distinct, score
@@ -117,11 +119,7 @@ def metadata():
         if model not in BASES:
             r = audit(model, folder(model))
             item.update(
-                finish=r["finish"],
-                usage=r["usage"],
-                provider=r["provider"],
-                request=r["requested"],
-                path=str(submission(model)),
+                family=r["requested"].split("/")[0],
                 empty=not (submission(model) / "response.txt").stat().st_size,
             )
         models[model] = item
@@ -172,6 +170,26 @@ def combine(stack):
     return cases, archive
 
 
+def first_comparison(observed):
+    """Replay the first comparison in the first batch, before any rule scores it."""
+
+    class Captured(Exception):
+        pass
+
+    sample = {}
+
+    def capture(a, b):
+        pair = np.column_stack((a[0, :, ::-1], b[0])).astype("<f4")
+        sample.update(batch=len(a), pixels=base64.b64encode(pair).decode("ascii"))
+        raise Captured
+
+    try:
+        _propose(observed, capture)
+    except Captured:
+        return sample
+    raise ValueError("No candidate edges on this sheet")
+
+
 def recount_all(destination, docs):
     verify_programs()
     ordered = []
@@ -206,6 +224,9 @@ def recount_all(destination, docs):
                         hashlib.sha256(observed).hexdigest(),
                     ) or set(row["results"]) != set(ENTRIES):
                         raise ValueError(f"Unpaired board {key}")
+                    if r == 0:
+                        example["pair"] = first_comparison(observed)
+                        example["sha256"] = row["sha256"]
                     for m in ENTRIES:
                         board = (
                             np.arange(1, order.size + 1).reshape(shape)
@@ -221,7 +242,7 @@ def recount_all(destination, docs):
                             layout, unique
                         ) != (result["joins"], result["possible"], result["exact"]):
                             raise ValueError(f"Metric mismatch {m} {key}")
-                        if r == 0 and m != "random":
+                        if r == 0:
                             example[m] = encode(layout)
                     ordered.append(row)
                 layouts.append(example)
@@ -270,6 +291,7 @@ def main():
     summary = {m: aggregate(cases, m) for m in ENTRIES}
     export(ROOT, cases, MODELS)
     data["summary"] = summary
+    data["prompt"] = (EDGE / "TASK.md").read_text()
     dump(ROOT / "summary.json", summary)
     (ROOT / "index.js").write_text(
         "const study=" + json.dumps(data, separators=(",", ":")) + ";\n"

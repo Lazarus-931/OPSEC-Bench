@@ -8,3 +8,5 @@ scratch/
 .ruff_cache/
 references/
 /dist/OpSec-Bench*.zip
+.wrangler/
+/dist/site/

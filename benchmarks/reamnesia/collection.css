@@ -1,102 +1,182 @@
+@font-face {
+  font-family: "DM Sans";
+  src: url("fonts/dm-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
 :root {
-  --paper: #f7f9fc;
-  --ink: #18233b;
-  --quiet: #52627b;
-  --blue: #2041aa;
-  --line: #d2dae6;
-  --wash: #e4edff;
-  --book: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --ink: #102032;
+  --quiet: #586678;
+  --blue: #214ec8;
+  --line: #dce2eb;
+  --tint: #eef4ff;
+  --space: clamp(32px,4.1vw,60px);
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%2352627b' stroke-width='1.7' stroke-linejoin='round' stroke-linecap='round' d='m3.5 6 4.5 4.5L12.5 6'/%3E%3C/svg%3E");
   color-scheme: light;
 }
 * {box-sizing: border-box}
-body {margin: auto; max-width: 1500px; padding: 0 clamp(24px,4vw,66px) 60px; background: var(--paper); color: var(--ink); font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums}
+[hidden] {display: none !important}
+body {
+  margin: auto; max-width: 1432px; padding: 0 clamp(24px,4vw,64px) 56px;
+  background: white; color: var(--ink); font: 450 15px/1.54 "DM Sans",sans-serif;
+  font-variant-numeric: tabular-nums; -webkit-font-smoothing: antialiased;
+}
+h1,h2,h3,p,figure {margin: 0}
+h2,#paper {font: 720 clamp(21px,1.82vw,26px)/1.27 "DM Sans",sans-serif; letter-spacing: -.04em}
+h3 {font-size: 19px; margin-bottom: 6px; color: var(--ink); letter-spacing: -.03em}
 a {color: var(--blue); text-decoration: none}
 a:hover {text-decoration: underline; text-underline-offset: 3px}
-button, select {cursor: pointer; font: inherit; color: inherit; border: 0; background: transparent; padding: 0; border-radius: 0}
-select {appearance: none; max-width: 100%; min-width: 0; padding: 4px 22px 4px 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath fill='none' stroke='%232041aa' stroke-width='1.6' d='m2 5 5 5 5-5'/%3E%3C/svg%3E") right 4px center/12px no-repeat; color: var(--blue); font-weight: 570; text-overflow: ellipsis}
-button:hover, select:hover, summary:hover {color: var(--blue)}
-:focus-visible {outline: 2px solid var(--blue); outline-offset: 3px}
+button, select {cursor: pointer; font: inherit; color: inherit; border: 0; background: transparent; padding: 0}
+select {
+  appearance: none; max-width: 100%; min-width: 0; field-sizing: content;
+  padding: 6px 30px 6px 11px; border: 1px solid var(--line); border-radius: 8px;
+  background: white var(--chevron) right 9px center/15px no-repeat;
+  font-size: 14px; font-weight: 580; text-overflow: ellipsis;
+}
+select:hover, .browse button:hover {border-color: #9aaeca; color: var(--blue)}
+:focus-visible {outline: 2px solid var(--blue); outline-offset: 2px}
 .skip {position: fixed; top: -100px; padding: 10px; background: white; z-index: 10}
 .skip:focus {top: 8px}
-header, nav, .heading, .toolbar, .browse, .control, .caption, .links, .detail-tools, dialog div {display: flex; align-items: center; gap: 16px}
-header {justify-content: space-between; padding: 20px 0; border-bottom: 1px solid var(--line)}
-h1,h2,h3,p,figure {margin: 0}
+header, .heading, .toolbar, .browse, .control, .caption, .links, .detail-tools, dialog div {display: flex; align-items: center; gap: 14px}
+header {justify-content: center; padding: 9px 0 14px}
 h1 {line-height: 0}
-h1 a {display: block}
-h1 a:hover {opacity: .85}
-nav {gap: clamp(15px,2vw,30px); font-size: 14px; font-weight: 510}
-nav a {color: var(--quiet)}
-.git {color: var(--blue)}
-.intro {font: 400 clamp(28px,3.1vw,48px)/1.16 var(--book); letter-spacing: -.042em; margin-top: 32px}
-.sub {margin: 10px 0 29px; color: var(--quiet); font-size: 16px}
-.exhibit {display: grid; grid-template-columns: minmax(0,1.47fr) minmax(415px,1fr); gap: clamp(32px,3.6vw,68px); padding-bottom: 36px}
-.toolbar,.heading {min-height: 55px; border-top: 1px solid var(--ink); justify-content: space-between}
-.browse {gap: 4px}
-.browse button {font: 26px/1 Georgia,serif; border: 1px solid var(--line); padding: 0 0 5px; width: 31px; height: 31px; border-radius: 50%; color: var(--blue)}
-.browse button:hover {border-color: var(--blue)}
-#paper {color: var(--ink); font: 500 clamp(18px,1.65vw,25px)/1.3 var(--book); letter-spacing: -.03em}
-#folio {margin-left: auto; font-size: 13px; color: var(--quiet); white-space: nowrap}
-.stage {display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); background: #e6ebf1; padding: 4.6% 3.5% 2%; gap: 6%; box-shadow: inset 0 1px #dbe2ec}
+h1 a, h1 img {display: block}
+h1 img {max-width: 100%; height: auto; filter: contrast(1.04)}
+.exhibit {display: grid; grid-template-columns: minmax(390px,1fr) minmax(0,1.36fr); gap: var(--space)}
+.toolbar,.heading {min-height: 37px; justify-content: space-between}
+.toolbar,.heading {margin-bottom: 16px}
+.actions {display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; color: var(--quiet); font-size: 13px; margin-top: 12px}
+.actions > a {display: inline-flex; align-items: center; gap: 6px; margin-left: auto; font-weight: 600}
+.credit a {margin-left: 6px; white-space: nowrap}
+.browse {gap: 10px; font-size: 13px; font-weight: 550; color: var(--quiet); white-space: nowrap}
+.browse button {border: 1px solid var(--line); border-radius: 50%; display: grid; place-items: center; width: 32px; height: 32px; color: var(--ink)}
+#paper, #cut, #artist {border: 0; background-position: right center; padding: 2px 22px 2px 0; border-radius: 0}
+.picker {position: relative; min-width: 0}
+#paper {
+  display: block; max-width: 100%; background: var(--chevron) no-repeat right center/18px;
+  overflow: hidden; white-space: nowrap; text-overflow: ellipsis; text-align: left;
+}
+#paperOptions {
+  position: absolute; left: 0; top: calc(100% + 6px); z-index: 3;
+  width: min(288px,100vw - 32px); max-height: 56vh; overflow-y: auto;
+  padding: 5px; background: white; border: 1px solid var(--line); border-radius: 11px;
+  box-shadow: 0 10px 30px #0f24421c,0 2px 5px #0f24420c;
+  font-size: 14px; line-height: 19px; letter-spacing: -.012em; font-weight: 500;
+}
+#paperOptions [role=option] {
+  padding: 6px 9px; border-radius: 6px; display: flex; gap: 5px;
+  align-items: center; justify-content: space-between; cursor: pointer;
+}
+#paperOptions .active {background: #f2f5fa}
+#paperOptions [aria-selected=true] {color: var(--blue); font-weight: 650}
+#paperOptions [aria-selected=true].active {background: var(--tint)}
+#paperOptions [aria-selected=true]::after {
+  content: ""; width: 5px; height: 10px; transform: rotate(45deg);
+  border: solid currentColor; border-width: 0 1.8px 1.8px 0; margin: -3px 4px 0 0;
+}
+#paper:hover, #cut:hover, #artist:hover {color: var(--blue)}
+.stage {
+  display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 3%;
+  padding: 4.4% 4% 2.2%; border: 1px solid #dae1eb; border-radius: 14px;
+  background: radial-gradient(#cbd4df 0.7px,transparent 0.9px) center/13px 13px #edf1f6;
+}
 .view {width: 100%; display: block; cursor: zoom-in}
-.view canvas {display: block; margin: auto; max-width: 100%; width: auto; aspect-ratio: 210/297; height: auto; max-height: min(31vw,475px); box-shadow: 0 1px 1px #23344c24,0 5px 14px -5px #2f426a4d; background: white}
+.view canvas {
+  display: block; margin: auto; width: min(85%,17.65vw,258px); height: auto;
+  box-shadow: 0 0 0 1px #25395113,0 1px 2px #23344c1a,0 5px 14px -4px #2f426a38;
+  background: white; transition: box-shadow .18s;
+}
+.view:hover canvas {box-shadow: 0 0 0 1px #7698d1,0 6px 17px -2px #24375833}
 .stage[aria-busy=true] canvas {visibility: hidden}
-figcaption {font-size: 14px; text-align: center; margin-top: 13px; min-height: 32px; align-content: center; font-weight: 550}
-figcaption a {color: var(--quiet); margin-left: 6px; font-size: 13px; font-weight: 400}
-figcaption select {text-align: center; text-align-last: center}
+figcaption {display: flex; align-items: center; justify-content: center; margin-top: 15px; min-height: 34px; font-size: 13px}
+.modes {width: fit-content; margin-inline: auto; padding: 3px; border-radius: 9px; background: #dce4ee}
+.modes button {padding: 4px 13px; border-radius: 6px; color: #47586f; font-weight: 620}
+.modes button[aria-pressed=true] {background: white; color: var(--blue); box-shadow: 0 1px 3px #23344c20}
+.artist {
+  width: fit-content; max-width: 100%; margin-inline: auto; gap: 7px;
+  background: white; border: 1px solid #d9e1ec; border-radius: 8px; padding-inline: 11px;
+  box-shadow: 0 1px 2px #2539510d;
+}
+#artist {font-size: 14px; font-weight: 680; max-width: calc(100% - 24px); text-align: center; text-align-last: center}
+.artist img,#scores img {flex: none}
 #notice {color: #802720; padding: 12px}
-.control {margin-top: 16px; gap: 12px}
-.control label, .caption, .credit, #basis, .foot, .detail-tools {font-size: 13px; color: var(--quiet)}
-#pieces {margin-left: auto; font-weight: 600}
-.ticks {display: grid; grid-template-columns: repeat(8,1fr); gap: 4px; margin-top: 6px}
-.ticks button {position: relative; display: block; color: var(--quiet); font-size: 12px; padding: 12px 0 5px}
-.ticks button:before {content: ""; position: absolute; inset: 0 0 auto; height: 6px; background: #ced8e7}
-.ticks button:hover:before {background: #839bd8}
-.ticks button[aria-pressed=true]:before {background: var(--blue)}
-.ticks button[aria-pressed=true] {font-weight: 650; color: var(--blue)}
-.caption {justify-content: space-between; margin: 9px 0}
-#outcome {font-size: 15px; margin-top: 13px; border-top: 1px solid var(--line); padding-top: 13px}
-#outcome strong {color: var(--blue)}
-.credit {margin-top: 6px}
-.credit a {margin-left: 8px}
-.links {flex-wrap: wrap; gap: 8px 20px; font-size: 14px; margin-top: 13px}
-h2 {font: 500 26px/1.2 var(--book); letter-spacing: -.035em}
-.heading select, .detail-tools select {font-size: 14px}
-#basis {margin: 0 0 11px; min-height: 20px}
-table {border-spacing: 0; width: 100%; border-collapse: separate; font-size: 14px}
-th,td {text-align: right; white-space: nowrap; padding: 8px 6px; border-bottom: 1px solid #dfe5ee; line-height: 1.35}
-thead th {font-weight: 500; font-size: 13px; color: var(--quiet); border-color: var(--line)}
-tbody th {font-weight: 510}
-#scores tr>*:first-child {width: 30px; text-align: center; color: var(--quiet); font-weight: 400; font-size: 12px}
+.control {margin-top: 16px; gap: 10px; font-size: 15px; font-weight: 680}
+#cut {font-size: inherit; color: var(--blue); font-weight: 660}
+#pieces {margin-left: auto; font-size: 14px}
+.ticks {display: grid; grid-template-columns: repeat(8,minmax(0,1fr)); gap: 6px; margin-top: 9px}
+.ticks button {
+  display: grid; justify-items: center; gap: 6px; color: var(--quiet); padding: 9px 0 6px;
+  font-size: 12px; font-weight: 570; white-space: nowrap; border: 1px solid var(--line); border-radius: 8px;
+}
+.ticks svg {
+  display: block; width: 27px; height: 36px; border: 1px solid currentColor; border-radius: 2px;
+  stroke: currentColor; stroke-width: .42; opacity: .84; fill: none;
+}
+.ticks button:hover {color: var(--blue); border-color: #96b1e4}
+.ticks button[aria-pressed=true] {font-weight: 730; color: var(--blue); border-color: var(--blue); background: var(--tint); box-shadow: inset 0 0 0 .5px var(--blue)}
+.caption {justify-content: space-between; margin: 8px 0 16px; color: var(--quiet); font-size: 12px}
+#outcome {font-size: 14px; padding-top: 14px; border-top: 1px solid var(--line)}
+#outcome strong {font-weight: 680; margin-right: 9px}
+.links {flex-wrap: wrap; gap: 8px 21px; font-size: 13px; margin-top: 13px; font-weight: 580}
+.links a {display: inline-flex; align-items: center; gap: 6px}
+table {border-spacing: 0; width: 100%; font-size: 14px; letter-spacing: -.012em}
+th,td {text-align: right; white-space: nowrap; padding: 8px 12px; border-bottom: 1px solid #e9edf2; line-height: 1.4}
+thead th {font-weight: 620; font-size: 13px; color: var(--quiet); border-color: var(--line)}
+tbody th {font-weight: 560}
+#scores thead th {background: #f4f6f9; border-bottom: 0}
+#scores thead th:first-child {border-radius: 7px 0 0 7px}
+#scores thead th:last-child {border-radius: 0 7px 7px 0}
+#scores tr>*:first-child {width: 38px; text-align: center; color: var(--quiet); font-weight: 510; font-size: 13px}
 #scores tr>*:nth-child(2),#matrix tr>*:first-child {text-align: left}
-#scores tr>*:nth-child(3) {font-weight: 640}
-#scores tr>*:last-child {color: var(--quiet); font-size: 13px}
-#scores th:nth-child(2) {white-space: normal}
+#scores tr>*:nth-child(3) {font-weight: 680}
+#scores th:nth-child(2) {white-space: normal; padding-left: 4px}
 #scores tbody tr {cursor: pointer}
-#scores button {display: block; text-align: left; width: 100%}
-#scores tbody tr:hover {background: #edf2f9}
-#scores tr.selected,#scores tr.selected:hover {background: var(--wash); color: var(--blue)}
-#scores tr.selected td:first-child {box-shadow: inset 3px 0 var(--blue)}
-#scores tr.selected th {font-weight: 640}
+#scores button {display: flex; align-items: center; gap: 10px; text-align: left; width: 100%}
+#scores tbody tr:hover {background: #f5f8fc}
+#scores tr.selected th {font-weight: 780}
+#scores tr.selected td:first-child {font-weight: 740; color: var(--ink)}
+#scores tr.selected {background: transparent}
 #scores .muted td, #scores .muted th, #scores #controls th {color: var(--quiet)}
-#controls tr:first-child>* {border-top: 8px solid var(--paper)}
+#controls tr:first-child>* {border-top: 10px solid white}
 #controls tr.static {cursor: default; background: none}
-#difference {margin-top: 13px; color: var(--blue); font-size: 13px}
-.foot {line-height: 1.55; margin-top: 6px; max-width: 62ch}
-details {border-top: 1px solid var(--line); padding: 16px 0}
-summary {cursor: pointer; font: 500 22px/1.36 var(--book); letter-spacing: -.025em; list-style: none}
+#difference {margin-top: 14px; color: var(--quiet); font-size: 13px}
+.explain {display: inline-block; margin-top: 5px; font-size: 13px; font-weight: 600}
+#data,#details {border-top: 1px solid var(--line); margin-top: 46px; padding-top: 32px}
+#detailHeading,#dataHeading {font-size: 30px}
+.notes {display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 32px clamp(28px,6vw,100px); margin: 24px 0; color: var(--quiet); line-height: 1.6}
+#inputs, #viewer {scroll-margin-top: 18px}
+.notes + .notes {border-top: 1px solid var(--line); padding-top: 24px}
+.notes p {max-width: 68ch}
+.notes p + p {margin-top: 10px}
+.notes strong {color: var(--ink)}
+.prompt {margin: 10px 0 22px}
+summary {cursor: pointer; display: inline-block; font-weight: 550; color: var(--blue); font-size: 14px}
 summary::-webkit-details-marker {display: none}
-summary::after {content: "+"; float: right; color: var(--blue)}
-details[open] summary::after {content: "−"}
-.detail-tools {flex-wrap: wrap; margin: 16px 0}
-.wide {overflow: auto}
+summary::before {content: "+"; display: inline-block; width: 1.25em}
+details[open] summary::before {content: "−"}
+pre {white-space: pre-wrap; overflow-wrap: anywhere; background: #edf1f7; color: var(--ink); padding: 15px; font: 13px/1.5 ui-monospace, monospace}
+.sample {display: grid; grid-template-columns: 20% minmax(0,1fr); align-items: center; gap: 7%; border-radius: 12px; background: #f0f4fa; padding: 16px 5%; margin: 14px 0}
+.pair {position: relative; height: 154px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px}
+.pair canvas {width: 100%; height: 100%; min-height: 0; image-rendering: pixelated}
+.pair::after {content: ""; position: absolute; top: var(--position); left: -5px; right: -5px; height: 2px; background: var(--blue); transform: translateY(-50%)}
+.samples, #inputMeta {font-size: 13px}
+.readout, #darkness {display: grid; grid-template-columns: 1fr 1fr; gap: 5px; text-align: center}
+#darkness {grid-template-columns: repeat(4,1fr); margin: 5px 0 9px; color: var(--ink); font-weight: 550}
+#darkness span {padding: 9px 0; border: 1px solid #18233b17}
+#line {display: block; width: 100%; margin: 3px 0 6px; accent-color: var(--blue); cursor: pointer}
+.detail-tools {flex-wrap: wrap; margin-bottom: 10px}
+.detail-tools h2 {margin: 0 auto 0 0}
+#matrixNote {font-size: 14px; color: var(--quiet); margin-bottom: 14px}
+footer.links {margin-top: 32px}
+#matrix img {vertical-align: middle; margin-right: 7px}
+.wide {overflow: auto; border-radius: 9px; border: 1px solid var(--line)}
 #matrix {min-width: 930px}
-#matrix tr>*:first-child {position: sticky; left: 0; background: var(--paper); z-index: 1}
+#matrix td:not(:has(button)) {padding: 9px 10px}
+#matrix tr>*:first-child {position: sticky; left: 0; background: white; z-index: 1}
 #matrix td {padding: 0}
 #matrix button {width: 100%; padding: 10px; text-align: right; background: rgba(46,84,169,var(--density))}
 #matrix button:hover {box-shadow: inset 0 0 0 1px var(--blue)}
 #matrix button[aria-current=true] {background: var(--blue); color: white}
-.prose {display: grid; grid-template-columns: 1fr 1fr; gap: 22px 46px; margin: 22px 0; color: var(--quiet); max-width: 1220px}
-h3 {font-size: 16px; margin-bottom: 6px; color: var(--ink)}
 dialog {background: #e9edf2; color: var(--ink); width: 90vw; max-width: 1100px; padding: 0 16px 16px; border: 0; overflow: auto}
 dialog::backdrop {background: #0a1732ad}
 dialog div {position: sticky; left: 0; top: 0; padding: 12px 0; flex-wrap: wrap; background: #e9edf2}
@@ -104,50 +184,92 @@ dialog button {color: var(--blue); font-weight: 550}
 #title {margin-right: auto; font-weight: 600}
 #large {display: block; width: 100%}
 dialog.native #large {width: auto; max-width: none}
-@media(max-width:1120px){
-  body {padding-inline: 26px}
-  .exhibit {grid-template-columns: minmax(0,1.3fr) minmax(382px,1fr); gap: 24px}
-  .view canvas {max-height: none; width: 100%}
+@media(min-width:1121px) and (max-height:940px) {
+  header {padding: 7px 0 12px}
+  h1 img {width: 292px}
+  #scores tr>* {padding-block: clamp(5px, .82vh, 7.5px)}
+  .view canvas {width: min(84%,17.4vw,25.25vh)}
+  .stage {padding-block: min(4%,28px) min(2%,13px)}
+}
+@media(min-width:1121px) and (max-height:815px) {
+  header {padding: 4px 0 7px}
+  h1 img {width: 260px}
+  #scores tr>* {padding-block: 5px}
+  .ticks svg {width: 21px; height: 28px}
+  .control {margin-top: 11px}
+  .caption {margin-bottom: 10px}
+  #outcome {padding-top: 10px}
+  .links {margin-top: 10px}
+}
+@media(max-width:1120px) {
+  body {padding-inline: 24px}
+  .exhibit {grid-template-columns: minmax(360px,1fr) minmax(0,1.27fr); gap: 26px}
+  .view canvas {width: 88%}
   #scores {font-size: 13px}
-  #scores tr>* {padding: 8px 4px}
-}
-@media(max-width:900px){
-  .exhibit {display: block}
-  #leaderboard {margin-top: 28px}
-  .stage {padding-inline: 6%}
-  .view canvas {max-height: 50vw; width: auto}
-  #scores {font-size: 15px}
-  #scores tr>* {padding: 9px 6px}
-  .intro {font-size: 33px}
-  .prose {display: block}
-  .prose section {margin-bottom: 18px}
-}
-@media(max-width:600px){
-  body {padding: 0 16px 32px; font-size: 14px}
-  header {display: block; padding: 15px 0 12px}
-  h1 img {width: 184px; height: auto}
-  nav {margin-top: 14px; justify-content: space-between; font-size: 13px; gap: 6px}
-  .intro {font-size: 29px; margin-top: 22px}
-  .sub {font-size: 14px; margin: 8px 0 19px}
-  .toolbar {gap: 7px}
-  .browse button {width: 27px; height: 27px; line-height: 22px}
-  #paper {font-size: 17px}
-  .stage {padding: 5% 3% 2%; gap: 5%}
-  .view canvas {max-height: none; width: 100%}
-  figcaption,figcaption a {font-size: 12px; margin: 6px 0 0}
+  #scores tr>* {padding: 7px 6px}
+  #scores button {gap: 7px}
+  .ticks {gap: 4px}
   .ticks button {font-size: 10px}
-  .ticks {gap: 2px}
-  .control {gap: 8px}
-  #outcome {font-size: 14px}
-  .credit,.caption,#basis,.foot,.links {font-size: 12px}
-  h2 {font-size: 22px}
-  #scores {font-size: 12px}
-  #scores tr>* {padding: 9px 3px}
-  #scores tr>*:first-child {width: 18px}
-  #scores tr>*:last-child,#scores thead th {font-size: 11px}
+  .modes button {padding-inline: 9px}
+  .links {gap: 9px 12px}
+  #paper {font-size: 20px}
+}
+@media(max-width:900px) {
+  .exhibit, .notes {display: block}
+  .demo {margin-top: 28px}
+  .stage {padding-inline: 6%}
+  .view canvas {width: min(90%,266px)}
+  #scores {font-size: 15px}
+  #scores tr>* {padding: 8px 8px}
+  .notes section {margin-top: 24px}
+  .notes p {max-width: none}
+  .ticks button {font-size: 12px}
+}
+@media(max-width:600px) {
+  body {padding: 0 16px 32px; font-size: 14px}
+  header {padding: 9px 0 15px}
+  h1 img {width: 244px}
+  .heading select, .detail-tools select {font-size: 13px}
+  .toolbar {gap: 7px}
+  #paperOptions [role=option] {padding-block: 9px}
+  .browse {gap: 5px}
+  .browse button {width: 29px; height: 29px}
+  #folio {display: none}
+  #paper {font-size: 18px}
+  .stage {padding: 6% 3% 3%; gap: 4%}
+  figcaption {font-size: 12px; margin-top: 11px}
+  .artist {gap: 4px; padding-inline: 5px}
+  .artist img {width: 15px; height: 15px}
+  #artist {font-size: 12px; padding-right: 14px; max-width: calc(100% - 18px)}
+  .modes button {padding-inline: 7px}
+  #detailHeading,#dataHeading {font-size: 26px}
+  .samples {font-size: 12px}
+  .sample {padding: 12px 4%; gap: 6%; grid-template-columns: 16% minmax(0,1fr)}
+  #darkness {gap: 3px}
+  .ticks {grid-template-columns: repeat(4,1fr); gap: 6px}
+  .ticks button {padding-block: 6px; font-size: 11px; gap: 3px}
+  .ticks svg {width: 21px; height: 28px}
+  .control {gap: 8px; font-size: 14px}
+  #pieces {font-size: 12px}
+  #outcome {font-size: 13px}
+  #outcome strong {display: block}
+  .actions,.links {font-size: 12px}
+  .actions > a {margin-left: 0}
+  .toolbar,.heading {margin-bottom: 10px}
+  h2 {font-size: 21px}
+  h3 {font-size: 17px}
+  #scores {font-size: 13px}
+  #scores button {gap: 6px}
+  #scores tr>* {padding: 9px 4px}
+  #scores tr>*:first-child {width: 24px}
+  #scores thead th {font-size: 12px}
   #matrix {font-size: 13px}
   #matrix tr>*:first-child {max-width: 120px; white-space: normal}
   .detail-tools {gap: 9px}
-  .detail-tools select {max-width: 90%}
-  .links {gap: 8px 13px}
+  .detail-tools h2 {width: 100%}
+  .detail-tools select {max-width: 100%}
+}
+@media(max-width:360px) {
+  .heading select {max-width: 45%}
+  #scores {font-size: 12px}
 }

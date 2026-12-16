@@ -4,55 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>OpSec-Bench</title>
-  <meta name="description" content="Compare fourteen model-written edge matching rules on ten public documents, from eighteen paper strips to 25,500 fragments.">
+  <meta name="description" content="Compare fourteen models on ten public documents, from eighteen paper strips to 25,500 fragments.">
   <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="collection.css">
 </head>
 <body>
-  <a class="skip" href="#leaderboard">Skip to scores</a>
+  <a class="skip" href="#viewer">Skip to paper</a>
   <header>
-    <h1><a href="https://github.com/Lazarus-931/OPSEC-Bench" aria-label="OpSec-Bench on GitHub"><img src="opsec-bench.svg" width="212" height="36" alt="Opsec Bench"></a></h1>
-    <nav aria-label="Project">
-      <a href="#breakdown">By cut size</a>
-      <a href="#method">Method</a>
-      <a href="evidence/collection/scores.csv" download>Data ↓</a>
-      <a class="git" href="https://github.com/Lazarus-931/OPSEC-Bench">GitHub ↗</a>
-    </nav>
+    <h1><a href="https://github.com/Lazarus-931/OPSEC-Bench" aria-label="OpSec-Bench on GitHub"><img src="opsec-bench.jpg" width="312" height="78" alt="Opsec Bench"></a></h1>
   </header>
   <main>
-    <p class="intro">How well can a model match the edges of shredded paper?</p>
-    <p class="sub">14 models, 10 documents, 8 cut sizes. The same program assembles each page using a model’s matching rule.</p>
     <div class="exhibit">
-      <section class="demo" aria-label="Document comparison">
-        <div class="toolbar">
-          <div class="browse">
-            <button id="prev" aria-label="Previous document">‹</button>
-            <button id="next" aria-label="Next document">›</button>
-          </div>
-          <select id="paper" aria-label="Document"></select>
-          <span id="folio"></span>
-        </div>
-        <div class="stage" aria-busy="true">
-          <figure>
-            <button class="view" aria-label="Enlarge original"><canvas id="original"></canvas></button>
-            <figcaption>Original <a id="source" target="_blank" rel="noopener">Source ↗</a></figcaption>
-          </figure>
-          <figure>
-            <button class="view" aria-label="Enlarge reconstruction"><canvas id="recovered"></canvas></button>
-            <figcaption><select id="artist" aria-label="Matching rule"></select></figcaption>
-          </figure>
-        </div>
-        <p id="notice" role="alert" hidden></p>
-        <div class="control">
-          <label for="cut">Cut size</label><select id="cut"></select>
-          <span id="pieces"></span>
-        </div>
-        <div class="ticks" id="ticks" role="group" aria-label="Select number of pieces"></div>
-        <div class="caption"><span id="machine"></span><span id="number"></span></div>
-        <p id="outcome" aria-live="polite"></p>
-        <div class="credit"><span id="credit"></span><a id="attribution" href="https://www.openstreetmap.org/copyright" hidden>© OpenStreetMap contributors · ODbL</a></div>
-        <div class="links"><a id="permalink" href="#">Copy link</a><a id="response">Model response</a><a id="receipt">API receipt</a></div>
-      </section>
       <section id="leaderboard">
         <div class="heading">
           <h2>Leaderboard</h2>
@@ -63,38 +25,110 @@
             <option value="cell">This paper and cut</option>
           </select>
         </div>
-        <p id="basis"></p>
         <table id="scores">
-          <thead><tr><th aria-label="Rank">#</th><th>Model</th><th>Joins</th><th>Exact</th><th>Valid</th></tr></thead>
+          <thead><tr><th aria-label="Rank">#</th><th>Model</th><th title="Correct neighboring pieces">Joins</th><th title="Correct position and orientation">Exact</th></tr></thead>
           <tbody></tbody>
           <tbody id="controls"></tbody>
         </table>
         <p id="difference"></p>
-        <p class="foot">Select a model to see its reconstruction. The pixel control compares edge brightness without a model. Missing code earns zero. Ranks use unrounded scores.</p>
+        <a href="#details" class="explain">How we scored it ↓</a>
+      </section>
+      <section class="demo" id="viewer" aria-label="Document comparison">
+        <div class="toolbar">
+          <div class="picker">
+            <button id="paper" type="button" role="combobox" aria-label="Document" aria-expanded="false" aria-controls="paperOptions" aria-haspopup="listbox"></button>
+            <div id="paperOptions" role="listbox" aria-label="Documents" hidden></div>
+          </div>
+          <div class="browse">
+            <button id="prev" aria-label="Previous document"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></button>
+            <span id="folio"></span>
+            <button id="next" aria-label="Next document"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div class="stage" aria-busy="true">
+          <figure>
+            <button class="view" id="inputView" aria-label="Enlarge shreds"><canvas id="shreds"></canvas><canvas id="original" hidden></canvas></button>
+            <figcaption class="modes" role="group" aria-label="Paper view">
+              <button data-mode="shreds" aria-pressed="true">Shreds</button>
+              <button data-mode="original" aria-pressed="false">Original</button>
+            </figcaption>
+          </figure>
+          <figure>
+            <button class="view" aria-label="Enlarge reconstruction"><canvas id="recovered"></canvas></button>
+            <figcaption class="artist"><img id="family" width="18" height="18" alt=""><select id="artist" aria-label="Matching rule"></select></figcaption>
+          </figure>
+        </div>
+        <p id="notice" role="alert" hidden></p>
+        <div class="control">
+          <label for="cut">Cut size</label><select id="cut"></select>
+          <span id="pieces"></span>
+        </div>
+        <div class="ticks" id="ticks" role="group" aria-label="Select a cut size"></div>
+        <div class="caption"><span id="machine"></span><span id="number"></span></div>
+        <p id="outcome" aria-live="polite"></p>
+        <div class="actions">
+          <div class="credit"><span id="credit"></span> <a id="source" target="_blank" rel="noopener">Source ↗</a><a id="attribution" href="https://www.openstreetmap.org/copyright" hidden>© OpenStreetMap contributors · ODbL</a></div>
+          <a href="#inputs"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12Q12-3 22 12 12 27 2 12ZM15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>What it saw</a>
+        </div>
       </section>
     </div>
-    <section id="breakdown">
-      <details>
-        <summary>Scores by cut size</summary>
-        <div class="detail-tools">
-          <select id="slice" aria-label="Filter cut scores by document"><option value="all">All documents</option></select>
-          <select id="metric" aria-label="Score metric"><option value="joins">Join recall</option><option value="exact">Exact placement</option></select>
-          <span id="matrixNote"></span>
-        </div>
-        <div class="wide" tabindex="0" role="region" aria-label="Score matrix"><table id="matrix"></table></div>
-      </details>
+    <section id="data" aria-labelledby="dataHeading">
+      <div class="detail-tools">
+        <h2 id="dataHeading">Data</h2>
+        <select id="slice" aria-label="Filter cut scores by document"><option value="all">All documents</option></select>
+        <select id="metric" aria-label="Score metric"><option value="joins">Join recall</option><option value="exact">Exact placement</option></select>
+      </div>
+      <p id="matrixNote"></p>
+      <div class="wide" tabindex="0" role="region" aria-label="Score matrix"><table id="matrix"></table></div>
     </section>
-    <section id="method">
-      <details>
-        <summary>What the scores measure</summary>
-        <div class="prose">
-          <section><h3>One rule per model</h3><p>Each model received the same text prompt to write a NumPy function that compares facing edges. It never saw a test page. A fixed program finds candidate pairs, builds horizontal chains and packs them into rows. It does not optimize vertical joins.</p></section>
-          <section><h3>Two ways to be right</h3><p>Joins count correct neighbors, even if a group moves or turns upside down. Exact placement requires the original cell and rotation. Both exclude identical fragments. Failed boards count as zero. Valid counts include boards with holes.</p></section>
-          <section><h3>One example, three trials</h3><p>Each document and cut has three independent draws of piece order and half-turns. All pieces are face up. The images always show the first draw. Scores average the three, with equal weight for every page and cut.</p></section>
-          <section><h3>Limits</h3><p>These are clean digital cuts at nominal retail dimensions. Edge padding and scan texture can help. One rule per model cannot establish a general ranking. The pixel control isolates what the shared algorithm can do on its own.</p></section>
+    <section id="details" aria-labelledby="detailHeading">
+      <h2 id="detailHeading">Details</h2>
+      <div class="notes" id="inputs">
+        <div>
+          <h3>What did we actually give the models?</h3>
+          <p>Just the text prompt below. We asked each model to write a function that scores how well two edges line up. One try, 4,096 tokens, no tools. None of the models saw a page or a single shred.</p>
+          <details class="prompt"><summary>Prompt</summary><pre id="prompt"></pre></details>
+          <h3>So who put the paper back together?</h3>
+          <p>The same program did it for everyone. <strong>Shreds</strong> shows the pieces in the order it got them, all face up, some rotated 180°. The program found possible neighbors and used the model’s function to decide which edges fit. It joined pieces left to right, then packed those chains into rows.</p>
+          <p>How far could we get without a model? We swapped in a simple pixel comparison and got <strong id="baseline"></strong> of the joins right. That’s the <strong>Pixel difference</strong> row. <strong>Received order</strong> leaves the shreds untouched.</p>
         </div>
-        <div class="links"><a href="evidence/edge/TASK.md">Prompt</a><a href="evidence/collection/PROTOCOL.md">Protocol</a><a href="STUDY.md">Study notes</a><a href="COMMERCIAL.md">Cutter evidence</a></div>
-      </details>
+        <section aria-labelledby="inputsTitle">
+          <h3 id="inputsTitle">What did the function see?</h3>
+          <p id="inputDescription"></p>
+          <div class="sample">
+            <div class="pair"><canvas id="leftEdge" width="2" height="50"></canvas><canvas id="rightEdge" width="2" height="50"></canvas></div>
+            <div class="samples">
+              <div class="readout"><span>Left piece</span><span>Right piece</span></div>
+              <div id="darkness" aria-live="polite"></div>
+              <label for="line" id="scanline"></label>
+              <input type="range" min="1" max="50" value="1" id="line">
+              <p>Each number is one pixel. Zero is white and one is black. Drag to inspect another row.</p>
+            </div>
+          </div>
+          <p id="sampleContext"></p>
+          <p id="inputMeta"></p>
+        </section>
+      </div>
+      <div class="notes">
+        <section>
+          <h3>How close did it get?</h3>
+          <p><strong>Joins</strong> counts the share of original neighbors that still fit together, both across and down. <strong>Exact</strong> counts the share of pieces in the right spot, right side up. Rebuild a whole page upside down and you get 100% on joins and 0% on exact placement.</p>
+          <p>We skip pieces that look identical, even after a half turn. Leave a distinctive piece out and its joins still count against you.</p>
+          <p>We checked each shuffle against its saved hash and counted every score twice, once from the finished layout and once by looking up where each piece went.</p>
+        </section>
+        <section>
+          <h3>How did we keep it fair?</h3>
+          <p>We shuffled each paper three times at each cut size. Every rule got those same 240 inputs. We always show the first shuffle. All three count equally, and we rank by joins before rounding.</p>
+          <p id="failures"></p>
+          <p>The sizes come from real cutters. We simulated clean cuts with white padding at the page edges. We didn’t test bent, torn or overlapping scraps.</p>
+        </section>
+      </div>
+      <footer class="links">
+        <a href="evidence/collection/scores.csv" download>All scores ↓</a>
+        <a href="https://uk.hsm.eu/en/content/download/5452/file/UK_HSM-Product%20overview_OT_2026_W22392_view.pdf#page=44">HSM catalog ↗</a>
+        <a href="https://www.lion-jimuki.co.jp/ja/support/s_product/manual-dl/S3a-1/main/0/teaserItems1/0/tableContents/00/multiFileUpload20/link/220704_kiwamiF6_F16-guide.pdf#page=15">Lion manual ↗</a>
+        <a href="https://github.com/Lazarus-931/OPSEC-Bench">GitHub ↗</a>
+      </footer>
     </section>
   </main>
   <dialog id="zoom" aria-labelledby="title">
