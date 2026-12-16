@@ -132,6 +132,8 @@ tbody th {font-weight: 560}
 #scores th:nth-child(2) {white-space: normal; padding-left: 4px}
 #scores tbody tr {cursor: pointer}
 #scores button {display: flex; align-items: center; gap: 10px; text-align: left; width: 100%}
+#scores #controls button {display: inline; width: auto}
+.baseline-link {font-size: .93em; font-weight: 550; white-space: nowrap}
 #scores tbody tr:hover {background: #f5f8fc}
 #scores tr.selected th {font-weight: 780}
 #scores tr.selected td:first-child {font-weight: 740; color: var(--ink)}

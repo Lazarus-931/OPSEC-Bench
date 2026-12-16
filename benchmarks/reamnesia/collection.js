@@ -47,6 +47,17 @@ const placements = []
     parent.prepend(icon)
   }
 
+  function addBaselineLink(cell) {
+    const link = document.createElement('a')
+    link.className = 'baseline-link'
+    link.href = 'https://github.com/Lazarus-931/OPSEC-Bench/blob/3e612e77fc026b3624284938bd80a345f5e40ff6/benchmarks/reamnesia/evidence/edge/control.py'
+    link.target = '_blank'
+    link.rel = 'noopener noreferrer'
+    link.textContent = '[baseline]'
+    link.title = 'View the Pixel difference rule on GitHub (private repository)'
+    cell.append(' ', link)
+  }
+
   function averages(model, page, cut) {
     const values = summary[model].cells.filter((_, i) =>
       (page === null || Math.floor(i / cuts.length) === page) &&
@@ -89,9 +100,10 @@ const placements = []
         const select = () => chooseModel(id)
         const b = button(title, model.name, select)
         addMark(b, model)
+        if (id === 'mse') addBaselineLink(title)
         b.setAttribute('aria-pressed', state.model === id)
         row.classList.toggle('selected', state.model === id)
-        row.onclick = event => { if (!b.contains(event.target)) select() }
+        row.onclick = event => { if (!event.target.closest('button, a')) select() }
       } else {
         row.className = 'static'
       }
@@ -116,7 +128,9 @@ const placements = []
     const body = table.createTBody()
     for (const id of [...ordered, ...controls]) {
       const r = body.insertRow()
-      addMark(header(r, models[id].name), models[id])
+      const title = header(r, models[id].name)
+      addMark(title, models[id])
+      if (id === 'mse') addBaselineLink(title)
       if (models[id].empty) {
         const cell = r.insertCell()
         cell.colSpan = cuts.length
