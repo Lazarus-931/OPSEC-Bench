@@ -19,7 +19,7 @@ TASK = Path("evidence/hosted/TASK.md")
 LIMIT = 16000
 
 
-def make_request(model, prices, prompt, *, low=False):
+def make_request(model, prices, prompt, *, low=False, edge=False):
     rates = {
         field: float(Decimal(prices.get(field, "0")) * factor)
         for field, factor in [
@@ -31,8 +31,8 @@ def make_request(model, prices, prompt, *, low=False):
     return {
         "model": model,
         "messages": [{"role": "user", "content": prompt}],
-        "max_tokens": 10000 if low else LIMIT,
-        "reasoning": {"effort": "low" if low else "medium", "exclude": True},
+        "max_tokens": 4096 if edge else 10000 if low else LIMIT,
+        "reasoning": {"effort": "low" if low or edge else "medium", "exclude": True},
         "provider": {"allow_fallbacks": False, "max_price": rates},
     }
 
@@ -113,7 +113,13 @@ def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("output", type=Path)
     cli.add_argument("models", nargs="+")
-    cli.add_argument(
+    condition = cli.add_mutually_exclusive_group()
+    condition.add_argument(
+        "--edge",
+        action="store_true",
+        help="Collect seam costs for the horizontal assembler",
+    )
+    condition.add_argument(
         "--low",
         action="store_true",
         help="Request low effort with a 10,000-token limit",
@@ -127,7 +133,7 @@ def main():
         catalog = {m["id"]: m for m in json.load(response)["data"]}
     requests = []
     bound = Decimal(0)
-    prompt = TASK.read_text()
+    prompt = (Path("evidence/edge/TASK.md") if args.edge else TASK).read_text()
     for model in args.models:
         if (
             model not in catalog
@@ -139,7 +145,7 @@ def main():
         if "reasoning" not in m["supported_parameters"]:
             cli.error("Expected reasoning support")
         prices = m["pricing"]
-        request = make_request(model, prices, prompt, low=args.low)
+        request = make_request(model, prices, prompt, low=args.low, edge=args.edge)
         bound += (
             Decimal(prices["prompt"]) * (len(prompt.encode()) + 1024)
             + Decimal(prices["completion"]) * request["max_tokens"]
