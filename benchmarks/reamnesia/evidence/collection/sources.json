@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "census",
+    "page": 2,
+    "title": "Census questionnaire",
+    "publisher": "U.S. Census Bureau",
+    "description": "2020 · Informational copy, page 2",
+    "url": "https://www2.census.gov/programs-surveys/decennial/2020/technical-documentation/questionnaires-and-instructions/questionnaires/2020-informational-questionnaire-english_DI-Q1.pdf",
+    "sha256": "b41386b605047638c3fc0804650ea36b8181f08a7ac935797f68169251dfb9ad"
+  },
+  {
+    "slug": "si",
+    "page": 1,
+    "title": "SI measurement chart",
+    "publisher": "NIST",
+    "description": "2017 · Measurement League poster",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.304a-2017.pdf",
+    "sha256": "a37dd849554f04dc699473d1e1b7b6fd83f5abaaede2562720ba9a20a804bf73"
+  },
+  {
+    "slug": "constitution",
+    "page": 1,
+    "title": "U.S. Constitution",
+    "publisher": "Government Publishing Office",
+    "description": "2020 · United States Government Manual",
+    "url": "https://www.govinfo.gov/content/pkg/GOVMAN-2020-11-10/pdf/GOVMAN-2020-11-10-Constitution-of-the-United-States-3.pdf",
+    "sha256": "d2951cc6ac781565b84b76618fdded17670b65511903973eed2829ed893921c1"
+  },
+  {
+    "slug": "quake",
+    "page": 1,
+    "title": "Pacific Northwest earthquakes",
+    "publisher": "U.S. Geological Survey",
+    "description": "2025 · Fact Sheet 2025–3050, page 1",
+    "url": "https://pubs.usgs.gov/fs/2025/3050/fs20253050.pdf",
+    "sha256": "09148f59d0e2aaa1027f5c2a83984654706404a77adca2115f59128925a05620"
+  },
+  {
+    "slug": "register",
+    "page": 1,
+    "title": "Honey assessment rule",
+    "publisher": "Federal Register",
+    "description": "2026 · Volume 91, page 55723",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-31/pdf/2026-17715.pdf",
+    "sha256": "8d0d35ac0e2f6842cebaedd201a0774537247f1adc7e7748fdff10e250fd632f"
+  },
+  {
+    "slug": "income",
+    "page": 1,
+    "title": "Form 1040",
+    "publisher": "Internal Revenue Service",
+    "description": "2025 · Blank individual income tax return",
+    "url": "https://www.irs.gov/pub/irs-prior/f1040--2025.pdf",
+    "sha256": "3d31c226df0d189ced80e039d01cf0f8820c1019681a0f0ca6264de277b7e982"
+  }
+]

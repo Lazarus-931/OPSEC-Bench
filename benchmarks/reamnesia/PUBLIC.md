@@ -2,7 +2,7 @@
 
 **None of three blind agents identified NASA’s Earth’s Moon fact sheet.** Edge search increased correct local joins from 108 to 1,068 (9.89×), still only 4.07% of the available distinctive joins. Neither placement agent put a single piece in its original cell. The PDF agent inferred three columns and a numbered illustration. It could not recover the text.
 
-[Side-by-side viewer](compare.html#moon) · [Table image crop](evidence/moon/details/1.png) · [Placement scores](evidence/moon/placements.json) · [Layout search](evidence/moon/similarity.json) · [PDF score](evidence/moon/draw.json)
+[Side-by-side viewer](archive.html#moon) · [Table image crop](evidence/moon/details/1.png) · [Placement scores](evidence/moon/placements.json) · [Layout search](evidence/moon/similarity.json) · [PDF score](evidence/moon/draw.json)
 
 | Task | Pieces placed | Correct joins / 26,272 | Largest correct group | Layout similarity | Source rank | Fields |
 |---|---:|---:|---:|---:|---:|---:|

@@ -1,16 +1,16 @@
 # Reamnesia · What survives the cut?
 
-[Open the collection](compare.html) · [Document and cutter sources](COMMERCIAL.md#four-public-documents) · [Methods](#scoring-and-reproducibility) · [Reproduction environment](README.md#reproduce-the-experiments)
+[Open the collection](archive.html) · [Document and cutter sources](COMMERCIAL.md#four-public-documents) · [Methods](#scoring-and-reproducibility) · [Reproduction environment](README.md#reproduce-the-experiments)
 
-**A page can have every neighbor right and every piece in the wrong place.** In the [agent study](compare.html#agents), GPT 6.3 Astra reconstructed all 802 eligible joins on the first shuffle of the Declaration at 3.9 × 40 mm. It turned the whole page upside down. Exact placement was 0 of 432. The viewer shows both measures and the actual returned layout.
+**A page can have every neighbor right and every piece in the wrong place.** In the [agent study](archive.html#agents), GPT 6.3 Astra reconstructed all 802 eligible joins on the first shuffle of the Declaration at 3.9 × 40 mm. It turned the whole page upside down. Exact placement was 0 of 432. The viewer shows both measures and the actual returned layout.
 
 Each result measures a program on **four public pages × eight nominal commercial cuts × three shuffles**. Each model had one authoring attempt per condition. The same 96 arrays were used throughout. The API author saw only a text request. Its program subsequently received face-up pixels and the grid shape. The viewer lays out those arrays in received order. Only the reader sees the source page next to them.
 
 ## Findings
 
-- **Full programs.** In the original [16k round](compare.html#api), GPT 6.2 Sol recovered 65.02% of joins and GPT 6.3 Astra recovered 64.59%. The order switches if the IRS page is omitted. Two routes could not be enrolled. The [10k round](compare.html#low) covered all 13 and is the opening view. GPT 6.3 Astra led at 69.32%.
-- **Assistance.** Under a common [horizontal assembler](compare.html#assisted), Gemini 4 Neon reached 44.49%. A model-free pixel rule reached 43.92%. The gap was 0.57 percentage points. Most of the achieved recall was already available from the tool.
-- **Error analysis.** A single change in scan direction moved GPT 6.2 Sol’s 10k program from 2.97% to 55.25% (18.58×). This was an [unranked analyst intervention](compare.html#direction) after seeing the score.
+- **Full programs.** In the original [16k round](archive.html#api), GPT 6.2 Sol recovered 65.02% of joins and GPT 6.3 Astra recovered 64.59%. The order switches if the IRS page is omitted. Two routes could not be enrolled. The [10k round](archive.html#low) covered all 13 and is the opening view. GPT 6.3 Astra led at 69.32%.
+- **Assistance.** Under a common [horizontal assembler](archive.html#assisted), Gemini 4 Neon reached 44.49%. A model-free pixel rule reached 43.92%. The gap was 0.57 percentage points. Most of the achieved recall was already available from the tool.
+- **Error analysis.** A single change in scan direction moved GPT 6.2 Sol’s 10k program from 2.97% to 55.25% (18.58×). This was an [unranked analyst intervention](archive.html#direction) after seeing the score.
 - **Limits.** Claude Fable 5.2, Gemini 4 Neon and both DeepSeek snapshots returned empty visible responses at both full-program limits. Three supplied working rules under assistance. Their empty full-program responses reveal a delivery failure under these budgets. They give no measure of how well an executable solution from them would have performed.
 
 Each table ranks mean join recall within one condition. Exact placement has a separate column. Perfect counts are out of 96. A route with no visible code has one failed submission, which earns zero on all 96 inputs. Its receipt is linked. An HTTP rejection before generation is excluded. The baseline keeps both received order and rotations. In the viewer, select **This page by cut** for the complete document × size matrix, **By document** for page averages, or select a score to inspect the underlying scene.
@@ -148,7 +148,7 @@ The 10k GPT 6.2 Sol program encoded an edge for each of two rotations. Its facin
 
 All 96 inputs counted. Mean join recall went from 2.97% to 55.25% and exact placement from 0.78% to 9.63%. The edit returned 96 valid boards. The analyst identified the suspected error after the scored run. No model receives credit for this change. Selection after observing an unusually low baseline can produce large ratios.
 
-[Before and after](compare.html#direction) · [Paired results](evidence/direction/scores.csv) · [Edited program](evidence/direction/reversed/solver.py)
+[Before and after](archive.html#direction) · [Paired results](evidence/direction/scores.csv) · [Edited program](evidence/direction/reversed/solver.py)
 
 ## Scoring and reproducibility
 

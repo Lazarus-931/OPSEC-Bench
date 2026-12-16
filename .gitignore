@@ -7,3 +7,4 @@ __pycache__/
 scratch/
 .ruff_cache/
 references/
+/dist/OpSec-Bench*.zip

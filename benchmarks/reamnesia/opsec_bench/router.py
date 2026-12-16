@@ -11,9 +11,8 @@ import urllib.request
 from decimal import Decimal
 from pathlib import Path
 
+from . import OPENROUTER_API as API
 from .mini import LETTERS, generate, letters
-
-API = "https://openrouter.ai/api/v1/"
 
 
 def allowed(entry):

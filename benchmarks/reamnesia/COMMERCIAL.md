@@ -2,7 +2,7 @@
 
 **Only 6 of 288 runs placed every distinctive piece correctly.** All six used the Declaration of Independence and the program written by Astra 6.3. That program had perfect local joins on 29 of its 96 inputs. The difference matters when judging document recovery.
 
-[Offline viewer](compare.html#transfer) · [Protocol frozen at c8f575b](evidence/commercial/PROTOCOL.md) · [Scores](evidence/commercial/trials/scores.json) · [Errors and time](evidence/commercial/trials/timing.json) · [Summary](evidence/commercial/summary.json) · [Source manifest](evidence/commercial/references.json)
+[Offline viewer](archive.html#transfer) · [Protocol frozen at c8f575b](evidence/commercial/PROTOCOL.md) · [Scores](evidence/commercial/trials/scores.json) · [Errors and time](evidence/commercial/trials/timing.json) · [Summary](evidence/commercial/summary.json) · [Source manifest](evidence/commercial/references.json)
 
 ## What was run
 

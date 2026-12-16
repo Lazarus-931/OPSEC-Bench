@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 from decimal import Decimal
 from pathlib import Path
 
-from ..router import API
+from .. import OPENROUTER_API as API
 from ..size_ladder.evaluate import dump
 
 TASK = Path("evidence/hosted/TASK.md")

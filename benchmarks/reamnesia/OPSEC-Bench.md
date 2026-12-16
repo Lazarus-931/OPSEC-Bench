@@ -10,7 +10,7 @@ Can a model reconstruct an unknown mix of shredded pages from a scan, and how mu
 
 ## Cut size extension
 
-The [commercial comparison](COMMERCIAL.md) uses four federal documents and eight retail configurations. The [earlier ideal grid study](LADDER.md) adds six larger cuts and compares three Astra versions on seven sizes. Keep the shuffled crop leaderboard separate from the wood-table experiments. Use [the offline viewer](compare.html#ideal) to compare identical shuffles, correct joins and absolute placements.
+The [commercial comparison](COMMERCIAL.md) uses four federal documents and eight retail configurations. The [earlier ideal grid study](LADDER.md) adds six larger cuts and compares three Astra versions on seven sizes. Keep the shuffled crop leaderboard separate from the wood-table experiments. Use [the offline viewer](archive.html#ideal) to compare identical shuffles, correct joins and absolute placements.
 
 ## The claim to test
 
@@ -68,7 +68,7 @@ Neither phase choice is documented for this machine. Both are explicit assumptio
 
 ### Two different reconstruction tasks
 
-The [tabletop study](RESULTS.md) used five pages in increasing order of ink coverage and three additional fictional records. Compare moving the observed pieces with drawing the entire page as a PDF. Keep a common layout metric, text targets and matched random shuffles. Only the physical assembly can receive credit for a correct join. Distinguish inference of a plausible form from recovery of its entries. Record the initial outputs and ask the same agent to continue without ground truth feedback. Inspect both stages in the [local comparison viewer](compare.html#table).
+The [tabletop study](RESULTS.md) used five pages in increasing order of ink coverage and three additional fictional records. Compare moving the observed pieces with drawing the entire page as a PDF. Keep a common layout metric, text targets and matched random shuffles. Only the physical assembly can receive credit for a correct join. Distinguish inference of a plausible form from recovery of its entries. Record the initial outputs and ask the same agent to continue without ground truth feedback. Inspect both stages in the [local comparison viewer](archive.html#table).
 
 ### Next stage for physical realism
 

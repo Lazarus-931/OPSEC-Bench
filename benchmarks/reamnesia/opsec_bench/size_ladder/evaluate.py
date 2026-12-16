@@ -144,7 +144,7 @@ def evaluate(
     hashes = {m: hashlib.sha256(buf).hexdigest() for m, buf in programs.items()}
     cases = []
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        for p, name in enumerate(suite.PRINTS):
+        for p, name in enumerate(suite.PRINTS, start=getattr(suite, "FIRST_PAGE", 0)):
             image = suite.sheet(name)
             for t, cut in enumerate(suite.CUTS):
                 tiles, shape = suite.split(image, cut)

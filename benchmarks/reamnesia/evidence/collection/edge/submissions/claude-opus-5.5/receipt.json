@@ -1,0 +1,17 @@
+{
+  "requested": "anthropic/claude-opus-5.5",
+  "sha256_request": "c245c3ce08da84230f3b591b18bfc634a62493d69f513e33d4c7c388d6b50f2d",
+  "start": 1797426550.052935,
+  "status": "returned",
+  "reported": "anthropic/claude-opus-5.5",
+  "provider": "Claude Platform on AWS",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 393,
+    "completion_tokens": 357,
+    "cost": 0.008712
+  },
+  "response_sha256": "04662f8d45d60f850660b88ec74c191da4064192bacccea068e752953ca1b91a",
+  "solver_sha256": "ed09cbe4520da217cfa426afc6d04b42df72db630cba9ba8be815eb3c7be3784",
+  "seconds": 4.192
+}

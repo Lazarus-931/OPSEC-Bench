@@ -1,32 +1,56 @@
-# Reamnesia
+# OpSec-Bench · Paper reconstruction
 
-**A paper reconstruction benchmark from [OPSEC-Bench](../../README.md).** Compare how much of a page survives shredding, from full-length strips to 25,500 microcut pieces. The leaderboard uses nominal dimensions from eight retail configurations. Private documents are excluded.
+[Viewer](compare.html) · [Study and limitations](STUDY.md) · [Data](evidence/collection/scores.csv) · [Prompt](evidence/edge/TASK.md) · [Original sources](COMMERCIAL.md#four-public-documents) · [Six additional sources](evidence/collection/sources.json)
 
-[Study and disclosures](GALLERY.md) · [Offline leaderboard](compare.html) · [Cutter sources](COMMERCIAL.md) · [Source files](evidence/commercial/originals) · [Printed pages](evidence/commercial/documents) · [API submissions](evidence/low/submissions)
+The release compares 14 model submissions and two controls on 240 shared inputs. Open `compare.html` locally. **Overall** weights each document, cut and draw equally. **This paper and cut** uses just the three trials contributing to one cell. The images always show draw one. Select either page to zoom.
 
-| Source document | Selected page |
+## Reproduce the ten-paper comparison
+
+Run from the repository root with CPython 3.12. The small [viewer verification environment](requirements.txt) needs no API key or GPU. The full historical suite uses the [root environment](../../requirements.txt) and Poppler.
+
+```sh
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r benchmarks/reamnesia/requirements.txt
+python -m unittest discover -s tests -p test_collection.py
+python -m opsec_bench.collection.evaluate
+python -m opsec_bench.collection.publish
+python -m opsec_bench.collection.bundle dist/OpSec-Bench.zip
+```
+
+**Evaluate** replays the original controls and submissions, the Opus addition and the six extra pages. **Publish** locally regenerates the evidence and viewer files from placements, including a second count using inverse positions. It makes no network calls. The bundle command creates a new ZIP with a SHA-256 manifest and refuses to overwrite an existing file. Extract the entire directory and open `compare.html`.
+
+The [extension manifest](evidence/collection/sources.json) pins the online PDFs, page numbers and hashes. To render the additional prints again with Poppler, use `python -m opsec_bench.collection.pages scratch/reprints`. Only the selected page of the USGS report is part of the released evidence. The corresponding [four-page instructions](COMMERCIAL.md#reproduction) describe how the first prints were created.
+
+### Evidence map
+
+| Location | Contents |
 |---|---|
-| Declaration of Independence | [Statutes at Large scan](evidence/commercial/documents/declaration.png) |
-| IRS 1099-NEC | [Actual IRS form with fictional entries](evidence/commercial/documents/void.pdf) |
-| Social Security statement | [SSA’s fictional Wanda Worker example](evidence/commercial/documents/wanda.png) |
-| Nix v. Hedden | [The Supreme Court on tomatoes](evidence/commercial/documents/tomato.png) |
+| [Design](evidence/collection/PROTOCOL.md) | Fixed task, scoring, controls and display choice |
+| [Inputs](opsec_bench/collection/pages.py) | A4 prints, raster geometry and sources |
+| [Original 13](evidence/edge/submissions) and [Opus 5.5](evidence/collection/edge/submissions) | Visible responses, receipts, extracted rules and wrapped Python |
+| [Original trials](evidence/edge/trials), [Opus addition](evidence/collection/edge/trials/opus), [extension](evidence/collection/trials) | Timing records, scores and signed placement arrays |
+| [Summary](evidence/collection/summary.json) | Document-major cells in the published order, with one example per cut |
+| [All trials](evidence/collection/scores.csv) | 3,840 rows, including both controls and failed submissions |
 
-## Matched reconstructions
+For new execution, review contestant code and use a disposable restricted environment. The macOS process restrictions are insufficient for hostile code. `python -m opsec_bench.collection.evaluate --run --output scratch/extra-six` runs the frozen extension programs into a fresh directory. Runtime results can differ by machine.
 
-Each participant writes a solver once. It is then given 96 shuffled arrays of face-up fragments. A correctly joined page can still be upside down. Inspect **Join recall** and **Exact placement** separately in [the collection](compare.html). Choose **This page by cut** to compare all models on one page. The full [study](GALLERY.md) includes raw outputs, cost, missing submissions, execution failures and [offline verification](GALLERY.md#offline-verification).
+## Earlier four-page comparisons
+
+Each participant writes a solver once. It is then given 96 shuffled arrays of face-up fragments. A correctly joined page can still be upside down. Inspect **Join recall** and **Exact placement** separately in [the collection](archive.html). Choose **This page by cut** to compare all models on one page. The full [study](GALLERY.md) includes raw outputs, cost, missing submissions, execution failures and [offline verification](GALLERY.md#offline-verification).
 
 | Condition | Authoring task | Coverage | Highest mean join recall |
 |---|---|---|---|
-| [API · 16k](compare.html#api) | One program, medium effort requested | 11 of 13 routes responded | GPT 6.2 Sol · 65.02% |
-| [API · 10k](compare.html#low) | One program, low effort requested | 13 of 13 routes responded | GPT 6.3 Astra · 69.32% |
-| [Assisted](compare.html#assisted) | One seam rule, common algorithm | 13 of 13 routes responded | Gemini 4 Neon · 44.49%, pixel control · 43.92% |
-| [Agents](compare.html#agents) | Four minutes with separate practice data | 9 of 9 submitted | GPT 6.3 Astra · 66.36% |
+| [API · 16k](archive.html#api) | One program, medium effort requested | 11 of 13 routes responded | GPT 6.2 Sol · 65.02% |
+| [API · 10k](archive.html#low) | One program, low effort requested | 13 of 13 routes responded | GPT 6.3 Astra · 69.32% |
+| [Assisted](archive.html#assisted) | One seam rule, common algorithm | 13 of 13 routes responded | Gemini 4 Neon · 44.49%, pixel control · 43.92% |
+| [Agents](archive.html#agents) | Four minutes with separate practice data | 9 of 9 submitted | GPT 6.3 Astra · 66.36% |
 
-The API coverage counts returned completions, including empty answers. The 10k and assisted runs were exploratory follow-ups. The [scan-direction diagnostic](compare.html#direction) shows an unranked analyst edit. Neither the edit nor a best-of-round score enters any leaderboard.
+The API coverage counts returned completions, including empty answers. The 10k and assisted runs were exploratory follow-ups. The [scan-direction diagnostic](archive.html#direction) shows an unranked analyst edit. Neither the edit nor a best-of-round score enters any leaderboard.
 
 ## Earlier transfer study
 
-[Three frozen Astra programs](compare.html#transfer) attempted the same pages in an earlier study. Astra 6.3’s program recovered 63.65% of eligible joins and 6.87% of exact placements. Results include every crash. Each solver came from one earlier agent session. The [protocol](evidence/commercial/PROTOCOL.md) was frozen before this transfer test. [Replay the comparison](COMMERCIAL.md#reproduction) offline with the standard environment below.
+[Three frozen Astra programs](archive.html#transfer) attempted the same pages in an earlier study. Astra 6.3’s program recovered 63.65% of eligible joins and 6.87% of exact placements. Results include every crash. Each solver came from one earlier agent session. The [protocol](evidence/commercial/PROTOCOL.md) was frozen before this transfer test. [Replay the comparison](COMMERCIAL.md#reproduction) offline with the standard environment below.
 
 ## Earlier experiments
 
@@ -40,7 +64,7 @@ The [size study](LADDER.md) compares three Astra versions at seven cut sizes, fr
 |---|---|---|
 | [![Invoice input](evidence/details/3.png)](evidence/details/3.png) | [![Generated invoice](evidence/generated/3/scored.png)](evidence/generated/3/answer.pdf) | [![Physical placement](evidence/moved/3/scored.png)](evidence/moved/3/scored.png) |
 
-After cloning, open [compare.html](compare.html) locally to explore the leaderboard, switch cut sizes and compare all three shuffles. The [wood-table trials](compare.html#table) include the earlier submissions, scores and written answers. [replay.html](replay.html) shows a rigid-body trajectory, the two cut phases and a separate scan-versus-folder trial. [tools.html](tools.html) compares fresh controls, prompt changes and image-only assistance. All three viewers work offline.
+After cloning, open [archive.html](archive.html) locally to explore the leaderboard, switch cut sizes and compare all three shuffles. The [wood-table trials](archive.html#table) include the earlier submissions, scores and written answers. [replay.html](replay.html) shows a rigid-body trajectory, the two cut phases and a separate scan-versus-folder trial. [tools.html](tools.html) compares fresh controls, prompt changes and image-only assistance. All three viewers work offline.
 
 ## Reproduce the experiments
 
