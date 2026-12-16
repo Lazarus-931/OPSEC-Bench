@@ -2,7 +2,7 @@
 
 **On four of five pages, asking Astra to draw a PDF produced a closer overall layout. Neither instruction recovered any of the 15 target fields.** One fresh GPT-6.3 Astra agent per instruction saw the same five wood-table PNGs. These are exploratory results from two runs. Each agent chose its own algorithms, so prompt effects and solver variation are confounded.
 
-[Compare every page and read the answers locally](compare.html) · [Protocol and instructions](PROTOCOL.md) · [Original five pages](output/pdf/table-series.pdf) · [Three additional records](output/pdf/records.pdf)
+[Follow-up experiments with tools](ASSISTANCE.md) · [Compare every page and read the answers locally](compare.html) · [Protocol and instructions](PROTOCOL.md) · [Original five pages](output/pdf/table-series.pdf) · [Three additional records](output/pdf/records.pdf)
 
 ![Invoice input crop, reference, both answers and observed scores](evidence/invoice-comparison.png)
 

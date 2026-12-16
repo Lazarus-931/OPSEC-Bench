@@ -1,0 +1,9 @@
+Blind image-only reconstruction. Source data were the five supplied optical estimates and candidate tables derived from the input photographs. No reference pages or outside text, fonts or models were used.
+
+I ran the supplied assembly first, then trained a small neural classifier on internal horizontal and vertical cuts of the estimated shreds. Features measured multiscale color, slope and curvature continuity against similar alternative edges. It achieved about 81 percent top-1 on 2,000 held-out artificial cuts with six hard negatives per cut. This split is by cut, with possible tile overlap. This diagnostic does not estimate real adjacency accuracy.
+
+I combined scores with the supplied seam estimates, normalized competition at both edge ends and rewarded four-edge cycles. For page 5 I also fit a local white band to individual edges using nonlinear least squares, matched its tangent and crossing location and compared both side colors. I penalized mismatched ink palettes, checked collisions and secondary joins during rigid component merges and estimated text orientation from dominant strokes and horizontal ink projections. Disconnected groups were packed for inspection. Blank and uncertain shreds were generally omitted. Gray areas in answer.png represent missing data.
+
+Final CSV counts for pages 1 through 5 were 1431, 5415, 10397, 10432 and 11160. The groups remain uncertain, with false joins, especially on repeated straight lines and strokes. Orientation and absolute positions of independent groups were not recovered reliably. All five exports passed uniqueness and range checks.
+
+Main scripts: train.py, scorer.py, fit.py, model.py, contour.py, colors.py, merge.py, refine.py and finalize.py. Optical statistics are in statistics. Wall time approximately 7 minutes 30 seconds for all five pages including experiments and review, starting about 23:53:30 UTC.

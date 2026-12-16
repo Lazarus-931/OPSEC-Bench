@@ -1,0 +1,2 @@
+Dense navy serif letter fragments including possible lowercase h, a and e, a pale blue fill behind some characters, thin orange rules and heavier blue strokes. No complete words confidently recovered. Positions and absolute orientations uncertain.
+45,327 of 62,370 input tiles in the optical estimate are entirely RGB white. The preview is a sheet of candidate fragments, each placed separately. The grouping and global positions are speculative.

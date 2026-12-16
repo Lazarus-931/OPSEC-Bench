@@ -1,0 +1,3 @@
+No reliable complete word. A large blue field in many discrete tones, white paths with sloping and curved sections, small white ring shapes. A few dark and medium-blue glyph fragments on white. Eight distinct additional blue colors each occupy about 40 to 42 solid pieces, suggesting a stepped legend. The image is consistent with a map or plotted data. No secure location or numerical labels.
+CSV positions pack local candidate groups for inspection. Absolute coordinates and group rotations are arbitrary. Matches, particularly along repeated strokes, are uncertain.
+The white paths have an estimated perpendicular thickness near 3.2 pixels, about 0.27 mm. Apparent ring and numeral-like shapes could be joins of unrelated strokes.

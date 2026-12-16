@@ -1,0 +1,2 @@
+Very sparse. Large dark navy typographic strokes, smaller medium blue serif-like glyphs. A possible blue F. No complete words confidently recovered. Positions and absolute orientations uncertain.
+60,793 of 62,370 input tiles in the optical estimate are entirely RGB white. The preview is a sheet of candidate fragments, each placed separately. The grouping and global positions are speculative.

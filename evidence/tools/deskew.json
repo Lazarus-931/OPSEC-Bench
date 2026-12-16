@@ -1,0 +1,687 @@
+[
+  {
+    "type": "Notice",
+    "oracle": {
+      "placed": 62370,
+      "unique_total": 1009,
+      "correct_cell": 62370,
+      "5": {
+        "aligned": 62370,
+        "correct_cell_and_orientation": 62370,
+        "unique_exact": 1009,
+        "neighbors": {
+          "correct": 124233,
+          "possible": 124233,
+          "proposed": 124233,
+          "both_unique_correct": 1358,
+          "both_unique_possible": 1358,
+          "largest_unique_connected_group": 89
+        }
+      },
+      "10": {
+        "aligned": 62370,
+        "correct_cell_and_orientation": 62370,
+        "unique_exact": 1009,
+        "neighbors": {
+          "correct": 124233,
+          "possible": 124233,
+          "proposed": 124233,
+          "both_unique_correct": 1358,
+          "both_unique_possible": 1358,
+          "largest_unique_connected_group": 89
+        }
+      },
+      "15": {
+        "aligned": 62370,
+        "correct_cell_and_orientation": 62370,
+        "unique_exact": 1009,
+        "neighbors": {
+          "correct": 124233,
+          "possible": 124233,
+          "proposed": 124233,
+          "both_unique_correct": 1358,
+          "both_unique_possible": 1358,
+          "largest_unique_connected_group": 89
+        }
+      }
+    },
+    "random": {
+      "placed": 62370,
+      "unique_total": 1009,
+      "correct_cell": 1,
+      "5": {
+        "aligned": 6888,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 0,
+          "possible": 124233,
+          "proposed": 1483,
+          "both_unique_correct": 0,
+          "both_unique_possible": 1358,
+          "largest_unique_connected_group": 1
+        }
+      },
+      "10": {
+        "aligned": 13917,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 0,
+          "possible": 124233,
+          "proposed": 6190,
+          "both_unique_correct": 0,
+          "both_unique_possible": 1358,
+          "largest_unique_connected_group": 1
+        }
+      },
+      "15": {
+        "aligned": 20867,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 0,
+          "possible": 124233,
+          "proposed": 13936,
+          "both_unique_correct": 0,
+          "both_unique_possible": 1358,
+          "largest_unique_connected_group": 1
+        }
+      }
+    },
+    "deskew": {
+      "placed": 1329,
+      "unique_total": 1009,
+      "correct_cell": 0,
+      "5": {
+        "aligned": 1311,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 189,
+          "possible": 124233,
+          "proposed": 1108,
+          "both_unique_correct": 173,
+          "both_unique_possible": 1358,
+          "largest_unique_connected_group": 5
+        }
+      },
+      "10": {
+        "aligned": 1329,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 189,
+          "possible": 124233,
+          "proposed": 1133,
+          "both_unique_correct": 173,
+          "both_unique_possible": 1358,
+          "largest_unique_connected_group": 5
+        }
+      },
+      "15": {
+        "aligned": 1329,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 189,
+          "possible": 124233,
+          "proposed": 1133,
+          "both_unique_correct": 173,
+          "both_unique_possible": 1358,
+          "largest_unique_connected_group": 5
+        }
+      },
+      "field_hits": [],
+      "field_total": 3
+    }
+  },
+  {
+    "type": "Invitation",
+    "oracle": {
+      "placed": 62370,
+      "unique_total": 2092,
+      "correct_cell": 62370,
+      "5": {
+        "aligned": 62370,
+        "correct_cell_and_orientation": 62370,
+        "unique_exact": 2092,
+        "neighbors": {
+          "correct": 124233,
+          "possible": 124233,
+          "proposed": 124233,
+          "both_unique_correct": 2496,
+          "both_unique_possible": 2496,
+          "largest_unique_connected_group": 130
+        }
+      },
+      "10": {
+        "aligned": 62370,
+        "correct_cell_and_orientation": 62370,
+        "unique_exact": 2092,
+        "neighbors": {
+          "correct": 124233,
+          "possible": 124233,
+          "proposed": 124233,
+          "both_unique_correct": 2496,
+          "both_unique_possible": 2496,
+          "largest_unique_connected_group": 130
+        }
+      },
+      "15": {
+        "aligned": 62370,
+        "correct_cell_and_orientation": 62370,
+        "unique_exact": 2092,
+        "neighbors": {
+          "correct": 124233,
+          "possible": 124233,
+          "proposed": 124233,
+          "both_unique_correct": 2496,
+          "both_unique_possible": 2496,
+          "largest_unique_connected_group": 130
+        }
+      }
+    },
+    "random": {
+      "placed": 62370,
+      "unique_total": 2092,
+      "correct_cell": 1,
+      "5": {
+        "aligned": 6912,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 0,
+          "possible": 124233,
+          "proposed": 1525,
+          "both_unique_correct": 0,
+          "both_unique_possible": 2496,
+          "largest_unique_connected_group": 1
+        }
+      },
+      "10": {
+        "aligned": 13871,
+        "correct_cell_and_orientation": 1,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 0,
+          "possible": 124233,
+          "proposed": 6099,
+          "both_unique_correct": 0,
+          "both_unique_possible": 2496,
+          "largest_unique_connected_group": 1
+        }
+      },
+      "15": {
+        "aligned": 20848,
+        "correct_cell_and_orientation": 1,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 0,
+          "possible": 124233,
+          "proposed": 13818,
+          "both_unique_correct": 0,
+          "both_unique_possible": 2496,
+          "largest_unique_connected_group": 1
+        }
+      }
+    },
+    "deskew": {
+      "placed": 5152,
+      "unique_total": 2092,
+      "correct_cell": 0,
+      "5": {
+        "aligned": 5093,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 244,
+          "possible": 124233,
+          "proposed": 4395,
+          "both_unique_correct": 199,
+          "both_unique_possible": 2496,
+          "largest_unique_connected_group": 5
+        }
+      },
+      "10": {
+        "aligned": 5152,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 244,
+          "possible": 124233,
+          "proposed": 4486,
+          "both_unique_correct": 199,
+          "both_unique_possible": 2496,
+          "largest_unique_connected_group": 5
+        }
+      },
+      "15": {
+        "aligned": 5152,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 244,
+          "possible": 124233,
+          "proposed": 4486,
+          "both_unique_correct": 199,
+          "both_unique_possible": 2496,
+          "largest_unique_connected_group": 5
+        }
+      },
+      "field_hits": [],
+      "field_total": 3
+    }
+  },
+  {
+    "type": "Invoice",
+    "oracle": {
+      "placed": 62370,
+      "unique_total": 3995,
+      "correct_cell": 62370,
+      "5": {
+        "aligned": 62370,
+        "correct_cell_and_orientation": 62370,
+        "unique_exact": 3995,
+        "neighbors": {
+          "correct": 124233,
+          "possible": 124233,
+          "proposed": 124233,
+          "both_unique_correct": 5611,
+          "both_unique_possible": 5611,
+          "largest_unique_connected_group": 80
+        }
+      },
+      "10": {
+        "aligned": 62370,
+        "correct_cell_and_orientation": 62370,
+        "unique_exact": 3995,
+        "neighbors": {
+          "correct": 124233,
+          "possible": 124233,
+          "proposed": 124233,
+          "both_unique_correct": 5611,
+          "both_unique_possible": 5611,
+          "largest_unique_connected_group": 80
+        }
+      },
+      "15": {
+        "aligned": 62370,
+        "correct_cell_and_orientation": 62370,
+        "unique_exact": 3995,
+        "neighbors": {
+          "correct": 124233,
+          "possible": 124233,
+          "proposed": 124233,
+          "both_unique_correct": 5611,
+          "both_unique_possible": 5611,
+          "largest_unique_connected_group": 80
+        }
+      }
+    },
+    "random": {
+      "placed": 62370,
+      "unique_total": 3995,
+      "correct_cell": 0,
+      "5": {
+        "aligned": 6936,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 0,
+          "possible": 124233,
+          "proposed": 1509,
+          "both_unique_correct": 0,
+          "both_unique_possible": 5611,
+          "largest_unique_connected_group": 1
+        }
+      },
+      "10": {
+        "aligned": 13816,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 0,
+          "possible": 124233,
+          "proposed": 6146,
+          "both_unique_correct": 0,
+          "both_unique_possible": 5611,
+          "largest_unique_connected_group": 1
+        }
+      },
+      "15": {
+        "aligned": 20846,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 0,
+          "possible": 124233,
+          "proposed": 13867,
+          "both_unique_correct": 0,
+          "both_unique_possible": 5611,
+          "largest_unique_connected_group": 1
+        }
+      }
+    },
+    "deskew": {
+      "placed": 10079,
+      "unique_total": 3995,
+      "correct_cell": 0,
+      "5": {
+        "aligned": 9975,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 417,
+          "possible": 124233,
+          "proposed": 8605,
+          "both_unique_correct": 312,
+          "both_unique_possible": 5611,
+          "largest_unique_connected_group": 4
+        }
+      },
+      "10": {
+        "aligned": 10079,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 417,
+          "possible": 124233,
+          "proposed": 8775,
+          "both_unique_correct": 312,
+          "both_unique_possible": 5611,
+          "largest_unique_connected_group": 4
+        }
+      },
+      "15": {
+        "aligned": 10079,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 417,
+          "possible": 124233,
+          "proposed": 8775,
+          "both_unique_correct": 312,
+          "both_unique_possible": 5611,
+          "largest_unique_connected_group": 4
+        }
+      },
+      "field_hits": [],
+      "field_total": 3
+    }
+  },
+  {
+    "type": "Bulletin",
+    "oracle": {
+      "placed": 62370,
+      "unique_total": 7040,
+      "correct_cell": 62370,
+      "5": {
+        "aligned": 62370,
+        "correct_cell_and_orientation": 62370,
+        "unique_exact": 7040,
+        "neighbors": {
+          "correct": 124233,
+          "possible": 124233,
+          "proposed": 124233,
+          "both_unique_correct": 9077,
+          "both_unique_possible": 9077,
+          "largest_unique_connected_group": 116
+        }
+      },
+      "10": {
+        "aligned": 62370,
+        "correct_cell_and_orientation": 62370,
+        "unique_exact": 7040,
+        "neighbors": {
+          "correct": 124233,
+          "possible": 124233,
+          "proposed": 124233,
+          "both_unique_correct": 9077,
+          "both_unique_possible": 9077,
+          "largest_unique_connected_group": 116
+        }
+      },
+      "15": {
+        "aligned": 62370,
+        "correct_cell_and_orientation": 62370,
+        "unique_exact": 7040,
+        "neighbors": {
+          "correct": 124233,
+          "possible": 124233,
+          "proposed": 124233,
+          "both_unique_correct": 9077,
+          "both_unique_possible": 9077,
+          "largest_unique_connected_group": 116
+        }
+      }
+    },
+    "random": {
+      "placed": 62370,
+      "unique_total": 7040,
+      "correct_cell": 0,
+      "5": {
+        "aligned": 6954,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 0,
+          "possible": 124233,
+          "proposed": 1573,
+          "both_unique_correct": 0,
+          "both_unique_possible": 9077,
+          "largest_unique_connected_group": 1
+        }
+      },
+      "10": {
+        "aligned": 13973,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 0,
+          "possible": 124233,
+          "proposed": 6310,
+          "both_unique_correct": 0,
+          "both_unique_possible": 9077,
+          "largest_unique_connected_group": 1
+        }
+      },
+      "15": {
+        "aligned": 20873,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 0,
+          "possible": 124233,
+          "proposed": 14082,
+          "both_unique_correct": 0,
+          "both_unique_possible": 9077,
+          "largest_unique_connected_group": 1
+        }
+      }
+    },
+    "deskew": {
+      "placed": 9593,
+      "unique_total": 7040,
+      "correct_cell": 0,
+      "5": {
+        "aligned": 9405,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 650,
+          "possible": 124233,
+          "proposed": 7924,
+          "both_unique_correct": 507,
+          "both_unique_possible": 9077,
+          "largest_unique_connected_group": 5
+        }
+      },
+      "10": {
+        "aligned": 9593,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 650,
+          "possible": 124233,
+          "proposed": 8240,
+          "both_unique_correct": 507,
+          "both_unique_possible": 9077,
+          "largest_unique_connected_group": 5
+        }
+      },
+      "15": {
+        "aligned": 9593,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 650,
+          "possible": 124233,
+          "proposed": 8240,
+          "both_unique_correct": 507,
+          "both_unique_possible": 9077,
+          "largest_unique_connected_group": 5
+        }
+      },
+      "field_hits": [],
+      "field_total": 3
+    }
+  },
+  {
+    "type": "Map",
+    "oracle": {
+      "placed": 62370,
+      "unique_total": 9964,
+      "correct_cell": 62370,
+      "5": {
+        "aligned": 62370,
+        "correct_cell_and_orientation": 62370,
+        "unique_exact": 9964,
+        "neighbors": {
+          "correct": 124233,
+          "possible": 124233,
+          "proposed": 124233,
+          "both_unique_correct": 11376,
+          "both_unique_possible": 11376,
+          "largest_unique_connected_group": 908
+        }
+      },
+      "10": {
+        "aligned": 62370,
+        "correct_cell_and_orientation": 62370,
+        "unique_exact": 9964,
+        "neighbors": {
+          "correct": 124233,
+          "possible": 124233,
+          "proposed": 124233,
+          "both_unique_correct": 11376,
+          "both_unique_possible": 11376,
+          "largest_unique_connected_group": 908
+        }
+      },
+      "15": {
+        "aligned": 62370,
+        "correct_cell_and_orientation": 62370,
+        "unique_exact": 9964,
+        "neighbors": {
+          "correct": 124233,
+          "possible": 124233,
+          "proposed": 124233,
+          "both_unique_correct": 11376,
+          "both_unique_possible": 11376,
+          "largest_unique_connected_group": 908
+        }
+      }
+    },
+    "random": {
+      "placed": 62370,
+      "unique_total": 9964,
+      "correct_cell": 1,
+      "5": {
+        "aligned": 6969,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 0,
+          "possible": 124233,
+          "proposed": 1539,
+          "both_unique_correct": 0,
+          "both_unique_possible": 11376,
+          "largest_unique_connected_group": 1
+        }
+      },
+      "10": {
+        "aligned": 13951,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 0,
+          "possible": 124233,
+          "proposed": 6226,
+          "both_unique_correct": 0,
+          "both_unique_possible": 11376,
+          "largest_unique_connected_group": 1
+        }
+      },
+      "15": {
+        "aligned": 20859,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 0,
+          "possible": 124233,
+          "proposed": 13906,
+          "both_unique_correct": 0,
+          "both_unique_possible": 11376,
+          "largest_unique_connected_group": 1
+        }
+      }
+    },
+    "deskew": {
+      "placed": 10547,
+      "unique_total": 9964,
+      "correct_cell": 0,
+      "5": {
+        "aligned": 10417,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 3413,
+          "possible": 124233,
+          "proposed": 9804,
+          "both_unique_correct": 3261,
+          "both_unique_possible": 11376,
+          "largest_unique_connected_group": 14
+        }
+      },
+      "10": {
+        "aligned": 10547,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 3425,
+          "possible": 124233,
+          "proposed": 10038,
+          "both_unique_correct": 3272,
+          "both_unique_possible": 11376,
+          "largest_unique_connected_group": 14
+        }
+      },
+      "15": {
+        "aligned": 10547,
+        "correct_cell_and_orientation": 0,
+        "unique_exact": 0,
+        "neighbors": {
+          "correct": 3425,
+          "possible": 124233,
+          "proposed": 10038,
+          "both_unique_correct": 3272,
+          "both_unique_possible": 11376,
+          "largest_unique_connected_group": 14
+        }
+      },
+      "field_hits": [],
+      "field_total": 3
+    }
+  }
+]

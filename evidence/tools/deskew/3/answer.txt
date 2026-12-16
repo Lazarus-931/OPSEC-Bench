@@ -1,0 +1,2 @@
+Thin light blue-gray rules, some thin navy lines, larger navy and blue glyphs. Possible tabular layout. No complete words confidently recovered. Positions and absolute orientations uncertain.
+49,569 of 62,370 input tiles in the optical estimate are entirely RGB white. The preview is a sheet of candidate fragments, each placed separately. The grouping and global positions are speculative.

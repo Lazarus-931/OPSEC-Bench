@@ -1,0 +1,3 @@
+White field, dark green rules of several widths and green plus-shaped marks, dark navy serif lettering, larger brick-red sans-serif characters. About 1.41% of estimated pixels are near green RGB (16,87,70) within 9 levels per channel.
+Tentative isolated red "A", "C", "2" shapes and a green plus sign. No full word or value confirmed. The CSV places local clusters together in arbitrary free space, so absolute positions and orientation are uncertain. Joins can create spurious letters.
+Across the estimated shreds, 20,724 pixels have red exceeding green by more than 80 levels. The three pages have similar amounts of this brick-red print and almost identical median hue, consistent with a common marking style. Its wording is unknown.
