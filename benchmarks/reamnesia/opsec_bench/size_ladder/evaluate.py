@@ -70,15 +70,18 @@ def run(program, tiles, shape):
                 policy += f'(allow file-read* (subpath "{prefix}"))'
             command = ["/usr/bin/sandbox-exec", "-p", policy, *command]
         try:
-            result = subprocess.run(
-                command,
-                check=False,
-                input=tiles.tobytes(),
-                capture_output=True,
-                timeout=30,
-                cwd=tmp,
-                env=env,
-            )
+            with tempfile.TemporaryFile(dir=tmp) as stream:
+                stream.write(memoryview(tiles))
+                stream.seek(0)
+                result = subprocess.run(
+                    command,
+                    check=False,
+                    stdin=stream,
+                    capture_output=True,
+                    timeout=30,
+                    cwd=tmp,
+                    env=env,
+                )
         except subprocess.TimeoutExpired:
             return None, {"status": "timeout"}
         log = result.stderr.decode(errors="replace").strip().splitlines()
@@ -111,12 +114,21 @@ def dump(path, obj):
     path.write_text(json.dumps(obj, indent=2) + "\n")
 
 
-def evaluate(destination, models, workers, replay, program_file=None, *, suite=core):
+def evaluate(
+    destination,
+    models,
+    workers,
+    replay,
+    program_file=None,
+    *,
+    suite=core,
+    solver_root=ROOT,
+):
     destination.mkdir(parents=True, exist_ok=True)
     if not replay and any(destination.iterdir()):
         raise FileExistsError("Select a fresh output folder")
     if program_file is None:
-        programs = {m: (ROOT / m / "solver.py").read_bytes() for m in models}
+        programs = {m: (solver_root / m / "solver.py").read_bytes() for m in models}
     else:
         models = ("submission",)
         programs = {"submission": program_file.read_bytes()}
