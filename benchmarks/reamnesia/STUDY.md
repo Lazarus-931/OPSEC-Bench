@@ -6,6 +6,8 @@
 
 Each model supplied one small NumPy function. The harness supplied the candidate search, orientations, assembly and scoring. This isolates a narrower skill than the [full programs in the original study](GALLERY.md). There was no training or online reinforcement learning in this evaluation.
 
+[Paired follow-up](PAIRED.md) compares the Astra 6.3 rule, a pixel control and a complete Astra program. It also tests published physical strip cutouts separately. These results do not change the leaderboard.
+
 ## Results
 
 Each row averages 240 trials. The first four development papers account for 96. The six new papers account for 144. The split columns show join recall. Delta is the difference from the pixel control in percentage points. Exact measures absolute cell and rotation. Perfect counts trials placing every distinctive piece correctly.
